@@ -1,0 +1,7681 @@
+{
+  "100 bullets|1": {
+    "status": "ambiguous",
+    "match_count": 0
+  },
+  "100 bullets|1999": {
+    "status": "matched",
+    "name": "100 Bullets",
+    "year": "1999",
+    "deck": "",
+    "volume_number": null
+  },
+  "4001 a.d.: x-o manowar|2016": {
+    "status": "matched",
+    "name": "4001 A.D.: X-O Manowar",
+    "year": "2016",
+    "deck": "",
+    "volume_number": null
+  },
+  "52|2006": {
+    "status": "matched",
+    "name": "52",
+    "year": "2006",
+    "deck": "",
+    "volume_number": null
+  },
+  "52|2007": {
+    "status": "ambiguous",
+    "match_count": 3
+  },
+  "9-11|2002": {
+    "status": "ambiguous",
+    "match_count": 2
+  },
+  "a. bizarro|1999": {
+    "status": "matched",
+    "name": "A. Bizarro",
+    "year": "1999",
+    "deck": "",
+    "volume_number": null
+  },
+  "aargh!|1988": {
+    "status": "matched",
+    "name": "AARGH!",
+    "year": "1988",
+    "deck": "",
+    "volume_number": null
+  },
+  "absolute batman|2024": {
+    "status": "matched",
+    "name": "Absolute Batman",
+    "year": "2024",
+    "deck": "",
+    "volume_number": null
+  },
+  "absolute batman|2025": {
+    "status": "ambiguous",
+    "match_count": 2
+  },
+  "absolute batman 2025 annual|2025": {
+    "status": "matched",
+    "name": "Absolute Batman 2025 Annual",
+    "year": "2025",
+    "deck": "",
+    "volume_number": null
+  },
+  "absolute batman noir edition|2025": {
+    "status": "matched",
+    "name": "Absolute Batman Noir Edition",
+    "year": "2025",
+    "deck": "",
+    "volume_number": null
+  },
+  "absolute carnage|2019": {
+    "status": "matched",
+    "name": "Absolute Carnage",
+    "year": "2019",
+    "deck": " ",
+    "volume_number": null
+  },
+  "absolute carnage: avengers|2019": {
+    "status": "matched",
+    "name": "Absolute Carnage: Avengers",
+    "year": "2019",
+    "deck": " ",
+    "volume_number": null
+  },
+  "absolute carnage: captain marvel|2019": {
+    "status": "ambiguous",
+    "match_count": 0
+  },
+  "absolute carnage: director's cut edition|2019": {
+    "status": "matched",
+    "name": "Absolute Carnage: Director's Cut Edition",
+    "year": "2019",
+    "deck": "",
+    "volume_number": null
+  },
+  "absolute carnage: immortal hulk|2019": {
+    "status": "matched",
+    "name": "Absolute Carnage: Immortal Hulk",
+    "year": "2019",
+    "deck": " ",
+    "volume_number": null
+  },
+  "absolute carnage: lethal protectors|2019": {
+    "status": "matched",
+    "name": "Absolute Carnage: Lethal Protectors",
+    "year": "2019",
+    "deck": " ",
+    "volume_number": null
+  },
+  "absolute carnage: lethal protectors|2020": {
+    "status": "matched",
+    "name": "Absolute Carnage: Lethal Protectors",
+    "year": "2020",
+    "deck": " ",
+    "volume_number": null
+  },
+  "absolute carnage: miles morales|2019": {
+    "status": "matched",
+    "name": "Absolute Carnage: Miles Morales",
+    "year": "2019",
+    "deck": " ",
+    "volume_number": null
+  },
+  "absolute carnage: scream|2019": {
+    "status": "matched",
+    "name": "Absolute Carnage: Scream",
+    "year": "2019",
+    "deck": " ",
+    "volume_number": null
+  },
+  "absolute carnage: separation anxiety|2019": {
+    "status": "matched",
+    "name": "Absolute Carnage: Separation Anxiety",
+    "year": "2019",
+    "deck": " ",
+    "volume_number": null
+  },
+  "absolute carnage: symbiote of vengeance|2019": {
+    "status": "matched",
+    "name": "Absolute Carnage: Symbiote of Vengeance",
+    "year": "2019",
+    "deck": " ",
+    "volume_number": null
+  },
+  "absolute carnage: symbiote spider-man|2019": {
+    "status": "matched",
+    "name": "Absolute Carnage: Symbiote Spider-Man",
+    "year": "2019",
+    "deck": " ",
+    "volume_number": null
+  },
+  "absolute carnage: weapon plus|2019": {
+    "status": "ambiguous",
+    "match_count": 0
+  },
+  "absolute carnage vs. deadpool|2019": {
+    "status": "matched",
+    "name": "Absolute Carnage vs. Deadpool",
+    "year": "2019",
+    "deck": " ",
+    "volume_number": null
+  },
+  "absolute carnage vs. deadpool|2020": {
+    "status": "ambiguous",
+    "match_count": 2
+  },
+  "absolute crisis on infinite earths|2005": {
+    "status": "matched",
+    "name": "Absolute Crisis On Infinite Earths",
+    "year": "2005",
+    "deck": "",
+    "volume_number": null
+  },
+  "absolute evil|2025": {
+    "status": "matched",
+    "name": "Absolute Evil",
+    "year": "2025",
+    "deck": " ",
+    "volume_number": null
+  },
+  "absolute flash|2025": {
+    "status": "ambiguous",
+    "match_count": 4
+  },
+  "absolute green lantern|2025": {
+    "status": "ambiguous",
+    "match_count": 3
+  },
+  "absolute martian manhunter|2025": {
+    "status": "ambiguous",
+    "match_count": 4
+  },
+  "absolute power|2024": {
+    "status": "matched",
+    "name": "Absolute Power",
+    "year": "2024",
+    "deck": "",
+    "volume_number": null
+  },
+  "absolute power|2025": {
+    "status": "ambiguous",
+    "match_count": 2
+  },
+  "absolute power: ground zero|2024": {
+    "status": "matched",
+    "name": "Absolute Power: Ground Zero",
+    "year": "2024",
+    "deck": "",
+    "volume_number": null
+  },
+  "absolute power: origins|2024": {
+    "status": "ambiguous",
+    "match_count": 2
+  },
+  "absolute power: super son|2024": {
+    "status": "matched",
+    "name": "Absolute Power: Super Son",
+    "year": "2024",
+    "deck": "",
+    "volume_number": null
+  },
+  "absolute power: task force vii|2025": {
+    "status": "matched",
+    "name": "Absolute Power: Task Force VII",
+    "year": "2025",
+    "deck": "",
+    "volume_number": null
+  },
+  "absolute superman|2025": {
+    "status": "ambiguous",
+    "match_count": 5
+  },
+  "absolute superman noir edition|2025": {
+    "status": "matched",
+    "name": "Absolute Superman Noir Edition",
+    "year": "2025",
+    "deck": "",
+    "volume_number": null
+  },
+  "absolute watchmen|2005": {
+    "status": "matched",
+    "name": "Absolute Watchmen",
+    "year": "2005",
+    "deck": "",
+    "volume_number": null
+  },
+  "absolute wonder woman|2024": {
+    "status": "matched",
+    "name": "Absolute Wonder Woman",
+    "year": "2024",
+    "deck": "",
+    "volume_number": null
+  },
+  "absolute wonder woman|2025": {
+    "status": "ambiguous",
+    "match_count": 3
+  },
+  "absolute wonder woman noir edition|2025": {
+    "status": "matched",
+    "name": "Absolute Wonder Woman Noir Edition",
+    "year": "2025",
+    "deck": "",
+    "volume_number": null
+  },
+  "action comics|1938": {
+    "status": "matched",
+    "name": "Action Comics",
+    "year": "1938",
+    "deck": "Volume 1",
+    "volume_number": 1
+  },
+  "action comics|2011": {
+    "status": "matched",
+    "name": "Action Comics",
+    "year": "2011",
+    "deck": "Volume 2 (New 52)",
+    "volume_number": 2
+  },
+  "action comics annual|2012": {
+    "status": "matched",
+    "name": "Action Comics Annual",
+    "year": "2012",
+    "deck": "Volume 2",
+    "volume_number": 2
+  },
+  "adam strange|1990": {
+    "status": "matched",
+    "name": "Adam Strange",
+    "year": "1990",
+    "deck": "",
+    "volume_number": null
+  },
+  "adam strange|2004": {
+    "status": "matched",
+    "name": "Adam Strange",
+    "year": "2004",
+    "deck": "",
+    "volume_number": null
+  },
+  "adventure comics|1938": {
+    "status": "matched",
+    "name": "Adventure Comics",
+    "year": "1938",
+    "deck": "Volume 1",
+    "volume_number": 1
+  },
+  "adventures of superman|2013": {
+    "status": "ambiguous",
+    "match_count": 2
+  },
+  "adventures of the mask|1996": {
+    "status": "matched",
+    "name": "Adventures of the Mask",
+    "year": "1996",
+    "deck": "",
+    "volume_number": null
+  },
+  "adventures of the mask omnibus|2009": {
+    "status": "matched",
+    "name": "Adventures of the Mask Omnibus",
+    "year": "2009",
+    "deck": "Dark Horse",
+    "volume_number": null
+  },
+  "adventures of the outsiders|1986": {
+    "status": "matched",
+    "name": "Adventures of the Outsiders",
+    "year": "1986",
+    "deck": "",
+    "volume_number": null
+  },
+  "age of ultron|2013": {
+    "status": "ambiguous",
+    "match_count": 4
+  },
+  "age of ultron vs. marvel zombies|2015": {
+    "status": "ambiguous",
+    "match_count": 2
+  },
+  "agents of s.h.i.e.l.d.|2016": {
+    "status": "matched",
+    "name": "Agents of S.H.I.E.L.D.",
+    "year": "2016",
+    "deck": "",
+    "volume_number": null
+  },
+  "alan moore's maxwell the magic cat|1986": {
+    "status": "matched",
+    "name": "Alan Moore's Maxwell the Magic Cat",
+    "year": "1986",
+    "deck": "collected trade paperbacks of Alan Moore's 1980's comic strip",
+    "volume_number": null
+  },
+  "alan scott: the green lantern|2023": {
+    "status": "matched",
+    "name": "Alan Scott: The Green Lantern",
+    "year": "2023",
+    "deck": "",
+    "volume_number": null
+  },
+  "alice cooper: welcome to my nightmare|2015": {
+    "status": "matched",
+    "name": "Alice Cooper: Welcome To My Nightmare",
+    "year": "2015",
+    "deck": "",
+    "volume_number": null
+  },
+  "alice cooper vs. chaos!|2016": {
+    "status": "matched",
+    "name": "Alice Cooper Vs. Chaos!",
+    "year": "2016",
+    "deck": "",
+    "volume_number": null
+  },
+  "alien resurrection|1997": {
+    "status": "matched",
+    "name": "Alien Resurrection",
+    "year": "1997",
+    "deck": "",
+    "volume_number": null
+  },
+  "aliens|1988": {
+    "status": "matched",
+    "name": "Aliens",
+    "year": "1988",
+    "deck": "",
+    "volume_number": null
+  },
+  "aliens|1989": {
+    "status": "matched",
+    "name": "Aliens",
+    "year": "1989",
+    "deck": "Book II.",
+    "volume_number": null
+  },
+  "aliens: alchemy|1997": {
+    "status": "matched",
+    "name": "Aliens: Alchemy",
+    "year": "1997",
+    "deck": "",
+    "volume_number": null
+  },
+  "aliens: colonial marines|1993": {
+    "status": "matched",
+    "name": "Aliens: Colonial Marines",
+    "year": "1993",
+    "deck": "",
+    "volume_number": null
+  },
+  "aliens - colonial marines technical manual|1996": {
+    "status": "matched",
+    "name": "Aliens - Colonial Marines Technical Manual",
+    "year": "1996",
+    "deck": "",
+    "volume_number": null
+  },
+  "aliens: earth war|1990": {
+    "status": "matched",
+    "name": "Aliens: Earth War",
+    "year": "1990",
+    "deck": "",
+    "volume_number": null
+  },
+  "aliens: female war|1996": {
+    "status": "matched",
+    "name": "Aliens: Female War",
+    "year": "1996",
+    "deck": "",
+    "volume_number": null
+  },
+  "aliens: pig|1997": {
+    "status": "matched",
+    "name": "Aliens: Pig",
+    "year": "1997",
+    "deck": "",
+    "volume_number": null
+  },
+  "aliens: the original comics series|2016": {
+    "status": "matched",
+    "name": "Aliens: The Original Comics Series",
+    "year": "2016",
+    "deck": "",
+    "volume_number": null
+  },
+  "alien³|1992": {
+    "status": "matched",
+    "name": "Alien³",
+    "year": "1992",
+    "deck": "",
+    "volume_number": null
+  },
+  "alive|2017": {
+    "status": "matched",
+    "name": "Alive",
+    "year": "2017",
+    "deck": "",
+    "volume_number": null
+  },
+  "all star batman & robin, the boy wonder|2005": {
+    "status": "matched",
+    "name": "All Star Batman & Robin, The Boy Wonder",
+    "year": "2005",
+    "deck": "",
+    "volume_number": null
+  },
+  "all-new all-different marvel point one|2015": {
+    "status": "matched",
+    "name": "All-New All-Different Marvel Point One",
+    "year": "2015",
+    "deck": "",
+    "volume_number": null
+  },
+  "all-new captain america|2014": {
+    "status": "ambiguous",
+    "match_count": 0
+  },
+  "all-new captain america: fear him infinite comic|2014": {
+    "status": "matched",
+    "name": "All-New Captain America: Fear Him Infinite Comic",
+    "year": "2014",
+    "deck": "",
+    "volume_number": null
+  },
+  "all-new captain america special|2015": {
+    "status": "matched",
+    "name": "All-New Captain America Special",
+    "year": "2015",
+    "deck": "",
+    "volume_number": null
+  },
+  "all-new doop|2014": {
+    "status": "ambiguous",
+    "match_count": 2
+  },
+  "all-new ghost rider|2014": {
+    "status": "matched",
+    "name": "All-New Ghost Rider",
+    "year": "2014",
+    "deck": "Volume 1.",
+    "volume_number": 1
+  },
+  "all-new ghost rider: engines of vengeance|2014": {
+    "status": "matched",
+    "name": "All-New Ghost Rider: Engines of Vengeance",
+    "year": "2014",
+    "deck": "",
+    "volume_number": null
+  },
+  "all-new ghost rider: legend|2015": {
+    "status": "matched",
+    "name": "All-New Ghost Rider: Legend",
+    "year": "2015",
+    "deck": "",
+    "volume_number": null
+  },
+  "all-new hawkeye|2015": {
+    "status": "matched",
+    "name": "All-New Hawkeye",
+    "year": "2015",
+    "deck": "Volume 1.",
+    "volume_number": 1
+  },
+  "all-new hawkeye|2016": {
+    "status": "matched",
+    "name": "All-New Hawkeye",
+    "year": "2016",
+    "deck": "Volume 2.",
+    "volume_number": 2
+  },
+  "all-new invaders|2014": {
+    "status": "matched",
+    "name": "All-New Invaders",
+    "year": "2014",
+    "deck": "",
+    "volume_number": null
+  },
+  "all-new marvel now! point one|2014": {
+    "status": "matched",
+    "name": "All-New Marvel Now! Point One",
+    "year": "2014",
+    "deck": "",
+    "volume_number": null
+  },
+  "all-new miracleman annual|2014": {
+    "status": "ambiguous",
+    "match_count": 0
+  },
+  "all-new wolverine|2015": {
+    "status": "ambiguous",
+    "match_count": 0
+  },
+  "all-new wolverine: the four sisters|2016": {
+    "status": "matched",
+    "name": "All-New Wolverine: The Four Sisters",
+    "year": "2016",
+    "deck": "",
+    "volume_number": null
+  },
+  "all-new wolverine annual|2016": {
+    "status": "matched",
+    "name": "All-New Wolverine Annual",
+    "year": "2016",
+    "deck": "",
+    "volume_number": null
+  },
+  "all-new x-factor|2014": {
+    "status": "matched",
+    "name": "All-New X-Factor",
+    "year": "2014",
+    "deck": "",
+    "volume_number": null
+  },
+  "all-new x-men|2012": {
+    "status": "ambiguous",
+    "match_count": 0
+  },
+  "all-new x-men|2015": {
+    "status": "ambiguous",
+    "match_count": 0
+  },
+  "all-new x-men: all-different|2014": {
+    "status": "matched",
+    "name": "All-New X-Men: All-Different",
+    "year": "2014",
+    "deck": "",
+    "volume_number": null
+  },
+  "all-new x-men: here to stay|2013": {
+    "status": "ambiguous",
+    "match_count": 2
+  },
+  "all-new x-men: inevitable: apocalypse wars|2016": {
+    "status": "matched",
+    "name": "All-New X-Men: Inevitable: Apocalypse Wars",
+    "year": "2016",
+    "deck": "",
+    "volume_number": null
+  },
+  "all-new x-men: inevitable: ghosts of cyclops|2016": {
+    "status": "matched",
+    "name": "All-New X-Men: Inevitable: Ghosts of Cyclops",
+    "year": "2016",
+    "deck": "",
+    "volume_number": null
+  },
+  "all-new x-men: inevitable: hell hath so much fury|2017": {
+    "status": "matched",
+    "name": "All-New X-Men: Inevitable: Hell Hath So Much Fury",
+    "year": "2017",
+    "deck": "",
+    "volume_number": null
+  },
+  "all-new x-men: inevitable: ivx|2017": {
+    "status": "matched",
+    "name": "All-New X-Men: Inevitable: IvX",
+    "year": "2017",
+    "deck": "",
+    "volume_number": null
+  },
+  "all-new x-men: one down|2014": {
+    "status": "ambiguous",
+    "match_count": 2
+  },
+  "all-new x-men: out of their depths|2013": {
+    "status": "matched",
+    "name": "All-New X-Men: Out of Their Depths",
+    "year": "2013",
+    "deck": "",
+    "volume_number": null
+  },
+  "all-new x-men: the ultimate adventure|2015": {
+    "status": "ambiguous",
+    "match_count": 2
+  },
+  "all-new x-men: the utopians|2015": {
+    "status": "matched",
+    "name": "All-New X-Men: The Utopians",
+    "year": "2015",
+    "deck": "",
+    "volume_number": null
+  },
+  "all-new x-men: yesterday's x-men|2013": {
+    "status": "matched",
+    "name": "All-New X-Men: Yesterday's X-Men",
+    "year": "2013",
+    "deck": "",
+    "volume_number": null
+  },
+  "all-new x-men annual|2014": {
+    "status": "ambiguous",
+    "match_count": 0
+  },
+  "all-new x-men annual|2016": {
+    "status": "ambiguous",
+    "match_count": 0
+  },
+  "all-new x-men special|2013": {
+    "status": "matched",
+    "name": "All-New X-Men Special",
+    "year": "2013",
+    "deck": "",
+    "volume_number": null
+  },
+  "all-new, all-different avengers|2015": {
+    "status": "ambiguous",
+    "match_count": 0
+  },
+  "all-new, all-different avengers: civil war ii|2017": {
+    "status": "matched",
+    "name": "All-New, All-Different Avengers: Civil War II",
+    "year": "2017",
+    "deck": "",
+    "volume_number": null
+  },
+  "all-new, all-different avengers: family business|2016": {
+    "status": "matched",
+    "name": "All-New, All-Different Avengers: Family Business",
+    "year": "2016",
+    "deck": "",
+    "volume_number": null
+  },
+  "all-new, all-different avengers: the magnificent seven|2016": {
+    "status": "ambiguous",
+    "match_count": 2
+  },
+  "all-star batman|2016": {
+    "status": "matched",
+    "name": "All-Star Batman",
+    "year": "2016",
+    "deck": "",
+    "volume_number": null
+  },
+  "all-star batman: ends of the earth|2017": {
+    "status": "ambiguous",
+    "match_count": 0
+  },
+  "all-star batman: my own worst enemy|2017": {
+    "status": "ambiguous",
+    "match_count": 0
+  },
+  "all-star batman: the first ally|2018": {
+    "status": "ambiguous",
+    "match_count": 0
+  },
+  "all-star batman 1 director's cut|2016": {
+    "status": "matched",
+    "name": "All-Star Batman 1 Director's Cut",
+    "year": "2016",
+    "deck": "",
+    "volume_number": null
+  },
+  "all-star section eight|2015": {
+    "status": "matched",
+    "name": "All-Star Section Eight",
+    "year": "2015",
+    "deck": "",
+    "volume_number": null
+  },
+  "all-star section eight|2016": {
+    "status": "matched",
+    "name": "All-Star Section Eight",
+    "year": "2016",
+    "deck": "",
+    "volume_number": null
+  },
+  "alpha: big time|2013": {
+    "status": "ambiguous",
+    "match_count": 2
+  },
+  "amazing spider-man: renew your vows|2016": {
+    "status": "ambiguous",
+    "match_count": 0
+  },
+  "amazing spider-man: big time|2011": {
+    "status": "matched",
+    "name": "Amazing Spider-Man: Big Time",
+    "year": "2011",
+    "deck": "",
+    "volume_number": null
+  },
+  "amazing spider-man: big time - the complete collection|2013": {
+    "status": "matched",
+    "name": "Amazing Spider-Man: Big Time - The Complete Collection",
+    "year": "2013",
+    "deck": "",
+    "volume_number": null
+  },
+  "amazing spider-man: big time ultimate collection|2012": {
+    "status": "matched",
+    "name": "Amazing Spider-Man: Big Time Ultimate Collection",
+    "year": "2012",
+    "deck": "",
+    "volume_number": null
+  },
+  "amazing spider-man: last remains companion|2021": {
+    "status": "matched",
+    "name": "Amazing Spider-Man: Last Remains Companion",
+    "year": "2021",
+    "deck": " ",
+    "volume_number": null
+  },
+  "amazing spider-man: renew your vows|2015": {
+    "status": "matched",
+    "name": "Amazing Spider-Man: Renew Your Vows",
+    "year": "2015",
+    "deck": "",
+    "volume_number": null
+  },
+  "amazing spider-man: renew your vows: are you okay, annie?|2018": {
+    "status": "matched",
+    "name": "Amazing Spider-Man: Renew Your Vows: Are You Okay, Annie?",
+    "year": "2018",
+    "deck": " ",
+    "volume_number": null
+  },
+  "amazing spider-man: renew your vows: brawl in the family|2017": {
+    "status": "matched",
+    "name": "Amazing Spider-Man: Renew Your Vows: Brawl In The Family",
+    "year": "2017",
+    "deck": "",
+    "volume_number": null
+  },
+  "amazing spider-man: renew your vows: eight years later|2018": {
+    "status": "matched",
+    "name": "Amazing Spider-Man: Renew Your Vows: Eight Years Later",
+    "year": "2018",
+    "deck": " ",
+    "volume_number": null
+  },
+  "amazing spider-man: renew your vows: the venom experiment|2017": {
+    "status": "matched",
+    "name": "Amazing Spider-Man: Renew Your Vows: The Venom Experiment",
+    "year": "2017",
+    "deck": "",
+    "volume_number": null
+  },
+  "amazing spider-man: the return of anti-venom|2011": {
+    "status": "matched",
+    "name": "Amazing Spider-Man: The Return of Anti-Venom",
+    "year": "2011",
+    "deck": "",
+    "volume_number": null
+  },
+  "amazing spider-man: venom inc.|2018": {
+    "status": "matched",
+    "name": "Amazing Spider-Man: Venom Inc.",
+    "year": "2018",
+    "deck": " ",
+    "volume_number": null
+  },
+  "amazing spider-man: venom inc. alpha|2017": {
+    "status": "ambiguous",
+    "match_count": 0
+  },
+  "amazing spider-man: venom inc. omega|2018": {
+    "status": "matched",
+    "name": "Amazing Spider-Man: Venom Inc. Omega",
+    "year": "2018",
+    "deck": "",
+    "volume_number": null
+  },
+  "amazing spider-man: who am i?|2014": {
+    "status": "ambiguous",
+    "match_count": 2
+  },
+  "amazing spider-man: who am i?|2015": {
+    "status": "matched",
+    "name": "Amazing Spider-Man: Who Am I?",
+    "year": "2015",
+    "deck": "",
+    "volume_number": null
+  },
+  "amazing spider-man/ghost rider: motorstorm|2011": {
+    "status": "matched",
+    "name": "Amazing Spider-Man/Ghost Rider: Motorstorm",
+    "year": "2011",
+    "deck": "",
+    "volume_number": null
+  },
+  "amazing spider-man annual|2014": {
+    "status": "ambiguous",
+    "match_count": 0
+  },
+  "amazing spider-man annual|2016": {
+    "status": "ambiguous",
+    "match_count": 0
+  },
+  "amazing spider-man annual|2018": {
+    "status": "matched",
+    "name": "Amazing Spider-Man Annual",
+    "year": "2018",
+    "deck": " ",
+    "volume_number": null
+  },
+  "amazing spider-man by nick spencer|2018": {
+    "status": "matched",
+    "name": "Amazing Spider-Man by Nick Spencer",
+    "year": "2018",
+    "deck": " ",
+    "volume_number": null
+  },
+  "amazing spider-man epic collection: venom|2018": {
+    "status": "matched",
+    "name": "Amazing Spider-Man Epic Collection: Venom",
+    "year": "2018",
+    "deck": " ",
+    "volume_number": null
+  },
+  "amazing spider-man family|2008": {
+    "status": "matched",
+    "name": "Amazing Spider-Man Family",
+    "year": "2008",
+    "deck": "",
+    "volume_number": null
+  },
+  "amazing spider-man presents: anti-venom - new ways to live|2009": {
+    "status": "matched",
+    "name": "Amazing Spider-Man Presents: Anti-Venom - New Ways To Live",
+    "year": "2009",
+    "deck": "",
+    "volume_number": null
+  },
+  "amazing spider-man super special|1995": {
+    "status": "matched",
+    "name": "Amazing Spider-Man Super Special",
+    "year": "1995",
+    "deck": "",
+    "volume_number": null
+  },
+  "amazing x-men|1995": {
+    "status": "matched",
+    "name": "Amazing X-Men",
+    "year": "1995",
+    "deck": "Volume 1.",
+    "volume_number": 1
+  },
+  "amazing x-men|2014": {
+    "status": "ambiguous",
+    "match_count": 3
+  },
+  "amazing x-men: once and future juggernaut|2015": {
+    "status": "matched",
+    "name": "Amazing X-Men: Once and Future Juggernaut",
+    "year": "2015",
+    "deck": "",
+    "volume_number": null
+  },
+  "amazing x-men: the quest for nightcrawler|2014": {
+    "status": "ambiguous",
+    "match_count": 2
+  },
+  "amazing x-men: world war wendigo|2014": {
+    "status": "matched",
+    "name": "Amazing X-Men: World War Wendigo",
+    "year": "2014",
+    "deck": "",
+    "volume_number": null
+  },
+  "amazing x-men annual|2014": {
+    "status": "matched",
+    "name": "Amazing X-Men Annual",
+    "year": "2014",
+    "deck": "",
+    "volume_number": null
+  },
+  "ame-comi i: wonder woman|2012": {
+    "status": "matched",
+    "name": "Ame-Comi I: Wonder Woman",
+    "year": "2012",
+    "deck": " ",
+    "volume_number": null
+  },
+  "american carnage|2018": {
+    "status": "matched",
+    "name": "American Carnage",
+    "year": "2018",
+    "deck": " ",
+    "volume_number": null
+  },
+  "american vampire|2010": {
+    "status": "ambiguous",
+    "match_count": 3
+  },
+  "american vampire: lord of nightmares|2012": {
+    "status": "matched",
+    "name": "American Vampire: Lord of Nightmares",
+    "year": "2012",
+    "deck": " ",
+    "volume_number": null
+  },
+  "american vampire: second cycle|2014": {
+    "status": "matched",
+    "name": "American Vampire: Second Cycle",
+    "year": "2014",
+    "deck": "The second part of writer Scott Snyder and artist Rafael Albuquerque's modern vampire hit series.",
+    "volume_number": null
+  },
+  "american vampire: survival of the fittest|2011": {
+    "status": "matched",
+    "name": "American Vampire: Survival of the Fittest",
+    "year": "2011",
+    "deck": " ",
+    "volume_number": null
+  },
+  "american vampire: the long road to hell|2013": {
+    "status": "matched",
+    "name": "American Vampire: The Long Road to Hell",
+    "year": "2013",
+    "deck": "",
+    "volume_number": null
+  },
+  "american vampire 1976|2020": {
+    "status": "matched",
+    "name": "American Vampire 1976",
+    "year": "2020",
+    "deck": " ",
+    "volume_number": null
+  },
+  "american vampire 1976|2021": {
+    "status": "ambiguous",
+    "match_count": 2
+  },
+  "american vampire anthology|2013": {
+    "status": "matched",
+    "name": "American Vampire Anthology",
+    "year": "2013",
+    "deck": "",
+    "volume_number": null
+  },
+  "analog: a cyborg-dystopian noir|2020": {
+    "status": "matched",
+    "name": "Analog: A Cyborg-Dystopian Noir",
+    "year": "2020",
+    "deck": " ",
+    "volume_number": null
+  },
+  "analog: a cyborg-dystopian noir: death by algorithm|2018": {
+    "status": "matched",
+    "name": "Analog: A Cyborg-Dystopian Noir: Death By Algorithm",
+    "year": "2018",
+    "deck": " ",
+    "volume_number": null
+  },
+  "anarky|1997": {
+    "status": "matched",
+    "name": "Anarky",
+    "year": "1997",
+    "deck": "Volume 1",
+    "volume_number": 1
+  },
+  "anarky|1999": {
+    "status": "matched",
+    "name": "Anarky",
+    "year": "1999",
+    "deck": "Volume 2",
+    "volume_number": 2
+  },
+  "anarky: the complete collection|2018": {
+    "status": "matched",
+    "name": "Anarky: The Complete Collection",
+    "year": "2018",
+    "deck": "",
+    "volume_number": null
+  },
+  "angelus|2011": {
+    "status": "ambiguous",
+    "match_count": 3
+  },
+  "angry birds transformers: age of eggstinction|2015": {
+    "status": "matched",
+    "name": "Angry Birds Transformers: Age of Eggstinction",
+    "year": "2015",
+    "deck": "",
+    "volume_number": null
+  },
+  "animal man|1988": {
+    "status": "matched",
+    "name": "Animal Man",
+    "year": "1988",
+    "deck": "Volume 1",
+    "volume_number": 1
+  },
+  "animal man|1991": {
+    "status": "matched",
+    "name": "Animal Man",
+    "year": "1991",
+    "deck": "",
+    "volume_number": null
+  },
+  "animal man|2011": {
+    "status": "matched",
+    "name": "Animal Man",
+    "year": "2011",
+    "deck": "Volume 2",
+    "volume_number": 2
+  },
+  "animal man|2012": {
+    "status": "ambiguous",
+    "match_count": 4
+  },
+  "animal man: born to be wild|2013": {
+    "status": "matched",
+    "name": "Animal Man: Born to Be Wild",
+    "year": "2013",
+    "deck": "",
+    "volume_number": null
+  },
+  "animal man: deus ex machina|2003": {
+    "status": "matched",
+    "name": "Animal Man: Deus Ex Machina",
+    "year": "2003",
+    "deck": "",
+    "volume_number": null
+  },
+  "animal man: flesh and blood|2014": {
+    "status": "matched",
+    "name": "Animal Man: Flesh and Blood",
+    "year": "2014",
+    "deck": "",
+    "volume_number": null
+  },
+  "animal man: origin of the species|2002": {
+    "status": "matched",
+    "name": "Animal Man: Origin of the Species",
+    "year": "2002",
+    "deck": "",
+    "volume_number": null
+  },
+  "animal man: red plague|2015": {
+    "status": "matched",
+    "name": "Animal Man: Red Plague",
+    "year": "2015",
+    "deck": "",
+    "volume_number": null
+  },
+  "animal man: the meaning of flesh|2014": {
+    "status": "matched",
+    "name": "Animal Man: The Meaning of Flesh",
+    "year": "2014",
+    "deck": "",
+    "volume_number": null
+  },
+  "animal man annual|2012": {
+    "status": "matched",
+    "name": "Animal Man Annual",
+    "year": "2012",
+    "deck": "",
+    "volume_number": null
+  },
+  "animal man by grant morrison: 30th anniversary deluxe edition|2018": {
+    "status": "matched",
+    "name": "Animal Man by Grant Morrison: 30th Anniversary Deluxe Edition",
+    "year": "2018",
+    "deck": " ",
+    "volume_number": null
+  },
+  "aquaman|2003": {
+    "status": "matched",
+    "name": "Aquaman",
+    "year": "2003",
+    "deck": "Volume 6",
+    "volume_number": 6
+  },
+  "aquaman|2011": {
+    "status": "matched",
+    "name": "Aquaman",
+    "year": "2011",
+    "deck": "Volume 7",
+    "volume_number": 7
+  },
+  "aquaman|2012": {
+    "status": "ambiguous",
+    "match_count": 5
+  },
+  "aquaman|2016": {
+    "status": "matched",
+    "name": "Aquaman",
+    "year": "2016",
+    "deck": "Volume 8",
+    "volume_number": 8
+  },
+  "aquaman|2017": {
+    "status": "ambiguous",
+    "match_count": 2
+  },
+  "aquaman: a celebration of 75 years|2016": {
+    "status": "matched",
+    "name": "Aquaman: A Celebration of 75 Years",
+    "year": "2016",
+    "deck": "",
+    "volume_number": null
+  },
+  "aquaman: out of darkness|2016": {
+    "status": "ambiguous",
+    "match_count": 0
+  },
+  "aquaman: rebirth|2016": {
+    "status": "matched",
+    "name": "Aquaman: Rebirth",
+    "year": "2016",
+    "deck": "",
+    "volume_number": null
+  },
+  "aquaman: sword of atlantis|2006": {
+    "status": "matched",
+    "name": "Aquaman: Sword of Atlantis",
+    "year": "2006",
+    "deck": "",
+    "volume_number": null
+  },
+  "aquaman: the drowning|2017": {
+    "status": "ambiguous",
+    "match_count": 0
+  },
+  "aquaman: to serve and protect|2016": {
+    "status": "matched",
+    "name": "Aquaman: To Serve and Protect",
+    "year": "2016",
+    "deck": "",
+    "volume_number": null
+  },
+  "aquaman: underworld: the deluxe edition|2018": {
+    "status": "matched",
+    "name": "Aquaman: Underworld: The Deluxe Edition",
+    "year": "2018",
+    "deck": " ",
+    "volume_number": null
+  },
+  "aquaman/justice league: drowned earth special|2018": {
+    "status": "matched",
+    "name": "Aquaman/Justice League: Drowned Earth Special",
+    "year": "2018",
+    "deck": " ",
+    "volume_number": null
+  },
+  "aquaman and the others|2014": {
+    "status": "matched",
+    "name": "Aquaman and The Others",
+    "year": "2014",
+    "deck": "",
+    "volume_number": null
+  },
+  "aquaman and the others: futures end|2014": {
+    "status": "matched",
+    "name": "Aquaman and the Others: Futures End",
+    "year": "2014",
+    "deck": "",
+    "volume_number": null
+  },
+  "aquaman annual|2013": {
+    "status": "matched",
+    "name": "Aquaman Annual",
+    "year": "2013",
+    "deck": "Volume 7",
+    "volume_number": 7
+  },
+  "aquaman annual|2016": {
+    "status": "matched",
+    "name": "Aquaman Annual",
+    "year": "2016",
+    "deck": "Volume 8",
+    "volume_number": 8
+  },
+  "archie meets the punisher|1994": {
+    "status": "matched",
+    "name": "Archie Meets the Punisher",
+    "year": "1994",
+    "deck": "",
+    "volume_number": null
+  },
+  "arena|1989": {
+    "status": "ambiguous",
+    "match_count": 0
+  },
+  "arkham asylum|1989": {
+    "status": "matched",
+    "name": "Arkham Asylum",
+    "year": "1989",
+    "deck": " ",
+    "volume_number": null
+  },
+  "arkham asylum: madness|2010": {
+    "status": "matched",
+    "name": "Arkham Asylum: Madness",
+    "year": "2010",
+    "deck": "\"An original Batman graphic novel set in Arkham Asylum from Sam Kieth, creator of THE MAXX\"",
+    "volume_number": null
+  },
+  "arkham manor|2014": {
+    "status": "matched",
+    "name": "Arkham Manor",
+    "year": "2014",
+    "deck": "",
+    "volume_number": null
+  },
+  "arkham manor: endgame|2015": {
+    "status": "matched",
+    "name": "Arkham Manor: Endgame",
+    "year": "2015",
+    "deck": "",
+    "volume_number": null
+  },
+  "armageddon|1999": {
+    "status": "matched",
+    "name": "Armageddon",
+    "year": "1999",
+    "deck": "",
+    "volume_number": null
+  },
+  "army of darkness|2006": {
+    "status": "matched",
+    "name": "Army of Darkness",
+    "year": "2006",
+    "deck": "Volume 1.",
+    "volume_number": 1
+  },
+  "army of darkness|2007": {
+    "status": "matched",
+    "name": "Army of Darkness",
+    "year": "2007",
+    "deck": "Volume 2.",
+    "volume_number": 2
+  },
+  "army of darkness|2012": {
+    "status": "matched",
+    "name": "Army of Darkness",
+    "year": "2012",
+    "deck": "Volume 3.",
+    "volume_number": 3
+  },
+  "army of darkness|2014": {
+    "status": "ambiguous",
+    "match_count": 2
+  },
+  "army of darkness: ash gets hitched|2014": {
+    "status": "matched",
+    "name": "Army of Darkness: Ash Gets Hitched",
+    "year": "2014",
+    "deck": "",
+    "volume_number": null
+  },
+  "army of darkness: ash saves obama|2009": {
+    "status": "matched",
+    "name": "Army of Darkness: Ash Saves Obama",
+    "year": "2009",
+    "deck": "",
+    "volume_number": null
+  },
+  "army of darkness: ash's christmas horror|2008": {
+    "status": "matched",
+    "name": "Army of Darkness: Ash's Christmas Horror",
+    "year": "2008",
+    "deck": "",
+    "volume_number": null
+  },
+  "army of darkness: ashes 2 ashes|2004": {
+    "status": "matched",
+    "name": "Army of Darkness: Ashes 2 Ashes",
+    "year": "2004",
+    "deck": "",
+    "volume_number": null
+  },
+  "army of darkness: convention invasion|2014": {
+    "status": "matched",
+    "name": "Army of Darkness: Convention Invasion",
+    "year": "2014",
+    "deck": "",
+    "volume_number": null
+  },
+  "army of darkness: furious road|2016": {
+    "status": "matched",
+    "name": "Army of Darkness: Furious Road",
+    "year": "2016",
+    "deck": "",
+    "volume_number": null
+  },
+  "army of darkness: movie adaptation|2006": {
+    "status": "matched",
+    "name": "Army of Darkness: Movie Adaptation",
+    "year": "2006",
+    "deck": "",
+    "volume_number": null
+  },
+  "army of darkness: shop till you drop dead|2005": {
+    "status": "ambiguous",
+    "match_count": 2
+  },
+  "army of darkness/reanimator|2013": {
+    "status": "matched",
+    "name": "Army of Darkness/ReAnimator",
+    "year": "2013",
+    "deck": "",
+    "volume_number": null
+  },
+  "army of darkness / xena|2008": {
+    "status": "matched",
+    "name": "Army of Darkness / Xena",
+    "year": "2008",
+    "deck": "Volume 1.",
+    "volume_number": 1
+  },
+  "army of darkness election special|2016": {
+    "status": "matched",
+    "name": "Army of Darkness Election Special",
+    "year": "2016",
+    "deck": "",
+    "volume_number": null
+  },
+  "army of darkness sketchbook|2004": {
+    "status": "matched",
+    "name": "Army of Darkness Sketchbook",
+    "year": "2004",
+    "deck": "",
+    "volume_number": null
+  },
+  "army of darkness vs. hack/slash|2013": {
+    "status": "matched",
+    "name": "Army of Darkness vs. Hack/Slash",
+    "year": "2013",
+    "deck": "",
+    "volume_number": null
+  },
+  "army of darkness vs. re-animator|2005": {
+    "status": "matched",
+    "name": "Army of Darkness vs. Re-Animator",
+    "year": "2005",
+    "deck": "",
+    "volume_number": null
+  },
+  "art ops|2015": {
+    "status": "matched",
+    "name": "Art Ops",
+    "year": "2015",
+    "deck": "",
+    "volume_number": null
+  },
+  "art ops: how to start a riot|2016": {
+    "status": "matched",
+    "name": "Art Ops: How to Start a Riot",
+    "year": "2016",
+    "deck": "",
+    "volume_number": null
+  },
+  "art ops: popism|2016": {
+    "status": "matched",
+    "name": "Art Ops: Popism",
+    "year": "2016",
+    "deck": "",
+    "volume_number": null
+  },
+  "artifacts|2010": {
+    "status": "matched",
+    "name": "Artifacts",
+    "year": "2010",
+    "deck": "Vol 1",
+    "volume_number": null
+  },
+  "artifacts lost tales|2015": {
+    "status": "matched",
+    "name": "Artifacts Lost Tales",
+    "year": "2015",
+    "deck": "",
+    "volume_number": null
+  },
+  "artifacts origins|2012": {
+    "status": "matched",
+    "name": "Artifacts Origins",
+    "year": "2012",
+    "deck": "",
+    "volume_number": null
+  },
+  "ash and the army of darkness|2013": {
+    "status": "matched",
+    "name": "Ash and The Army of Darkness",
+    "year": "2013",
+    "deck": "",
+    "volume_number": null
+  },
+  "ash and the army of darkness annual|2014": {
+    "status": "matched",
+    "name": "Ash and the Army of Darkness Annual",
+    "year": "2014",
+    "deck": "",
+    "volume_number": null
+  },
+  "aspen seasons fall 2005|2005": {
+    "status": "matched",
+    "name": "Aspen Seasons Fall 2005",
+    "year": "2005",
+    "deck": " ",
+    "volume_number": null
+  },
+  "aspen seasons spring 2005|2005": {
+    "status": "matched",
+    "name": "Aspen Seasons Spring 2005",
+    "year": "2005",
+    "deck": " ",
+    "volume_number": null
+  },
+  "aspen seasons summer 2006|2006": {
+    "status": "matched",
+    "name": "Aspen Seasons Summer 2006",
+    "year": "2006",
+    "deck": " ",
+    "volume_number": null
+  },
+  "aspen seasons winter 2009|2009": {
+    "status": "matched",
+    "name": "Aspen Seasons Winter 2009",
+    "year": "2009",
+    "deck": " ",
+    "volume_number": null
+  },
+  "aspen sketchbook|2003": {
+    "status": "matched",
+    "name": "Aspen Sketchbook",
+    "year": "2003",
+    "deck": "",
+    "volume_number": null
+  },
+  "aspen splash: swimsuit spectacular|2008": {
+    "status": "matched",
+    "name": "Aspen Splash: Swimsuit Spectacular",
+    "year": "2008",
+    "deck": "",
+    "volume_number": null
+  },
+  "assault on new olympus prologue|2010": {
+    "status": "matched",
+    "name": "Assault on New Olympus Prologue",
+    "year": "2010",
+    "deck": "",
+    "volume_number": null
+  },
+  "astonishing|1951": {
+    "status": "matched",
+    "name": "Astonishing",
+    "year": "1951",
+    "deck": "",
+    "volume_number": null
+  },
+  "astonishing spider-man & wolverine|2010": {
+    "status": "matched",
+    "name": "Astonishing Spider-Man & Wolverine",
+    "year": "2010",
+    "deck": "",
+    "volume_number": null
+  },
+  "astonishing tales|1970": {
+    "status": "matched",
+    "name": "Astonishing Tales",
+    "year": "1970",
+    "deck": "Volume 1.",
+    "volume_number": 1
+  },
+  "astonishing tales|2009": {
+    "status": "matched",
+    "name": "Astonishing Tales",
+    "year": "2009",
+    "deck": "Volume 2.",
+    "volume_number": 2
+  },
+  "astonishing tales: boom boom & elsa|2009": {
+    "status": "matched",
+    "name": "Astonishing Tales: Boom Boom & Elsa",
+    "year": "2009",
+    "deck": "Marvel Digital Comic",
+    "volume_number": null
+  },
+  "astonishing tales: daredevil|2009": {
+    "status": "matched",
+    "name": "Astonishing Tales: Daredevil",
+    "year": "2009",
+    "deck": "Marvel Digital Comic One-Shot.",
+    "volume_number": null
+  },
+  "astonishing tales: dominic fortune|2009": {
+    "status": "matched",
+    "name": "Astonishing Tales: Dominic Fortune",
+    "year": "2009",
+    "deck": "Marvel Digital Series.",
+    "volume_number": null
+  },
+  "astonishing tales: iron man|2008": {
+    "status": "matched",
+    "name": "Astonishing Tales: Iron Man",
+    "year": "2008",
+    "deck": "Digital Comic One-Shot",
+    "volume_number": null
+  },
+  "astonishing tales: iron man 2020|2009": {
+    "status": "ambiguous",
+    "match_count": 0
+  },
+  "astonishing tales: m.o.d.o.k.|2009": {
+    "status": "matched",
+    "name": "Astonishing Tales: M.O.D.O.K.",
+    "year": "2009",
+    "deck": "Limited Series",
+    "volume_number": null
+  },
+  "astonishing tales: mojoworld|2008": {
+    "status": "matched",
+    "name": "Astonishing Tales: Mojoworld",
+    "year": "2008",
+    "deck": "Digital Series.",
+    "volume_number": null
+  },
+  "astonishing tales: sabra|2009": {
+    "status": "matched",
+    "name": "Astonishing Tales: Sabra",
+    "year": "2009",
+    "deck": "Digital One Shot",
+    "volume_number": null
+  },
+  "astonishing tales: shiver man|2009": {
+    "status": "matched",
+    "name": "Astonishing Tales: Shiver Man",
+    "year": "2009",
+    "deck": "Digital One Shot",
+    "volume_number": null
+  },
+  "astonishing tales: snowbird|2009": {
+    "status": "matched",
+    "name": "Astonishing Tales: Snowbird",
+    "year": "2009",
+    "deck": "",
+    "volume_number": null
+  },
+  "astonishing tales: spider-woman|2009": {
+    "status": "matched",
+    "name": "Astonishing Tales: Spider-Woman",
+    "year": "2009",
+    "deck": "Digital One Shot",
+    "volume_number": null
+  },
+  "astonishing tales: the thing|2009": {
+    "status": "matched",
+    "name": "Astonishing Tales: The Thing",
+    "year": "2009",
+    "deck": "One Shot",
+    "volume_number": null
+  },
+  "astonishing tales: wolverine/punisher|2008": {
+    "status": "matched",
+    "name": "Astonishing Tales: Wolverine/Punisher",
+    "year": "2008",
+    "deck": "MARVEL DIGITAL COMICS EXCLUSIVE Wolverine and Punisher go head-to-head on the streets of Madripoor, but can they stop fighting each other long enough to take down a certain green-haired femme fatale for good?!",
+    "volume_number": null
+  },
+  "astonishing thor|2011": {
+    "status": "ambiguous",
+    "match_count": 2
+  },
+  "astonishing x-men|1995": {
+    "status": "ambiguous",
+    "match_count": 2
+  },
+  "astonishing x-men|1999": {
+    "status": "matched",
+    "name": "Astonishing X-Men",
+    "year": "1999",
+    "deck": "Volume 2.",
+    "volume_number": 2
+  },
+  "astonishing x-men|2004": {
+    "status": "matched",
+    "name": "Astonishing X-Men",
+    "year": "2004",
+    "deck": "Volume 3.",
+    "volume_number": 3
+  },
+  "astonishing x-men|2017": {
+    "status": "matched",
+    "name": "Astonishing X-Men",
+    "year": "2017",
+    "deck": "Volume 4.",
+    "volume_number": 4
+  },
+  "astonishing x-men: children of the brood|2012": {
+    "status": "matched",
+    "name": "Astonishing X-Men: Children of the Brood",
+    "year": "2012",
+    "deck": "",
+    "volume_number": null
+  },
+  "astonishing x-men: dangerous|2005": {
+    "status": "matched",
+    "name": "Astonishing X-Men: Dangerous",
+    "year": "2005",
+    "deck": "",
+    "volume_number": null
+  },
+  "astonishing x-men: exalted|2012": {
+    "status": "matched",
+    "name": "Astonishing X-Men: Exalted",
+    "year": "2012",
+    "deck": "",
+    "volume_number": null
+  },
+  "astonishing x-men: exogenetic|2010": {
+    "status": "matched",
+    "name": "Astonishing X-Men: Exogenetic",
+    "year": "2010",
+    "deck": "",
+    "volume_number": null
+  },
+  "astonishing x-men: ghost box|2009": {
+    "status": "matched",
+    "name": "Astonishing X-Men: Ghost Box",
+    "year": "2009",
+    "deck": "",
+    "volume_number": null
+  },
+  "astonishing x-men: ghost boxes|2008": {
+    "status": "matched",
+    "name": "Astonishing X-Men: Ghost Boxes",
+    "year": "2008",
+    "deck": "",
+    "volume_number": null
+  },
+  "astonishing x-men: gifted|2004": {
+    "status": "matched",
+    "name": "Astonishing X-Men: Gifted",
+    "year": "2004",
+    "deck": "",
+    "volume_number": null
+  },
+  "astonishing x-men: monstrous|2011": {
+    "status": "matched",
+    "name": "Astonishing X-Men: Monstrous",
+    "year": "2011",
+    "deck": "",
+    "volume_number": null
+  },
+  "astonishing x-men: northstar|2013": {
+    "status": "matched",
+    "name": "Astonishing X-Men: Northstar",
+    "year": "2013",
+    "deck": "",
+    "volume_number": null
+  },
+  "astonishing x-men: torn|2007": {
+    "status": "matched",
+    "name": "Astonishing X-Men: Torn",
+    "year": "2007",
+    "deck": "",
+    "volume_number": null
+  },
+  "astonishing x-men: unmasked|2013": {
+    "status": "matched",
+    "name": "Astonishing X-Men: Unmasked",
+    "year": "2013",
+    "deck": "",
+    "volume_number": null
+  },
+  "astonishing x-men: unstoppable|2008": {
+    "status": "matched",
+    "name": "Astonishing X-Men: Unstoppable",
+    "year": "2008",
+    "deck": "",
+    "volume_number": null
+  },
+  "astonishing x-men: weaponized|2013": {
+    "status": "matched",
+    "name": "Astonishing X-Men: Weaponized",
+    "year": "2013",
+    "deck": "",
+    "volume_number": null
+  },
+  "astonishing x-men: xenogenesis|2010": {
+    "status": "matched",
+    "name": "Astonishing X-Men: Xenogenesis",
+    "year": "2010",
+    "deck": "",
+    "volume_number": null
+  },
+  "astonishing x-men: xenogenesis|2011": {
+    "status": "matched",
+    "name": "Astonishing X-Men: Xenogenesis",
+    "year": "2011",
+    "deck": "",
+    "volume_number": null
+  },
+  "astonishing x-men annual|2012": {
+    "status": "ambiguous",
+    "match_count": 0
+  },
+  "astonishing x-men annual|2018": {
+    "status": "matched",
+    "name": "Astonishing X-Men Annual",
+    "year": "2018",
+    "deck": " ",
+    "volume_number": null
+  },
+  "astonishing x-men by charles soule: a man called x|2018": {
+    "status": "matched",
+    "name": "Astonishing X-Men by Charles Soule: A Man Called X",
+    "year": "2018",
+    "deck": " ",
+    "volume_number": null
+  },
+  "astonishing x-men by charles soule: life of x|2018": {
+    "status": "matched",
+    "name": "Astonishing X-Men by Charles Soule: Life of X",
+    "year": "2018",
+    "deck": "",
+    "volume_number": null
+  },
+  "astonishing x-men by matt rosenberg: until our hearts stop|2019": {
+    "status": "matched",
+    "name": "Astonishing X-Men by Matt Rosenberg: Until Our Hearts Stop",
+    "year": "2019",
+    "deck": " ",
+    "volume_number": null
+  },
+  "astonishing x-men by whedon and cassaday ultimate collection|2012": {
+    "status": "matched",
+    "name": "Astonishing X-Men by Whedon and Cassaday Ultimate Collection",
+    "year": "2012",
+    "deck": "",
+    "volume_number": null
+  },
+  "astonishing x-men director's cut|2004": {
+    "status": "matched",
+    "name": "Astonishing X-Men Director's Cut",
+    "year": "2004",
+    "deck": "",
+    "volume_number": null
+  },
+  "astonishing x-men saga|2006": {
+    "status": "matched",
+    "name": "Astonishing X-Men Saga",
+    "year": "2006",
+    "deck": "",
+    "volume_number": null
+  },
+  "astro city|2013": {
+    "status": "matched",
+    "name": "Astro City",
+    "year": "2013",
+    "deck": "Continuation of Kurt Busiek and Brent Anderson's epic story.",
+    "volume_number": null
+  },
+  "asylum|1995": {
+    "status": "matched",
+    "name": "Asylum",
+    "year": "1995",
+    "deck": "",
+    "volume_number": null
+  },
+  "avatar: the last airbender - the art of the animated series|2010": {
+    "status": "matched",
+    "name": "Avatar: The Last Airbender - The Art of the Animated Series",
+    "year": "2010",
+    "deck": "",
+    "volume_number": null
+  },
+  "avengers|1996": {
+    "status": "matched",
+    "name": "Avengers",
+    "year": "1996",
+    "deck": "Volume 2.",
+    "volume_number": 2
+  },
+  "avengers|1998": {
+    "status": "matched",
+    "name": "Avengers",
+    "year": "1998",
+    "deck": "Volume 3.",
+    "volume_number": 3
+  },
+  "avengers|2010": {
+    "status": "matched",
+    "name": "Avengers",
+    "year": "2010",
+    "deck": "Volume 4.",
+    "volume_number": 4
+  },
+  "avengers|2012": {
+    "status": "ambiguous",
+    "match_count": 3
+  },
+  "avengers|2015": {
+    "status": "matched",
+    "name": "Avengers",
+    "year": "2015",
+    "deck": "One-shot.",
+    "volume_number": null
+  },
+  "avengers|2016": {
+    "status": "matched",
+    "name": "Avengers",
+    "year": "2016",
+    "deck": " ",
+    "volume_number": null
+  },
+  "avengers|2018": {
+    "status": "matched",
+    "name": "Avengers",
+    "year": "2018",
+    "deck": "",
+    "volume_number": null
+  },
+  "avengers: absolute vision|2013": {
+    "status": "matched",
+    "name": "Avengers: Absolute Vision",
+    "year": "2013",
+    "deck": "",
+    "volume_number": null
+  },
+  "avengers: age of ultron prelude - this sceptre'd isle infinite comic|2015": {
+    "status": "matched",
+    "name": "Avengers: Age of Ultron Prelude - This Sceptre'd Isle Infinite Comic",
+    "year": "2015",
+    "deck": "",
+    "volume_number": null
+  },
+  "avengers: back to basics|2018": {
+    "status": "ambiguous",
+    "match_count": 2
+  },
+  "avengers: death trap, the vault|1991": {
+    "status": "matched",
+    "name": "Avengers: Death Trap, The Vault",
+    "year": "1991",
+    "deck": "",
+    "volume_number": null
+  },
+  "avengers: endless wartime|2013": {
+    "status": "matched",
+    "name": "Avengers: Endless Wartime",
+    "year": "2013",
+    "deck": "",
+    "volume_number": null
+  },
+  "avengers: four|2017": {
+    "status": "matched",
+    "name": "Avengers: Four",
+    "year": "2017",
+    "deck": "",
+    "volume_number": null
+  },
+  "avengers: lionheart of avalon|2004": {
+    "status": "matched",
+    "name": "Avengers: Lionheart of Avalon",
+    "year": "2004",
+    "deck": "",
+    "volume_number": null
+  },
+  "avengers: millennium infinite comic|2015": {
+    "status": "matched",
+    "name": "Avengers: Millennium Infinite Comic",
+    "year": "2015",
+    "deck": "",
+    "volume_number": null
+  },
+  "avengers: no more bullying|2015": {
+    "status": "ambiguous",
+    "match_count": 2
+  },
+  "avengers: no surrender|2018": {
+    "status": "matched",
+    "name": "Avengers: No Surrender",
+    "year": "2018",
+    "deck": " ",
+    "volume_number": null
+  },
+  "avengers: no surrender free preview|2017": {
+    "status": "matched",
+    "name": "Avengers: No Surrender Free Preview",
+    "year": "2017",
+    "deck": "",
+    "volume_number": null
+  },
+  "avengers: once an invader|2004": {
+    "status": "matched",
+    "name": "Avengers: Once an Invader",
+    "year": "2004",
+    "deck": "",
+    "volume_number": null
+  },
+  "avengers: operation hydra|2015": {
+    "status": "matched",
+    "name": "Avengers: Operation Hydra",
+    "year": "2015",
+    "deck": "",
+    "volume_number": null
+  },
+  "avengers: prime|2010": {
+    "status": "matched",
+    "name": "Avengers: Prime",
+    "year": "2010",
+    "deck": "",
+    "volume_number": null
+  },
+  "avengers: rage of ultron|2015": {
+    "status": "matched",
+    "name": "Avengers: Rage of Ultron",
+    "year": "2015",
+    "deck": "",
+    "volume_number": null
+  },
+  "avengers: the children's crusade|2010": {
+    "status": "matched",
+    "name": "Avengers: The Children's Crusade",
+    "year": "2010",
+    "deck": "",
+    "volume_number": null
+  },
+  "avengers: the children's crusade - young avengers|2011": {
+    "status": "matched",
+    "name": "Avengers: The Children's Crusade - Young Avengers",
+    "year": "2011",
+    "deck": "",
+    "volume_number": null
+  },
+  "avengers: the complete collection by geoff johns|2013": {
+    "status": "matched",
+    "name": "Avengers: The Complete Collection by Geoff Johns",
+    "year": "2013",
+    "deck": "",
+    "volume_number": null
+  },
+  "avengers: the crossing|1995": {
+    "status": "matched",
+    "name": "Avengers: The Crossing",
+    "year": "1995",
+    "deck": "",
+    "volume_number": null
+  },
+  "avengers: the enemy within|2013": {
+    "status": "ambiguous",
+    "match_count": 2
+  },
+  "avengers: the initiative|2007": {
+    "status": "matched",
+    "name": "Avengers: The Initiative",
+    "year": "2007",
+    "deck": "",
+    "volume_number": null
+  },
+  "avengers: the initiative: basic training|2008": {
+    "status": "matched",
+    "name": "Avengers: The Initiative: Basic Training",
+    "year": "2008",
+    "deck": "",
+    "volume_number": null
+  },
+  "avengers: the initiative: disassembled|2009": {
+    "status": "matched",
+    "name": "Avengers: The Initiative: Disassembled",
+    "year": "2009",
+    "deck": "",
+    "volume_number": null
+  },
+  "avengers: the initiative: dreams & nightmares|2010": {
+    "status": "matched",
+    "name": "Avengers: The Initiative: Dreams & Nightmares",
+    "year": "2010",
+    "deck": "",
+    "volume_number": null
+  },
+  "avengers: the initiative: killed in action|2008": {
+    "status": "matched",
+    "name": "Avengers: The Initiative: Killed in Action",
+    "year": "2008",
+    "deck": "",
+    "volume_number": null
+  },
+  "avengers: the initiative: secret invasion|2009": {
+    "status": "matched",
+    "name": "Avengers: The Initiative: Secret Invasion",
+    "year": "2009",
+    "deck": "",
+    "volume_number": null
+  },
+  "avengers: the initiative: the complete collection|2017": {
+    "status": "matched",
+    "name": "Avengers: The Initiative: The Complete Collection",
+    "year": "2017",
+    "deck": "",
+    "volume_number": null
+  },
+  "avengers: the initiative annual|2008": {
+    "status": "matched",
+    "name": "Avengers: The Initiative Annual",
+    "year": "2008",
+    "deck": "",
+    "volume_number": null
+  },
+  "avengers: the initiative featuring reptil|2009": {
+    "status": "matched",
+    "name": "Avengers: The Initiative Featuring Reptil",
+    "year": "2009",
+    "deck": "",
+    "volume_number": null
+  },
+  "avengers: the initiative special|2009": {
+    "status": "matched",
+    "name": "Avengers: The Initiative Special",
+    "year": "2009",
+    "deck": "",
+    "volume_number": null
+  },
+  "avengers: the terminatrix objective|1993": {
+    "status": "matched",
+    "name": "Avengers: The Terminatrix Objective",
+    "year": "1993",
+    "deck": "",
+    "volume_number": null
+  },
+  "avengers: timeslide|1996": {
+    "status": "matched",
+    "name": "Avengers: Timeslide",
+    "year": "1996",
+    "deck": "",
+    "volume_number": null
+  },
+  "avengers: unleashed: kang war one|2017": {
+    "status": "matched",
+    "name": "Avengers: Unleashed: Kang War One",
+    "year": "2017",
+    "deck": "",
+    "volume_number": null
+  },
+  "avengers: unleashed: secret empire|2017": {
+    "status": "matched",
+    "name": "Avengers: Unleashed: Secret Empire",
+    "year": "2017",
+    "deck": "",
+    "volume_number": null
+  },
+  "avengers: x-sanction|2012": {
+    "status": "ambiguous",
+    "match_count": 3
+  },
+  "avengers 1999|1999": {
+    "status": "matched",
+    "name": "Avengers 1999",
+    "year": "1999",
+    "deck": "",
+    "volume_number": null
+  },
+  "avengers 2000|2000": {
+    "status": "matched",
+    "name": "Avengers 2000",
+    "year": "2000",
+    "deck": "",
+    "volume_number": null
+  },
+  "avengers 2001|2001": {
+    "status": "matched",
+    "name": "Avengers 2001",
+    "year": "2001",
+    "deck": "",
+    "volume_number": null
+  },
+  "avengers a.i.|2013": {
+    "status": "matched",
+    "name": "Avengers A.I.",
+    "year": "2013",
+    "deck": "",
+    "volume_number": null
+  },
+  "avengers academy|2010": {
+    "status": "matched",
+    "name": "Avengers Academy",
+    "year": "2010",
+    "deck": "",
+    "volume_number": null
+  },
+  "avengers academy giant-size|2011": {
+    "status": "matched",
+    "name": "Avengers Academy Giant-Size",
+    "year": "2011",
+    "deck": "",
+    "volume_number": null
+  },
+  "avengers & champions: worlds collide|2018": {
+    "status": "matched",
+    "name": "Avengers & Champions: Worlds Collide",
+    "year": "2018",
+    "deck": "",
+    "volume_number": null
+  },
+  "avengers and power pack assemble!|2006": {
+    "status": "ambiguous",
+    "match_count": 2
+  },
+  "avengers/thunderbolts|2004": {
+    "status": "matched",
+    "name": "Avengers/Thunderbolts",
+    "year": "2004",
+    "deck": "",
+    "volume_number": null
+  },
+  "avengers/thunderbolts: best intentions|2004": {
+    "status": "matched",
+    "name": "Avengers/Thunderbolts: Best Intentions",
+    "year": "2004",
+    "deck": "",
+    "volume_number": null
+  },
+  "avengers/thunderbolts:the nefaria protocols|2004": {
+    "status": "matched",
+    "name": "Avengers/Thunderbolts:The Nefaria Protocols",
+    "year": "2004",
+    "deck": "",
+    "volume_number": null
+  },
+  "avengers/ultraforce|1995": {
+    "status": "matched",
+    "name": "Avengers/Ultraforce",
+    "year": "1995",
+    "deck": "",
+    "volume_number": null
+  },
+  "avengers & x-men: axis|2014": {
+    "status": "matched",
+    "name": "Avengers & X-Men: Axis",
+    "year": "2014",
+    "deck": "",
+    "volume_number": null
+  },
+  "avengers/x-men: utopia|2009": {
+    "status": "matched",
+    "name": "Avengers/X-Men: Utopia",
+    "year": "2009",
+    "deck": "",
+    "volume_number": null
+  },
+  "avengers annual|2012": {
+    "status": "matched",
+    "name": "Avengers Annual",
+    "year": "2012",
+    "deck": "",
+    "volume_number": null
+  },
+  "avengers annual|2013": {
+    "status": "ambiguous",
+    "match_count": 0
+  },
+  "avengers arena|2013": {
+    "status": "matched",
+    "name": "Avengers Arena",
+    "year": "2013",
+    "deck": "",
+    "volume_number": null
+  },
+  "avengers assemble|2010": {
+    "status": "ambiguous",
+    "match_count": 2
+  },
+  "avengers assemble|2012": {
+    "status": "ambiguous",
+    "match_count": 2
+  },
+  "avengers assemble annual|2013": {
+    "status": "matched",
+    "name": "Avengers Assemble Annual",
+    "year": "2013",
+    "deck": "",
+    "volume_number": null
+  },
+  "avengers by jason aaron: challenge of the ghost riders|2020": {
+    "status": "ambiguous",
+    "match_count": 0
+  },
+  "avengers by jason aaron: the age of khonshu|2021": {
+    "status": "ambiguous",
+    "match_count": 0
+  },
+  "avengers disassembled|2006": {
+    "status": "matched",
+    "name": "Avengers Disassembled",
+    "year": "2006",
+    "deck": " ",
+    "volume_number": null
+  },
+  "avengers finale|2005": {
+    "status": "matched",
+    "name": "Avengers Finale",
+    "year": "2005",
+    "deck": "",
+    "volume_number": null
+  },
+  "avengers forever|1998": {
+    "status": "ambiguous",
+    "match_count": 0
+  },
+  "avengers icons: the vision|2002": {
+    "status": "matched",
+    "name": "Avengers Icons: The Vision",
+    "year": "2002",
+    "deck": "",
+    "volume_number": null
+  },
+  "avengers icons: tigra|2002": {
+    "status": "ambiguous",
+    "match_count": 0
+  },
+  "avengers infinity|2000": {
+    "status": "matched",
+    "name": "Avengers Infinity",
+    "year": "2000",
+    "deck": "",
+    "volume_number": null
+  },
+  "avengers log|1994": {
+    "status": "matched",
+    "name": "Avengers Log",
+    "year": "1994",
+    "deck": "",
+    "volume_number": null
+  },
+  "avengers mech strike|2021": {
+    "status": "ambiguous",
+    "match_count": 2
+  },
+  "avengers origins: ant-man & the wasp|2012": {
+    "status": "matched",
+    "name": "Avengers Origins: Ant-Man & The Wasp",
+    "year": "2012",
+    "deck": "",
+    "volume_number": null
+  },
+  "avengers origins: luke cage|2012": {
+    "status": "matched",
+    "name": "Avengers Origins: Luke Cage",
+    "year": "2012",
+    "deck": "",
+    "volume_number": null
+  },
+  "avengers origins: scarlet witch & quicksilver|2012": {
+    "status": "matched",
+    "name": "Avengers Origins: Scarlet Witch & Quicksilver",
+    "year": "2012",
+    "deck": "one shot featuring Scarlet Witch & Quicksilver",
+    "volume_number": null
+  },
+  "avengers origins: thor|2012": {
+    "status": "matched",
+    "name": "Avengers Origins: Thor",
+    "year": "2012",
+    "deck": "Marvel One-Shot Avengers Origins for Thor.",
+    "volume_number": null
+  },
+  "avengers origins: vision|2012": {
+    "status": "matched",
+    "name": "Avengers Origins: Vision",
+    "year": "2012",
+    "deck": "",
+    "volume_number": null
+  },
+  "avengers spotlight|1989": {
+    "status": "matched",
+    "name": "Avengers Spotlight",
+    "year": "1989",
+    "deck": "",
+    "volume_number": null
+  },
+  "avengers standoff: welcome to pleasant hill|2016": {
+    "status": "matched",
+    "name": "Avengers Standoff: Welcome to Pleasant Hill",
+    "year": "2016",
+    "deck": "",
+    "volume_number": null
+  },
+  "avengers strikefile|1994": {
+    "status": "matched",
+    "name": "Avengers Strikefile",
+    "year": "1994",
+    "deck": "",
+    "volume_number": null
+  },
+  "avengers undercover|2014": {
+    "status": "matched",
+    "name": "Avengers Undercover",
+    "year": "2014",
+    "deck": "Which hero will become a villain!",
+    "volume_number": null
+  },
+  "avengers unplugged|1995": {
+    "status": "matched",
+    "name": "Avengers Unplugged",
+    "year": "1995",
+    "deck": "",
+    "volume_number": null
+  },
+  "avengers vs infinity|2015": {
+    "status": "ambiguous",
+    "match_count": 0
+  },
+  "avengers vs x-men: x-men legacy|2013": {
+    "status": "matched",
+    "name": "Avengers Vs X-Men: X-Men Legacy",
+    "year": "2013",
+    "deck": "",
+    "volume_number": null
+  },
+  "avengers vs x-men companion|2013": {
+    "status": "ambiguous",
+    "match_count": 2
+  },
+  "avengers vs. thanos|2018": {
+    "status": "matched",
+    "name": "Avengers vs. Thanos",
+    "year": "2018",
+    "deck": "",
+    "volume_number": null
+  },
+  "avengers vs. x-men|2012": {
+    "status": "ambiguous",
+    "match_count": 6
+  },
+  "avengers vs. x-men: infinite|2012": {
+    "status": "matched",
+    "name": "Avengers Vs. X-Men: Infinite",
+    "year": "2012",
+    "deck": "",
+    "volume_number": null
+  },
+  "avengers west coast annual|1989": {
+    "status": "ambiguous",
+    "match_count": 0
+  },
+  "avengers world|2014": {
+    "status": "ambiguous",
+    "match_count": 2
+  },
+  "avenging spider-man|2011": {
+    "status": "ambiguous",
+    "match_count": 0
+  },
+  "avenging spider-man: my friends can beat up your friends|2012": {
+    "status": "matched",
+    "name": "Avenging Spider-Man: My Friends Can Beat Up Your Friends",
+    "year": "2012",
+    "deck": "",
+    "volume_number": null
+  },
+  "avenging spider-man: the complete collection|2019": {
+    "status": "matched",
+    "name": "Avenging Spider-Man: The Complete Collection",
+    "year": "2019",
+    "deck": " ",
+    "volume_number": null
+  },
+  "avenging spider-man: the good, the green and the ugly|2013": {
+    "status": "matched",
+    "name": "Avenging Spider-Man: The Good, the Green and the Ugly",
+    "year": "2013",
+    "deck": "",
+    "volume_number": null
+  },
+  "avenging spider-man annual|2012": {
+    "status": "matched",
+    "name": "Avenging Spider-Man Annual",
+    "year": "2012",
+    "deck": "",
+    "volume_number": null
+  },
+  "axis: carnage|2014": {
+    "status": "matched",
+    "name": "Axis: Carnage",
+    "year": "2014",
+    "deck": "",
+    "volume_number": null
+  },
+  "axis: carnage & hobgoblin|2015": {
+    "status": "matched",
+    "name": "Axis: Carnage & Hobgoblin",
+    "year": "2015",
+    "deck": "",
+    "volume_number": null
+  },
+  "b&v friends forever|2018": {
+    "status": "matched",
+    "name": "B&V Friends Forever",
+    "year": "2018",
+    "deck": "",
+    "volume_number": null
+  },
+  "baby's first deadpool book|1998": {
+    "status": "matched",
+    "name": "Baby's First Deadpool Book",
+    "year": "1998",
+    "deck": "",
+    "volume_number": null
+  },
+  "backlash/spider-man|1996": {
+    "status": "matched",
+    "name": "Backlash/Spider-Man",
+    "year": "1996",
+    "deck": "",
+    "volume_number": null
+  },
+  "bad kitty|2001": {
+    "status": "matched",
+    "name": "Bad Kitty",
+    "year": "2001",
+    "deck": "",
+    "volume_number": null
+  },
+  "bad kitty: reloaded|2001": {
+    "status": "matched",
+    "name": "Bad Kitty: Reloaded",
+    "year": "2001",
+    "deck": "",
+    "volume_number": null
+  },
+  "baja|2011": {
+    "status": "matched",
+    "name": "Baja",
+    "year": "2011",
+    "deck": "",
+    "volume_number": null
+  },
+  "bakuon rettô|2008": {
+    "status": "matched",
+    "name": "Bakuon Rettô",
+    "year": "2008",
+    "deck": " ",
+    "volume_number": null
+  },
+  "ballistic|1995": {
+    "status": "matched",
+    "name": "Ballistic",
+    "year": "1995",
+    "deck": "",
+    "volume_number": null
+  },
+  "ballistic / wolverine|1997": {
+    "status": "matched",
+    "name": "Ballistic / Wolverine",
+    "year": "1997",
+    "deck": "",
+    "volume_number": null
+  },
+  "ballistic imagery|1996": {
+    "status": "matched",
+    "name": "Ballistic Imagery",
+    "year": "1996",
+    "deck": "",
+    "volume_number": null
+  },
+  "barkham asylum|2024": {
+    "status": "matched",
+    "name": "Barkham Asylum",
+    "year": "2024",
+    "deck": "",
+    "volume_number": null
+  },
+  "bat-mite|2015": {
+    "status": "matched",
+    "name": "Bat-Mite",
+    "year": "2015",
+    "deck": "",
+    "volume_number": null
+  },
+  "bat-mite|2016": {
+    "status": "matched",
+    "name": "Bat-Mite",
+    "year": "2016",
+    "deck": "",
+    "volume_number": null
+  },
+  "batgirl|2009": {
+    "status": "matched",
+    "name": "Batgirl",
+    "year": "2009",
+    "deck": "Volume 3",
+    "volume_number": 3
+  },
+  "batgirl|2011": {
+    "status": "matched",
+    "name": "Batgirl",
+    "year": "2011",
+    "deck": "Volume 4.",
+    "volume_number": 4
+  },
+  "batgirl: endgame|2015": {
+    "status": "matched",
+    "name": "Batgirl: Endgame",
+    "year": "2015",
+    "deck": "",
+    "volume_number": null
+  },
+  "batgirl annual|2012": {
+    "status": "matched",
+    "name": "Batgirl Annual",
+    "year": "2012",
+    "deck": "Volume 4",
+    "volume_number": 4
+  },
+  "batman '66 meets wonder woman '77|2016": {
+    "status": "matched",
+    "name": "Batman '66 Meets Wonder Woman '77",
+    "year": "2016",
+    "deck": "",
+    "volume_number": null
+  },
+  "batman '66 meets wonder woman '77|2017": {
+    "status": "ambiguous",
+    "match_count": 2
+  },
+  "batman|1940": {
+    "status": "matched",
+    "name": "Batman",
+    "year": "1940",
+    "deck": "Volume 1.",
+    "volume_number": 1
+  },
+  "batman|2011": {
+    "status": "ambiguous",
+    "match_count": 2
+  },
+  "batman|2016": {
+    "status": "matched",
+    "name": "Batman",
+    "year": "2016",
+    "deck": "Volume 3",
+    "volume_number": 3
+  },
+  "batman: a lot of li'l gotham|2018": {
+    "status": "matched",
+    "name": "Batman: A Lot of Li'l Gotham",
+    "year": "2018",
+    "deck": " ",
+    "volume_number": null
+  },
+  "batman: arkham asylum|2020": {
+    "status": "matched",
+    "name": "Batman: Arkham Asylum",
+    "year": "2020",
+    "deck": " ",
+    "volume_number": null
+  },
+  "batman: arkham asylum - the 25th anniversary deluxe edition|2014": {
+    "status": "matched",
+    "name": "Batman: Arkham Asylum - The 25th Anniversary Deluxe Edition",
+    "year": "2014",
+    "deck": "",
+    "volume_number": null
+  },
+  "batman: arkham asylum - the road to arkham|2009": {
+    "status": "matched",
+    "name": "Batman: Arkham Asylum - The Road to Arkham",
+    "year": "2009",
+    "deck": "",
+    "volume_number": null
+  },
+  "batman: arkham asylum 15th anniversary edition|2004": {
+    "status": "matched",
+    "name": "Batman: Arkham Asylum 15th Anniversary Edition",
+    "year": "2004",
+    "deck": "",
+    "volume_number": null
+  },
+  "batman: arkham knight: genesis|2015": {
+    "status": "matched",
+    "name": "Batman: Arkham Knight: Genesis",
+    "year": "2015",
+    "deck": "",
+    "volume_number": null
+  },
+  "batman: arkham knight genesis|2016": {
+    "status": "matched",
+    "name": "Batman: Arkham Knight Genesis",
+    "year": "2016",
+    "deck": "",
+    "volume_number": null
+  },
+  "batman - detective comics|2012": {
+    "status": "matched",
+    "name": "Batman - Detective Comics",
+    "year": "2012",
+    "deck": "",
+    "volume_number": null
+  },
+  "batman: endgame special edition|2015": {
+    "status": "matched",
+    "name": "Batman: Endgame Special Edition",
+    "year": "2015",
+    "deck": "",
+    "volume_number": null
+  },
+  "batman: gotham after midnight|2008": {
+    "status": "matched",
+    "name": "Batman: Gotham After Midnight",
+    "year": "2008",
+    "deck": "",
+    "volume_number": null
+  },
+  "batman: haunted gotham|2000": {
+    "status": "matched",
+    "name": "Batman: Haunted Gotham",
+    "year": "2000",
+    "deck": "",
+    "volume_number": null
+  },
+  "batman: joker's asylum|2022": {
+    "status": "matched",
+    "name": "Batman: Joker's Asylum",
+    "year": "2022",
+    "deck": "",
+    "volume_number": null
+  },
+  "batman: joker's daughter|2014": {
+    "status": "matched",
+    "name": "Batman: Joker's Daughter",
+    "year": "2014",
+    "deck": "",
+    "volume_number": null
+  },
+  "batman: legends of the dark knight|1992": {
+    "status": "matched",
+    "name": "Batman: Legends of the Dark Knight",
+    "year": "1992",
+    "deck": "",
+    "volume_number": null
+  },
+  "batman: li'l gotham|2012": {
+    "status": "matched",
+    "name": "Batman: Li'l Gotham",
+    "year": "2012",
+    "deck": "",
+    "volume_number": null
+  },
+  "batman: li'l gotham: calendar daze|2021": {
+    "status": "matched",
+    "name": "Batman: Li'l Gotham: Calendar Daze",
+    "year": "2021",
+    "deck": " ",
+    "volume_number": null
+  },
+  "batman: li'l gotham batman day 2018|2018": {
+    "status": "matched",
+    "name": "Batman: Li'l Gotham Batman Day 2018",
+    "year": "2018",
+    "deck": " ",
+    "volume_number": null
+  },
+  "batman/lobo|2000": {
+    "status": "matched",
+    "name": "Batman/Lobo",
+    "year": "2000",
+    "deck": "",
+    "volume_number": null
+  },
+  "batman/lobo: deadly serious|2007": {
+    "status": "matched",
+    "name": "Batman/Lobo: Deadly Serious",
+    "year": "2007",
+    "deck": "",
+    "volume_number": null
+  },
+  "batman: lost|2017": {
+    "status": "matched",
+    "name": "Batman: Lost",
+    "year": "2017",
+    "deck": "",
+    "volume_number": null
+  },
+  "batman: prelude to the wedding: red hood vs. anarky|2018": {
+    "status": "matched",
+    "name": "Batman: Prelude to the Wedding: Red Hood vs. Anarky",
+    "year": "2018",
+    "deck": " ",
+    "volume_number": null
+  },
+  "batman: rebirth|2016": {
+    "status": "ambiguous",
+    "match_count": 2
+  },
+  "batman: secrets|2006": {
+    "status": "matched",
+    "name": "Batman: Secrets",
+    "year": "2006",
+    "deck": "",
+    "volume_number": null
+  },
+  "batman: the dark knight|2011": {
+    "status": "ambiguous",
+    "match_count": 2
+  },
+  "batman: the dark knight annual|2013": {
+    "status": "matched",
+    "name": "Batman: The Dark Knight Annual",
+    "year": "2013",
+    "deck": "Volume 2",
+    "volume_number": 2
+  },
+  "batman: the dawnbreaker|2017": {
+    "status": "matched",
+    "name": "Batman: The Dawnbreaker",
+    "year": "2017",
+    "deck": "",
+    "volume_number": null
+  },
+  "batman: the devastator|2017": {
+    "status": "matched",
+    "name": "Batman: The Devastator",
+    "year": "2017",
+    "deck": "",
+    "volume_number": null
+  },
+  "batman: the drowned|2017": {
+    "status": "matched",
+    "name": "Batman: The Drowned",
+    "year": "2017",
+    "deck": "",
+    "volume_number": null
+  },
+  "batman: the man who laughs|2005": {
+    "status": "matched",
+    "name": "Batman: The Man Who Laughs",
+    "year": "2005",
+    "deck": "",
+    "volume_number": null
+  },
+  "batman: the man who laughs: the deluxe edition|2020": {
+    "status": "matched",
+    "name": "Batman: The Man Who Laughs: The Deluxe Edition",
+    "year": "2020",
+    "deck": " ",
+    "volume_number": null
+  },
+  "batman: the merciless|2017": {
+    "status": "matched",
+    "name": "Batman: The Merciless",
+    "year": "2017",
+    "deck": "",
+    "volume_number": null
+  },
+  "batman: the murder machine|2017": {
+    "status": "matched",
+    "name": "Batman: The Murder Machine",
+    "year": "2017",
+    "deck": "",
+    "volume_number": null
+  },
+  "batman: the red death|2017": {
+    "status": "matched",
+    "name": "Batman: The Red Death",
+    "year": "2017",
+    "deck": "",
+    "volume_number": null
+  },
+  "batman: venom|1993": {
+    "status": "matched",
+    "name": "Batman: Venom",
+    "year": "1993",
+    "deck": "",
+    "volume_number": null
+  },
+  "batman 1 batman day special edition|2016": {
+    "status": "matched",
+    "name": "Batman 1 Batman Day Special Edition",
+    "year": "2016",
+    "deck": "",
+    "volume_number": null
+  },
+  "batman 2021 annual|2021": {
+    "status": "matched",
+    "name": "Batman 2021 Annual",
+    "year": "2021",
+    "deck": "",
+    "volume_number": null
+  },
+  "batman 2022 annual|2022": {
+    "status": "matched",
+    "name": "Batman 2022 Annual",
+    "year": "2022",
+    "deck": "",
+    "volume_number": null
+  },
+  "batman 80-page giant|1998": {
+    "status": "matched",
+    "name": "Batman 80-Page Giant",
+    "year": "1998",
+    "deck": "Volume 1",
+    "volume_number": 1
+  },
+  "batman 80-page giant|2010": {
+    "status": "matched",
+    "name": "Batman 80-Page Giant",
+    "year": "2010",
+    "deck": "Volume 2",
+    "volume_number": 2
+  },
+  "batman & dracula: red rain|1991": {
+    "status": "matched",
+    "name": "Batman & Dracula: Red Rain",
+    "year": "1991",
+    "deck": "",
+    "volume_number": null
+  },
+  "batman/punisher: lake of fire|1994": {
+    "status": "matched",
+    "name": "Batman/Punisher: Lake of Fire",
+    "year": "1994",
+    "deck": "",
+    "volume_number": null
+  },
+  "batman and robin|2011": {
+    "status": "matched",
+    "name": "Batman and Robin",
+    "year": "2011",
+    "deck": "Volume 2.",
+    "volume_number": 2
+  },
+  "batman and robin annual|2013": {
+    "status": "matched",
+    "name": "Batman and Robin Annual",
+    "year": "2013",
+    "deck": "Volume 2",
+    "volume_number": 2
+  },
+  "batman & robin eternal|2015": {
+    "status": "matched",
+    "name": "Batman & Robin Eternal",
+    "year": "2015",
+    "deck": "",
+    "volume_number": null
+  },
+  "batman/superman|2013": {
+    "status": "ambiguous",
+    "match_count": 3
+  },
+  "batman/superman annual|2014": {
+    "status": "matched",
+    "name": "Batman/Superman Annual",
+    "year": "2014",
+    "deck": "Volume 1",
+    "volume_number": 1
+  },
+  "batman and the outsiders|1983": {
+    "status": "matched",
+    "name": "Batman and the Outsiders",
+    "year": "1983",
+    "deck": "Volume 1",
+    "volume_number": 1
+  },
+  "batman and the outsiders|2007": {
+    "status": "matched",
+    "name": "Batman and the Outsiders",
+    "year": "2007",
+    "deck": "Volume 2",
+    "volume_number": 2
+  },
+  "batman and the outsiders annual|1984": {
+    "status": "matched",
+    "name": "Batman and the Outsiders Annual",
+    "year": "1984",
+    "deck": "",
+    "volume_number": null
+  },
+  "batman and the outsiders special|2009": {
+    "status": "matched",
+    "name": "Batman and the Outsiders Special",
+    "year": "2009",
+    "deck": "",
+    "volume_number": null
+  },
+  "batman annual|1959": {
+    "status": "matched",
+    "name": "Batman Annual",
+    "year": "1959",
+    "deck": "This is the British series of Batman Annuals, published by Atlas Publishing (UK).",
+    "volume_number": null
+  },
+  "batman annual|1961": {
+    "status": "matched",
+    "name": "Batman Annual",
+    "year": "1961",
+    "deck": "",
+    "volume_number": null
+  },
+  "batman annual|2012": {
+    "status": "matched",
+    "name": "Batman Annual",
+    "year": "2012",
+    "deck": "Volume 2",
+    "volume_number": 2
+  },
+  "batman annual|2016": {
+    "status": "matched",
+    "name": "Batman Annual",
+    "year": "2016",
+    "deck": "Volume 3",
+    "volume_number": 3
+  },
+  "batman arkham asylum: living hell - the deluxe edition|2014": {
+    "status": "matched",
+    "name": "Batman Arkham Asylum: Living Hell - The Deluxe Edition",
+    "year": "2014",
+    "deck": "",
+    "volume_number": null
+  },
+  "batman beyond|2011": {
+    "status": "matched",
+    "name": "Batman Beyond",
+    "year": "2011",
+    "deck": "Volume 4",
+    "volume_number": 4
+  },
+  "batman black and white|2013": {
+    "status": "matched",
+    "name": "Batman Black and White",
+    "year": "2013",
+    "deck": "Volume 2",
+    "volume_number": 2
+  },
+  "batman eternal|2014": {
+    "status": "ambiguous",
+    "match_count": 2
+  },
+  "batman incorporated|2011": {
+    "status": "ambiguous",
+    "match_count": 2
+  },
+  "batman incorporated: demon star|2013": {
+    "status": "ambiguous",
+    "match_count": 0
+  },
+  "batman incorporated: gotham's most wanted|2013": {
+    "status": "ambiguous",
+    "match_count": 0
+  },
+  "batman secret files: miracle molly|2021": {
+    "status": "matched",
+    "name": "Batman Secret Files: Miracle Molly",
+    "year": "2021",
+    "deck": " ",
+    "volume_number": null
+  },
+  "batman special|1984": {
+    "status": "matched",
+    "name": "Batman Special",
+    "year": "1984",
+    "deck": "",
+    "volume_number": null
+  },
+  "batman zero year director's cut|2013": {
+    "status": "matched",
+    "name": "Batman Zero Year Director's Cut",
+    "year": "2013",
+    "deck": "",
+    "volume_number": null
+  },
+  "batman, incorporated|2012": {
+    "status": "matched",
+    "name": "Batman, Incorporated",
+    "year": "2012",
+    "deck": "Volume 2.",
+    "volume_number": 2
+  },
+  "batman, incorporated: leviathan strikes|2012": {
+    "status": "matched",
+    "name": "Batman, Incorporated: Leviathan Strikes",
+    "year": "2012",
+    "deck": "",
+    "volume_number": null
+  },
+  "batman, incorporated deluxe edition|2012": {
+    "status": "matched",
+    "name": "Batman, Incorporated Deluxe Edition",
+    "year": "2012",
+    "deck": "",
+    "volume_number": null
+  },
+  "batman, incorporated special|2013": {
+    "status": "matched",
+    "name": "Batman, Incorporated Special",
+    "year": "2013",
+    "deck": "",
+    "volume_number": null
+  },
+  "battle beasts|2012": {
+    "status": "ambiguous",
+    "match_count": 2
+  },
+  "battle of the planets: manga|2003": {
+    "status": "matched",
+    "name": "Battle of the Planets: Manga",
+    "year": "2003",
+    "deck": "",
+    "volume_number": null
+  },
+  "battle of the planets: princess|2005": {
+    "status": "matched",
+    "name": "Battle of the Planets: Princess",
+    "year": "2005",
+    "deck": "",
+    "volume_number": null
+  },
+  "battle of the planets / witchblade|2003": {
+    "status": "matched",
+    "name": "Battle of the Planets / Witchblade",
+    "year": "2003",
+    "deck": "",
+    "volume_number": null
+  },
+  "battletide|1992": {
+    "status": "matched",
+    "name": "BattleTide",
+    "year": "1992",
+    "deck": "",
+    "volume_number": null
+  },
+  "battletide ii|1993": {
+    "status": "matched",
+    "name": "BattleTide II",
+    "year": "1993",
+    "deck": "",
+    "volume_number": null
+  },
+  "batwing|2011": {
+    "status": "matched",
+    "name": "Batwing",
+    "year": "2011",
+    "deck": "",
+    "volume_number": null
+  },
+  "batwoman|2011": {
+    "status": "matched",
+    "name": "Batwoman",
+    "year": "2011",
+    "deck": "Volume 1.",
+    "volume_number": 1
+  },
+  "batwoman: futures end|2014": {
+    "status": "matched",
+    "name": "Batwoman: Futures End",
+    "year": "2014",
+    "deck": "",
+    "volume_number": null
+  },
+  "batwoman annual|2014": {
+    "status": "matched",
+    "name": "Batwoman Annual",
+    "year": "2014",
+    "deck": "Volume 1",
+    "volume_number": 1
+  },
+  "bàoyīn lièdǎo|2007": {
+    "status": "matched",
+    "name": "Bàoyīn Lièdǎo",
+    "year": "2007",
+    "deck": "",
+    "volume_number": null
+  },
+  "bedlam|2000": {
+    "status": "matched",
+    "name": "Bedlam",
+    "year": "2000",
+    "deck": "",
+    "volume_number": null
+  },
+  "before the fantastic four: the storms|2000": {
+    "status": "matched",
+    "name": "Before the Fantastic Four: The Storms",
+    "year": "2000",
+    "deck": "",
+    "volume_number": null
+  },
+  "ben reilly: scarlet spider|2017": {
+    "status": "matched",
+    "name": "Ben Reilly: Scarlet Spider",
+    "year": "2017",
+    "deck": "",
+    "volume_number": null
+  },
+  "ben reilly: scarlet spider: back in the hood|2017": {
+    "status": "matched",
+    "name": "Ben Reilly: Scarlet Spider: Back In The Hood",
+    "year": "2017",
+    "deck": "",
+    "volume_number": null
+  },
+  "ben reilly: scarlet spider: damnation|2018": {
+    "status": "matched",
+    "name": "Ben Reilly: Scarlet Spider: Damnation",
+    "year": "2018",
+    "deck": " ",
+    "volume_number": null
+  },
+  "ben reilly: scarlet spider: deal with the devil|2019": {
+    "status": "matched",
+    "name": "Ben Reilly: Scarlet Spider: Deal With The Devil",
+    "year": "2019",
+    "deck": " ",
+    "volume_number": null
+  },
+  "ben reilly: scarlet spider: death's sting|2018": {
+    "status": "matched",
+    "name": "Ben Reilly: Scarlet Spider: Death's Sting",
+    "year": "2018",
+    "deck": "",
+    "volume_number": null
+  },
+  "ben reilly: scarlet spider: the slingers return|2018": {
+    "status": "matched",
+    "name": "Ben Reilly: Scarlet Spider: The Slingers Return",
+    "year": "2018",
+    "deck": " ",
+    "volume_number": null
+  },
+  "ben reilly scarlet spider - marvel legacy primer pages|2017": {
+    "status": "matched",
+    "name": "Ben Reilly Scarlet Spider - Marvel Legacy Primer Pages",
+    "year": "2017",
+    "deck": "",
+    "volume_number": null
+  },
+  "beware the creeper|1968": {
+    "status": "matched",
+    "name": "Beware the Creeper",
+    "year": "1968",
+    "deck": "Volume 1",
+    "volume_number": 1
+  },
+  "beware the creeper|2003": {
+    "status": "matched",
+    "name": "Beware the Creeper",
+    "year": "2003",
+    "deck": "Volume 2",
+    "volume_number": 2
+  },
+  "big numbers|1990": {
+    "status": "matched",
+    "name": "Big Numbers",
+    "year": "1990",
+    "deck": "",
+    "volume_number": null
+  },
+  "big tiddie goth girlfriend on the moon!|2022": {
+    "status": "matched",
+    "name": "Big Tiddie Goth Girlfriend on the Moon!",
+    "year": "2022",
+    "deck": "",
+    "volume_number": null
+  },
+  "birds of prey|2011": {
+    "status": "matched",
+    "name": "Birds of Prey",
+    "year": "2011",
+    "deck": "Volume 3.",
+    "volume_number": 3
+  },
+  "birds of prey: black canary|2020": {
+    "status": "matched",
+    "name": "Birds of Prey: Black Canary",
+    "year": "2020",
+    "deck": " ",
+    "volume_number": null
+  },
+  "bishop: the last x-man|1999": {
+    "status": "matched",
+    "name": "Bishop: The Last X-Man",
+    "year": "1999",
+    "deck": "",
+    "volume_number": null
+  },
+  "bittersweet vows|2021": {
+    "status": "ambiguous",
+    "match_count": 2
+  },
+  "bizarro|2015": {
+    "status": "matched",
+    "name": "Bizarro",
+    "year": "2015",
+    "deck": "",
+    "volume_number": null
+  },
+  "bizarro|2016": {
+    "status": "ambiguous",
+    "match_count": 2
+  },
+  "bizarro comics: the deluxe edition|2021": {
+    "status": "matched",
+    "name": "Bizarro Comics: The Deluxe Edition",
+    "year": "2021",
+    "deck": " ",
+    "volume_number": null
+  },
+  "bizarro comics!|2001": {
+    "status": "matched",
+    "name": "Bizarro Comics!",
+    "year": "2001",
+    "deck": "",
+    "volume_number": null
+  },
+  "bizarro world|2005": {
+    "status": "matched",
+    "name": "Bizarro World",
+    "year": "2005",
+    "deck": "",
+    "volume_number": null
+  },
+  "black adam: the justice society files|2022": {
+    "status": "matched",
+    "name": "Black Adam: The Justice Society Files",
+    "year": "2022",
+    "deck": "",
+    "volume_number": null
+  },
+  "black axe|1993": {
+    "status": "matched",
+    "name": "Black Axe",
+    "year": "1993",
+    "deck": "",
+    "volume_number": null
+  },
+  "black betty|2018": {
+    "status": "ambiguous",
+    "match_count": 2
+  },
+  "black canary|1991": {
+    "status": "matched",
+    "name": "Black Canary",
+    "year": "1991",
+    "deck": "Volume 1.",
+    "volume_number": 1
+  },
+  "black canary|1993": {
+    "status": "matched",
+    "name": "Black Canary",
+    "year": "1993",
+    "deck": "Volume 2.",
+    "volume_number": 2
+  },
+  "black canary|2007": {
+    "status": "matched",
+    "name": "Black Canary",
+    "year": "2007",
+    "deck": "Volume 3.",
+    "volume_number": 3
+  },
+  "black canary|2015": {
+    "status": "matched",
+    "name": "Black Canary",
+    "year": "2015",
+    "deck": "Volume 4.",
+    "volume_number": 4
+  },
+  "black canary|2016": {
+    "status": "matched",
+    "name": "Black Canary",
+    "year": "2016",
+    "deck": "",
+    "volume_number": null
+  },
+  "black canary: ignite|2019": {
+    "status": "matched",
+    "name": "Black Canary: Ignite",
+    "year": "2019",
+    "deck": " ",
+    "volume_number": null
+  },
+  "black canary: new killer star|2016": {
+    "status": "ambiguous",
+    "match_count": 0
+  },
+  "black canary/oracle: birds of prey|1996": {
+    "status": "matched",
+    "name": "Black Canary/Oracle: Birds of Prey",
+    "year": "1996",
+    "deck": "",
+    "volume_number": null
+  },
+  "black canary and zatanna: bloodspell|2014": {
+    "status": "matched",
+    "name": "Black Canary and Zatanna: Bloodspell",
+    "year": "2014",
+    "deck": "",
+    "volume_number": null
+  },
+  "black hammer|2016": {
+    "status": "matched",
+    "name": "Black Hammer",
+    "year": "2016",
+    "deck": "",
+    "volume_number": null
+  },
+  "black hammer: age of doom|2018": {
+    "status": "matched",
+    "name": "Black Hammer: Age of Doom",
+    "year": "2018",
+    "deck": "",
+    "volume_number": null
+  },
+  "black hammer: age of doom part i|2019": {
+    "status": "matched",
+    "name": "Black Hammer: Age of Doom Part I",
+    "year": "2019",
+    "deck": " ",
+    "volume_number": null
+  },
+  "black hammer: age of doom part ii|2020": {
+    "status": "matched",
+    "name": "Black Hammer: Age of Doom Part II",
+    "year": "2020",
+    "deck": " ",
+    "volume_number": null
+  },
+  "black hammer: cthu-louise|2018": {
+    "status": "matched",
+    "name": "Black Hammer: Cthu-Louise",
+    "year": "2018",
+    "deck": " ",
+    "volume_number": null
+  },
+  "black hammer/justice league: hammer of justice!|2019": {
+    "status": "matched",
+    "name": "Black Hammer/Justice League: Hammer of Justice!",
+    "year": "2019",
+    "deck": " ",
+    "volume_number": null
+  },
+  "black hammer: secret origins|2017": {
+    "status": "ambiguous",
+    "match_count": 0
+  },
+  "black hammer: spiral city|2024": {
+    "status": "matched",
+    "name": "Black Hammer: Spiral City",
+    "year": "2024",
+    "deck": " ",
+    "volume_number": null
+  },
+  "black hammer: the end|2023": {
+    "status": "matched",
+    "name": "Black Hammer: The End",
+    "year": "2023",
+    "deck": "",
+    "volume_number": null
+  },
+  "black hammer: the end|2024": {
+    "status": "ambiguous",
+    "match_count": 0
+  },
+  "black hammer: the event|2017": {
+    "status": "ambiguous",
+    "match_count": 0
+  },
+  "black hammer: visions|2021": {
+    "status": "ambiguous",
+    "match_count": 2
+  },
+  "black hammer '45|2019": {
+    "status": "ambiguous",
+    "match_count": 2
+  },
+  "black hammer giant-sized annual|2017": {
+    "status": "matched",
+    "name": "Black Hammer Giant-Sized Annual",
+    "year": "2017",
+    "deck": "",
+    "volume_number": null
+  },
+  "black hammer library edition|2018": {
+    "status": "matched",
+    "name": "Black Hammer Library Edition",
+    "year": "2018",
+    "deck": " ",
+    "volume_number": null
+  },
+  "black hammer omnibus|2022": {
+    "status": "matched",
+    "name": "Black Hammer Omnibus",
+    "year": "2022",
+    "deck": "",
+    "volume_number": null
+  },
+  "black hammer reborn|2021": {
+    "status": "matched",
+    "name": "Black Hammer Reborn",
+    "year": "2021",
+    "deck": " ",
+    "volume_number": null
+  },
+  "black hammer reborn part ii|2022": {
+    "status": "ambiguous",
+    "match_count": 0
+  },
+  "black hammer reborn part iii|2022": {
+    "status": "ambiguous",
+    "match_count": 0
+  },
+  "black kiss|2010": {
+    "status": "matched",
+    "name": "Black Kiss",
+    "year": "2010",
+    "deck": "The 2010 remastered hardcover ",
+    "volume_number": null
+  },
+  "black panther: civil war|2007": {
+    "status": "matched",
+    "name": "Black Panther: Civil War",
+    "year": "2007",
+    "deck": "",
+    "volume_number": null
+  },
+  "black panther: the man without fear|2011": {
+    "status": "matched",
+    "name": "Black Panther: The Man Without Fear",
+    "year": "2011",
+    "deck": "",
+    "volume_number": null
+  },
+  "black panther: the man without fear: the complete collection|2017": {
+    "status": "matched",
+    "name": "Black Panther: The Man Without Fear: The Complete Collection",
+    "year": "2017",
+    "deck": "",
+    "volume_number": null
+  },
+  "black panther 2099|2004": {
+    "status": "matched",
+    "name": "Black Panther 2099",
+    "year": "2004",
+    "deck": "",
+    "volume_number": null
+  },
+  "black panther annual|2008": {
+    "status": "matched",
+    "name": "Black Panther Annual",
+    "year": "2008",
+    "deck": "",
+    "volume_number": null
+  },
+  "black panther saga|2008": {
+    "status": "matched",
+    "name": "Black Panther Saga",
+    "year": "2008",
+    "deck": "",
+    "volume_number": null
+  },
+  "black widow|2014": {
+    "status": "matched",
+    "name": "Black Widow",
+    "year": "2014",
+    "deck": "Volume 5.",
+    "volume_number": 5
+  },
+  "black widow: the coldest war|1990": {
+    "status": "matched",
+    "name": "Black Widow: The Coldest War",
+    "year": "1990",
+    "deck": "",
+    "volume_number": null
+  },
+  "blackest night: black lantern corps|2010": {
+    "status": "matched",
+    "name": "Blackest Night: Black Lantern Corps",
+    "year": "2010",
+    "deck": "Blackest Night: Black Lantern Corps focuses on the rise of the Black Lantern Corps and there effects upon the Blackest Night Crossover event.",
+    "volume_number": null
+  },
+  "blackest night: green lantern|2010": {
+    "status": "matched",
+    "name": "Blackest Night: Green Lantern",
+    "year": "2010",
+    "deck": "Follow the adventures of the Green Lantern throughout the Blackest Night event",
+    "volume_number": null
+  },
+  "blackest night: green lantern corps|2010": {
+    "status": "matched",
+    "name": "Blackest Night: Green Lantern Corps",
+    "year": "2010",
+    "deck": "",
+    "volume_number": null
+  },
+  "blackest night: tales of the corps|2009": {
+    "status": "matched",
+    "name": "Blackest Night: Tales of the Corps",
+    "year": "2009",
+    "deck": "",
+    "volume_number": null
+  },
+  "blackest night: wonder woman|2010": {
+    "status": "matched",
+    "name": "Blackest Night: Wonder Woman",
+    "year": "2010",
+    "deck": "",
+    "volume_number": null
+  },
+  "blackhawks|2011": {
+    "status": "matched",
+    "name": "Blackhawks",
+    "year": "2011",
+    "deck": "Volume 1.",
+    "volume_number": 1
+  },
+  "blade|1997": {
+    "status": "matched",
+    "name": "Blade",
+    "year": "1997",
+    "deck": "Blade - The Final Glory of Deacon Frost",
+    "volume_number": null
+  },
+  "blade|1998": {
+    "status": "ambiguous",
+    "match_count": 2
+  },
+  "blade|2002": {
+    "status": "matched",
+    "name": "Blade",
+    "year": "2002",
+    "deck": "Volume 3.",
+    "volume_number": 3
+  },
+  "blade|2006": {
+    "status": "matched",
+    "name": "Blade",
+    "year": "2006",
+    "deck": "Volume 4.",
+    "volume_number": 4
+  },
+  "blade: crescent city blues|1998": {
+    "status": "matched",
+    "name": "Blade: Crescent City Blues",
+    "year": "1998",
+    "deck": " Volume 1.",
+    "volume_number": 1
+  },
+  "blade: nightstalking|2005": {
+    "status": "matched",
+    "name": "Blade: Nightstalking",
+    "year": "2005",
+    "deck": "",
+    "volume_number": null
+  },
+  "blade: sins of the father|1998": {
+    "status": "matched",
+    "name": "Blade: Sins of the Father",
+    "year": "1998",
+    "deck": " ",
+    "volume_number": null
+  },
+  "blade: the vampire hunter|1994": {
+    "status": "matched",
+    "name": "Blade: The Vampire Hunter",
+    "year": "1994",
+    "deck": "",
+    "volume_number": null
+  },
+  "blade: vampire hunter|1999": {
+    "status": "matched",
+    "name": "Blade: Vampire Hunter",
+    "year": "1999",
+    "deck": "",
+    "volume_number": null
+  },
+  "blade ii|2002": {
+    "status": "matched",
+    "name": "Blade II",
+    "year": "2002",
+    "deck": "",
+    "volume_number": null
+  },
+  "blaze|1994": {
+    "status": "matched",
+    "name": "Blaze",
+    "year": "1994",
+    "deck": "",
+    "volume_number": null
+  },
+  "blaze: legacy of blood|1993": {
+    "status": "matched",
+    "name": "Blaze: Legacy of Blood",
+    "year": "1993",
+    "deck": "",
+    "volume_number": null
+  },
+  "blink|2001": {
+    "status": "matched",
+    "name": "Blink",
+    "year": "2001",
+    "deck": "",
+    "volume_number": null
+  },
+  "blood legacy: the story of ryan|2000": {
+    "status": "matched",
+    "name": "Blood Legacy: The Story of Ryan",
+    "year": "2000",
+    "deck": "",
+    "volume_number": null
+  },
+  "blood legacy: the young ones|2003": {
+    "status": "matched",
+    "name": "Blood Legacy: The Young Ones",
+    "year": "2003",
+    "deck": "",
+    "volume_number": null
+  },
+  "bloodshot|1993": {
+    "status": "matched",
+    "name": "Bloodshot",
+    "year": "1993",
+    "deck": "",
+    "volume_number": null
+  },
+  "bloodshot|1997": {
+    "status": "matched",
+    "name": "Bloodshot",
+    "year": "1997",
+    "deck": "",
+    "volume_number": null
+  },
+  "blue beetle|1965": {
+    "status": "matched",
+    "name": "Blue Beetle",
+    "year": "1965",
+    "deck": "Volume 3",
+    "volume_number": 3
+  },
+  "blue beetle|1967": {
+    "status": "matched",
+    "name": "Blue Beetle",
+    "year": "1967",
+    "deck": "Volume 4",
+    "volume_number": 4
+  },
+  "blue beetle|1986": {
+    "status": "matched",
+    "name": "Blue Beetle",
+    "year": "1986",
+    "deck": "Volume 1",
+    "volume_number": 1
+  },
+  "blue beetle|2006": {
+    "status": "matched",
+    "name": "Blue Beetle",
+    "year": "2006",
+    "deck": "Volume 2",
+    "volume_number": 2
+  },
+  "blue beetle|2011": {
+    "status": "matched",
+    "name": "Blue Beetle",
+    "year": "2011",
+    "deck": "Volume 3",
+    "volume_number": 3
+  },
+  "blue beetle|2012": {
+    "status": "matched",
+    "name": "Blue Beetle",
+    "year": "2012",
+    "deck": "",
+    "volume_number": null
+  },
+  "blue beetle|2016": {
+    "status": "matched",
+    "name": "Blue Beetle",
+    "year": "2016",
+    "deck": "Volume 4",
+    "volume_number": 4
+  },
+  "blue beetle|2017": {
+    "status": "matched",
+    "name": "Blue Beetle",
+    "year": "2017",
+    "deck": "",
+    "volume_number": null
+  },
+  "blue beetle|2023": {
+    "status": "matched",
+    "name": "Blue Beetle",
+    "year": "2023",
+    "deck": "Volume 5",
+    "volume_number": 5
+  },
+  "blue beetle: forever blue|2025": {
+    "status": "matched",
+    "name": "Blue Beetle: Forever Blue",
+    "year": "2025",
+    "deck": "",
+    "volume_number": null
+  },
+  "blue beetle: graduation day|2022": {
+    "status": "matched",
+    "name": "Blue Beetle: Graduation Day",
+    "year": "2022",
+    "deck": "",
+    "volume_number": null
+  },
+  "blue beetle: graduation day|2023": {
+    "status": "matched",
+    "name": "Blue Beetle: Graduation Day",
+    "year": "2023",
+    "deck": "",
+    "volume_number": null
+  },
+  "blue beetle: jaime reyes|2022": {
+    "status": "matched",
+    "name": "Blue Beetle: Jaime Reyes",
+    "year": "2022",
+    "deck": "",
+    "volume_number": null
+  },
+  "blue beetle: rebirth|2016": {
+    "status": "matched",
+    "name": "Blue Beetle: Rebirth",
+    "year": "2016",
+    "deck": "",
+    "volume_number": null
+  },
+  "blue beetle: scarab war|2024": {
+    "status": "matched",
+    "name": "Blue Beetle: Scarab War",
+    "year": "2024",
+    "deck": "",
+    "volume_number": null
+  },
+  "bob, the galactic bum|1995": {
+    "status": "matched",
+    "name": "Bob, the Galactic Bum",
+    "year": "1995",
+    "deck": "",
+    "volume_number": null
+  },
+  "bodies|2014": {
+    "status": "matched",
+    "name": "Bodies",
+    "year": "2014",
+    "deck": "",
+    "volume_number": null
+  },
+  "book of death: fall of x-o manowar|2015": {
+    "status": "matched",
+    "name": "Book of Death: Fall of X-O Manowar",
+    "year": "2015",
+    "deck": "",
+    "volume_number": null
+  },
+  "borderlands: origins|2012": {
+    "status": "matched",
+    "name": "Borderlands: Origins",
+    "year": "2012",
+    "deck": "",
+    "volume_number": null
+  },
+  "born|2003": {
+    "status": "matched",
+    "name": "Born",
+    "year": "2003",
+    "deck": "",
+    "volume_number": null
+  },
+  "brinke of eternity|1994": {
+    "status": "matched",
+    "name": "Brinke of Eternity",
+    "year": "1994",
+    "deck": "",
+    "volume_number": null
+  },
+  "brit|2003": {
+    "status": "matched",
+    "name": "Brit",
+    "year": "2003",
+    "deck": "",
+    "volume_number": null
+  },
+  "brit|2007": {
+    "status": "ambiguous",
+    "match_count": 2
+  },
+  "brit: awol|2008": {
+    "status": "ambiguous",
+    "match_count": 0
+  },
+  "brit: cold death|2003": {
+    "status": "matched",
+    "name": "Brit: Cold Death",
+    "year": "2003",
+    "deck": "",
+    "volume_number": null
+  },
+  "brit: fubar|2009": {
+    "status": "ambiguous",
+    "match_count": 0
+  },
+  "brit: old soldier|2007": {
+    "status": "ambiguous",
+    "match_count": 0
+  },
+  "brit: red white black & blue|2004": {
+    "status": "matched",
+    "name": "Brit: Red White Black & Blue",
+    "year": "2004",
+    "deck": "",
+    "volume_number": null
+  },
+  "broken trinity|2008": {
+    "status": "matched",
+    "name": "Broken Trinity",
+    "year": "2008",
+    "deck": "",
+    "volume_number": null
+  },
+  "broken trinity|2010": {
+    "status": "ambiguous",
+    "match_count": 2
+  },
+  "broken trinity: angelus|2008": {
+    "status": "matched",
+    "name": "Broken Trinity: Angelus",
+    "year": "2008",
+    "deck": "",
+    "volume_number": null
+  },
+  "broken trinity: pandora's box|2010": {
+    "status": "matched",
+    "name": "Broken Trinity: Pandora's Box",
+    "year": "2010",
+    "deck": "",
+    "volume_number": null
+  },
+  "broken trinity: the darkness|2008": {
+    "status": "matched",
+    "name": "Broken Trinity: The Darkness",
+    "year": "2008",
+    "deck": "",
+    "volume_number": null
+  },
+  "broken trinity: witchblade|2008": {
+    "status": "matched",
+    "name": "Broken Trinity: Witchblade",
+    "year": "2008",
+    "deck": "",
+    "volume_number": null
+  },
+  "broken trinity aftermath|2009": {
+    "status": "matched",
+    "name": "Broken Trinity Aftermath",
+    "year": "2009",
+    "deck": "",
+    "volume_number": null
+  },
+  "broken trinity prelude|2008": {
+    "status": "matched",
+    "name": "Broken Trinity Prelude",
+    "year": "2008",
+    "deck": "",
+    "volume_number": null
+  },
+  "bruce wayne: the road home: batman and robin|2010": {
+    "status": "matched",
+    "name": "Bruce Wayne: The Road Home: Batman and Robin",
+    "year": "2010",
+    "deck": "Bruce Wayne is finally back, but he has a secret agenda to complete before he reveals himself. First on his to do list is to observe his first protégé Dick Grayson and his son Damian, the current Batman and Robin and see how they've handled Gotham in his absence. ",
+    "volume_number": null
+  },
+  "bruce wayne: the road home: red robin|2010": {
+    "status": "matched",
+    "name": "Bruce Wayne: The Road Home: Red Robin",
+    "year": "2010",
+    "deck": "Tim Drake was determined to prove that his mentor and adoptive father, Bruce Wayne was still alive, and despite many thinking he was in denial, he was right. Now, with Bruce Wayne back in the present, he will observe Red Robin, evaluating how Tim has grown in his absence. ",
+    "volume_number": null
+  },
+  "bruce wayne, agent of s.h.i.e.l.d.|1996": {
+    "status": "matched",
+    "name": "Bruce Wayne, Agent of S.H.I.E.L.D.",
+    "year": "1996",
+    "deck": "",
+    "volume_number": null
+  },
+  "bucky barnes: the winter soldier|2014": {
+    "status": "matched",
+    "name": "Bucky Barnes: The Winter Soldier",
+    "year": "2014",
+    "deck": "",
+    "volume_number": null
+  },
+  "buffy the vampire slayer: willow|2020": {
+    "status": "matched",
+    "name": "Buffy the Vampire Slayer: Willow",
+    "year": "2020",
+    "deck": " ",
+    "volume_number": null
+  },
+  "buffy the vampire slayer: willow|2021": {
+    "status": "matched",
+    "name": "Buffy the Vampire Slayer: Willow",
+    "year": "2021",
+    "deck": " ",
+    "volume_number": null
+  },
+  "butcher knight|2000": {
+    "status": "matched",
+    "name": "Butcher Knight",
+    "year": "2000",
+    "deck": "",
+    "volume_number": null
+  },
+  "c.o.w.l.|2014": {
+    "status": "matched",
+    "name": "C.O.W.L.",
+    "year": "2014",
+    "deck": "",
+    "volume_number": null
+  },
+  "c.o.w.l.: principles of power|2014": {
+    "status": "matched",
+    "name": "C.O.W.L.: Principles of Power",
+    "year": "2014",
+    "deck": "",
+    "volume_number": null
+  },
+  "c.o.w.l.: the greater good|2015": {
+    "status": "matched",
+    "name": "C.O.W.L.: The Greater Good",
+    "year": "2015",
+    "deck": "",
+    "volume_number": null
+  },
+  "cable|1993": {
+    "status": "matched",
+    "name": "Cable",
+    "year": "1993",
+    "deck": "Volume 1.",
+    "volume_number": 1
+  },
+  "cable / machine man '98|1998": {
+    "status": "matched",
+    "name": "Cable / Machine Man '98",
+    "year": "1998",
+    "deck": "",
+    "volume_number": null
+  },
+  "cable & deadpool|2004": {
+    "status": "matched",
+    "name": "Cable & Deadpool",
+    "year": "2004",
+    "deck": "",
+    "volume_number": null
+  },
+  "cable and x-force|2013": {
+    "status": "ambiguous",
+    "match_count": 2
+  },
+  "capes|2003": {
+    "status": "matched",
+    "name": "Capes",
+    "year": "2003",
+    "deck": "",
+    "volume_number": null
+  },
+  "captain america|2005": {
+    "status": "matched",
+    "name": "Captain America",
+    "year": "2005",
+    "deck": "",
+    "volume_number": null
+  },
+  "captain america|2013": {
+    "status": "matched",
+    "name": "Captain America",
+    "year": "2013",
+    "deck": "Volume 7.",
+    "volume_number": 7
+  },
+  "captain america: castaway in dimension z|2013": {
+    "status": "ambiguous",
+    "match_count": 2
+  },
+  "captain america: civil war|2007": {
+    "status": "matched",
+    "name": "Captain America: Civil War",
+    "year": "2007",
+    "deck": "Collects Captain America (5th Series) #22-24 and Winter Soldier: Winter Kills (2006).",
+    "volume_number": null
+  },
+  "captain america: homecoming|2014": {
+    "status": "matched",
+    "name": "Captain America: Homecoming",
+    "year": "2014",
+    "deck": "",
+    "volume_number": null
+  },
+  "captain america: loose nuke|2014": {
+    "status": "ambiguous",
+    "match_count": 2
+  },
+  "captain america: reborn mgc|2011": {
+    "status": "matched",
+    "name": "Captain America: Reborn MGC",
+    "year": "2011",
+    "deck": "Reprint of Captain America: Reborn 01",
+    "volume_number": null
+  },
+  "captain america: the iron nail|2014": {
+    "status": "ambiguous",
+    "match_count": 2
+  },
+  "captain america: the tomorrow soldier|2014": {
+    "status": "matched",
+    "name": "Captain America: The Tomorrow Soldier",
+    "year": "2014",
+    "deck": "",
+    "volume_number": null
+  },
+  "captain america: white|2008": {
+    "status": "matched",
+    "name": "Captain America: White",
+    "year": "2008",
+    "deck": "",
+    "volume_number": null
+  },
+  "captain america: white|2016": {
+    "status": "ambiguous",
+    "match_count": 2
+  },
+  "captain america/nick fury: blood truce|1995": {
+    "status": "matched",
+    "name": "Captain America/Nick Fury: Blood Truce",
+    "year": "1995",
+    "deck": "",
+    "volume_number": null
+  },
+  "captain america/nick fury: the otherworld war|2001": {
+    "status": "matched",
+    "name": "Captain America/Nick Fury: The Otherworld War",
+    "year": "2001",
+    "deck": "",
+    "volume_number": null
+  },
+  "captain america & the mighty avengers|2014": {
+    "status": "ambiguous",
+    "match_count": 0
+  },
+  "captain america and the mighty avengers: last days|2015": {
+    "status": "matched",
+    "name": "Captain America and the Mighty Avengers: Last Days",
+    "year": "2015",
+    "deck": "",
+    "volume_number": null
+  },
+  "captain america & the mighty avengers: open for business|2015": {
+    "status": "matched",
+    "name": "Captain America & the Mighty Avengers: Open For Business",
+    "year": "2015",
+    "deck": "",
+    "volume_number": null
+  },
+  "captain america and the secret avengers|2011": {
+    "status": "matched",
+    "name": "Captain America and the Secret Avengers",
+    "year": "2011",
+    "deck": "",
+    "volume_number": null
+  },
+  "captain america corps|2011": {
+    "status": "ambiguous",
+    "match_count": 2
+  },
+  "captain atom|1965": {
+    "status": "matched",
+    "name": "Captain Atom",
+    "year": "1965",
+    "deck": "",
+    "volume_number": null
+  },
+  "captain atom|2011": {
+    "status": "matched",
+    "name": "Captain Atom",
+    "year": "2011",
+    "deck": "Volume 2.",
+    "volume_number": 2
+  },
+  "captain atom: armageddon|2005": {
+    "status": "matched",
+    "name": "Captain Atom: Armageddon",
+    "year": "2005",
+    "deck": "",
+    "volume_number": null
+  },
+  "captain britain|2002": {
+    "status": "matched",
+    "name": "Captain Britain",
+    "year": "2002",
+    "deck": "",
+    "volume_number": null
+  },
+  "captain marvel & the carol corps|2015": {
+    "status": "matched",
+    "name": "Captain Marvel & The Carol Corps",
+    "year": "2015",
+    "deck": "",
+    "volume_number": null
+  },
+  "captain marvel|2012": {
+    "status": "matched",
+    "name": "Captain Marvel",
+    "year": "2012",
+    "deck": "Volume 4.",
+    "volume_number": 4
+  },
+  "captain marvel|2014": {
+    "status": "matched",
+    "name": "Captain Marvel",
+    "year": "2014",
+    "deck": "Volume 5.",
+    "volume_number": 5
+  },
+  "captain marvel: carol danvers – the ms. marvel years|2018": {
+    "status": "matched",
+    "name": "Captain Marvel: Carol Danvers – The Ms. Marvel Years",
+    "year": "2018",
+    "deck": "",
+    "volume_number": null
+  },
+  "capwolf & the howling commandos|2024": {
+    "status": "matched",
+    "name": "Capwolf & The Howling Commandos",
+    "year": "2024",
+    "deck": "",
+    "volume_number": null
+  },
+  "capwolf and the howling commandos|2023": {
+    "status": "matched",
+    "name": "Capwolf and the Howling Commandos",
+    "year": "2023",
+    "deck": "",
+    "volume_number": null
+  },
+  "carnage|2010": {
+    "status": "matched",
+    "name": "Carnage",
+    "year": "2010",
+    "deck": "Volume 1.",
+    "volume_number": 1
+  },
+  "carnage|2015": {
+    "status": "ambiguous",
+    "match_count": 0
+  },
+  "carnage|2022": {
+    "status": "matched",
+    "name": "Carnage",
+    "year": "2022",
+    "deck": "Volume 3.",
+    "volume_number": 3
+  },
+  "carnage|2024": {
+    "status": "matched",
+    "name": "Carnage",
+    "year": "2024",
+    "deck": "Volume 4.",
+    "volume_number": 4
+  },
+  "carnage: black, white & blood|2021": {
+    "status": "ambiguous",
+    "match_count": 2
+  },
+  "carnage: born again|2024": {
+    "status": "matched",
+    "name": "Carnage: Born Again",
+    "year": "2024",
+    "deck": "",
+    "volume_number": null
+  },
+  "carnage: carnage in hell|2023": {
+    "status": "matched",
+    "name": "Carnage: Carnage in Hell",
+    "year": "2023",
+    "deck": "",
+    "volume_number": null
+  },
+  "carnage: in the court of crimson|2022": {
+    "status": "matched",
+    "name": "Carnage: In The Court Of Crimson",
+    "year": "2022",
+    "deck": "",
+    "volume_number": null
+  },
+  "carnage: minimum carnage|2013": {
+    "status": "matched",
+    "name": "Carnage: Minimum Carnage",
+    "year": "2013",
+    "deck": "",
+    "volume_number": null
+  },
+  "carnage: symbiosis necrosis|2024": {
+    "status": "matched",
+    "name": "Carnage: Symbiosis Necrosis",
+    "year": "2024",
+    "deck": "",
+    "volume_number": null
+  },
+  "carnage: the one that got away|2016": {
+    "status": "matched",
+    "name": "Carnage: The One That Got Away",
+    "year": "2016",
+    "deck": "",
+    "volume_number": null
+  },
+  "carnage: what dwells beneath|2017": {
+    "status": "matched",
+    "name": "Carnage: What Dwells Beneath",
+    "year": "2017",
+    "deck": "",
+    "volume_number": null
+  },
+  "carnage: world tour|2016": {
+    "status": "matched",
+    "name": "Carnage: World Tour",
+    "year": "2016",
+    "deck": "",
+    "volume_number": null
+  },
+  "carnage classic|2016": {
+    "status": "matched",
+    "name": "Carnage Classic",
+    "year": "2016",
+    "deck": "",
+    "volume_number": null
+  },
+  "carnage epic collection: born in blood|2022": {
+    "status": "matched",
+    "name": "Carnage Epic Collection: Born in Blood",
+    "year": "2022",
+    "deck": "",
+    "volume_number": null
+  },
+  "carnage epic collection: the monster inside|2024": {
+    "status": "matched",
+    "name": "Carnage Epic Collection: The Monster Inside",
+    "year": "2024",
+    "deck": "",
+    "volume_number": null
+  },
+  "carnage epic collection: web of carnage|2023": {
+    "status": "matched",
+    "name": "Carnage Epic Collection: Web of Carnage",
+    "year": "2023",
+    "deck": "",
+    "volume_number": null
+  },
+  "carnage forever|2022": {
+    "status": "matched",
+    "name": "Carnage Forever",
+    "year": "2022",
+    "deck": "",
+    "volume_number": null
+  },
+  "carnage reigns|2023": {
+    "status": "ambiguous",
+    "match_count": 2
+  },
+  "carnage reigns: alpha|2023": {
+    "status": "matched",
+    "name": "Carnage Reigns: Alpha",
+    "year": "2023",
+    "deck": "",
+    "volume_number": null
+  },
+  "carnage reigns omega|2023": {
+    "status": "matched",
+    "name": "Carnage Reigns Omega",
+    "year": "2023",
+    "deck": "",
+    "volume_number": null
+  },
+  "carnage u.s.a.|2012": {
+    "status": "matched",
+    "name": "Carnage U.S.A.",
+    "year": "2012",
+    "deck": "",
+    "volume_number": null
+  },
+  "cataclysm|2013": {
+    "status": "matched",
+    "name": "Cataclysm",
+    "year": "2013",
+    "deck": "",
+    "volume_number": null
+  },
+  "cataclysm: the ultimates|2013": {
+    "status": "ambiguous",
+    "match_count": 0
+  },
+  "cataclysm: the ultimates last stand|2014": {
+    "status": "matched",
+    "name": "Cataclysm: The Ultimates Last Stand",
+    "year": "2014",
+    "deck": "",
+    "volume_number": null
+  },
+  "cataclysm: the ultimates' last stand|2013": {
+    "status": "ambiguous",
+    "match_count": 0
+  },
+  "cataclysm: ultimate spider-man|2013": {
+    "status": "ambiguous",
+    "match_count": 0
+  },
+  "cataclysm: ultimate x-men|2013": {
+    "status": "ambiguous",
+    "match_count": 0
+  },
+  "catwoman|2011": {
+    "status": "matched",
+    "name": "Catwoman",
+    "year": "2011",
+    "deck": "Volume 4.",
+    "volume_number": 4
+  },
+  "catwoman: futures end|2014": {
+    "status": "matched",
+    "name": "Catwoman: Futures End",
+    "year": "2014",
+    "deck": "",
+    "volume_number": null
+  },
+  "catwoman annual|2013": {
+    "status": "matched",
+    "name": "Catwoman Annual",
+    "year": "2013",
+    "deck": "Volume 4",
+    "volume_number": 4
+  },
+  "cave carson has a cybernetic eye/swamp thing special|2018": {
+    "status": "matched",
+    "name": "Cave Carson Has A Cybernetic Eye/Swamp Thing Special",
+    "year": "2018",
+    "deck": "",
+    "volume_number": null
+  },
+  "chainsaw vigilante bonanza|1996": {
+    "status": "matched",
+    "name": "Chainsaw Vigilante Bonanza",
+    "year": "1996",
+    "deck": "",
+    "volume_number": null
+  },
+  "chaos quarterly|1995": {
+    "status": "ambiguous",
+    "match_count": 0
+  },
+  "chaos war: dead avengers|2011": {
+    "status": "matched",
+    "name": "Chaos War: Dead Avengers",
+    "year": "2011",
+    "deck": "",
+    "volume_number": null
+  },
+  "chaos!: bad kitty one shot|2014": {
+    "status": "matched",
+    "name": "Chaos!: Bad Kitty One Shot",
+    "year": "2014",
+    "deck": "",
+    "volume_number": null
+  },
+  "chaos!: chosen one shot|2014": {
+    "status": "matched",
+    "name": "Chaos!: Chosen One Shot",
+    "year": "2014",
+    "deck": "",
+    "volume_number": null
+  },
+  "chaos!: highway to hel|2015": {
+    "status": "matched",
+    "name": "Chaos!: Highway To Hel",
+    "year": "2015",
+    "deck": "",
+    "volume_number": null
+  },
+  "chaos! holiday special 2014|2014": {
+    "status": "matched",
+    "name": "Chaos! Holiday Special 2014",
+    "year": "2014",
+    "deck": "",
+    "volume_number": null
+  },
+  "chaos! smiley the psychotic button|2015": {
+    "status": "matched",
+    "name": "Chaos! Smiley the Psychotic Button",
+    "year": "2015",
+    "deck": "",
+    "volume_number": null
+  },
+  "chastity: life/death|2015": {
+    "status": "matched",
+    "name": "Chastity: Life/Death",
+    "year": "2015",
+    "deck": "",
+    "volume_number": null
+  },
+  "chewbacca|2015": {
+    "status": "matched",
+    "name": "Chewbacca",
+    "year": "2015",
+    "deck": "",
+    "volume_number": null
+  },
+  "civil war|2006": {
+    "status": "matched",
+    "name": "Civil War",
+    "year": "2006",
+    "deck": "",
+    "volume_number": null
+  },
+  "civil war|2007": {
+    "status": "ambiguous",
+    "match_count": 5
+  },
+  "civil war: amazing spider-man|2007": {
+    "status": "matched",
+    "name": "Civil War: Amazing Spider-Man",
+    "year": "2007",
+    "deck": "",
+    "volume_number": null
+  },
+  "civil war: choosing sides|2006": {
+    "status": "matched",
+    "name": "Civil War: Choosing Sides",
+    "year": "2006",
+    "deck": "",
+    "volume_number": null
+  },
+  "civil war: fantastic four|2007": {
+    "status": "matched",
+    "name": "Civil War: Fantastic Four",
+    "year": "2007",
+    "deck": "",
+    "volume_number": null
+  },
+  "civil war: front line|2006": {
+    "status": "matched",
+    "name": "Civil War: Front Line",
+    "year": "2006",
+    "deck": "",
+    "volume_number": null
+  },
+  "civil war: front line, book one|2007": {
+    "status": "matched",
+    "name": "Civil War: Front Line, Book One",
+    "year": "2007",
+    "deck": "",
+    "volume_number": null
+  },
+  "civil war: front line, book two|2007": {
+    "status": "matched",
+    "name": "Civil War: Front Line, Book Two",
+    "year": "2007",
+    "deck": "",
+    "volume_number": null
+  },
+  "civil war: heroes for hire|2009": {
+    "status": "matched",
+    "name": "Civil War: Heroes for Hire",
+    "year": "2009",
+    "deck": "",
+    "volume_number": null
+  },
+  "civil war: heroes for hire/thunderbolts|2016": {
+    "status": "matched",
+    "name": "Civil War: Heroes for Hire/Thunderbolts",
+    "year": "2016",
+    "deck": "",
+    "volume_number": null
+  },
+  "civil war: iron man|2007": {
+    "status": "ambiguous",
+    "match_count": 2
+  },
+  "civil war: opening shot sketchbook|2006": {
+    "status": "matched",
+    "name": "Civil War: Opening Shot Sketchbook",
+    "year": "2006",
+    "deck": "",
+    "volume_number": null
+  },
+  "civil war: peter parker, spider-man|2007": {
+    "status": "matched",
+    "name": "Civil War: Peter Parker, Spider-Man",
+    "year": "2007",
+    "deck": "In the wake of the Civil War, Peter Parker has revealed his true identity. With this being common knowledge, the Chameleon attempts to go after Peter Parker and the people he cares about most.",
+    "volume_number": null
+  },
+  "civil war: punisher war journal|2009": {
+    "status": "matched",
+    "name": "Civil War: Punisher War Journal",
+    "year": "2009",
+    "deck": "",
+    "volume_number": null
+  },
+  "civil war: the initiative|2007": {
+    "status": "matched",
+    "name": "Civil War: The Initiative",
+    "year": "2007",
+    "deck": "",
+    "volume_number": null
+  },
+  "civil war: thunderbolts|2007": {
+    "status": "matched",
+    "name": "Civil War: Thunderbolts",
+    "year": "2007",
+    "deck": "",
+    "volume_number": null
+  },
+  "civil war: war crimes|2007": {
+    "status": "ambiguous",
+    "match_count": 2
+  },
+  "civil war: x-men|2006": {
+    "status": "matched",
+    "name": "Civil War: X-Men",
+    "year": "2006",
+    "deck": "",
+    "volume_number": null
+  },
+  "civil war: x-men|2007": {
+    "status": "ambiguous",
+    "match_count": 2
+  },
+  "civil war: young avengers & runaways|2006": {
+    "status": "matched",
+    "name": "Civil War: Young Avengers & Runaways",
+    "year": "2006",
+    "deck": "",
+    "volume_number": null
+  },
+  "civil war chronicles|2007": {
+    "status": "matched",
+    "name": "Civil War Chronicles",
+    "year": "2007",
+    "deck": "",
+    "volume_number": null
+  },
+  "classic punisher|1989": {
+    "status": "matched",
+    "name": "Classic Punisher",
+    "year": "1989",
+    "deck": "",
+    "volume_number": null
+  },
+  "classic star wars: han solo at stars' end|1997": {
+    "status": "ambiguous",
+    "match_count": 2
+  },
+  "codename: strykeforce|1994": {
+    "status": "matched",
+    "name": "Codename: Strykeforce",
+    "year": "1994",
+    "deck": "",
+    "volume_number": null
+  },
+  "collected paul the samurai|1992": {
+    "status": "matched",
+    "name": "Collected Paul the Samurai",
+    "year": "1992",
+    "deck": "",
+    "volume_number": null
+  },
+  "conan the barbarian: the horn of azoth|1990": {
+    "status": "matched",
+    "name": "Conan the Barbarian: The Horn of Azoth",
+    "year": "1990",
+    "deck": "",
+    "volume_number": null
+  },
+  "conan the barbarian: the skull of set|1989": {
+    "status": "matched",
+    "name": "Conan the Barbarian: The Skull of Set",
+    "year": "1989",
+    "deck": "",
+    "volume_number": null
+  },
+  "conan the rogue|1991": {
+    "status": "matched",
+    "name": "Conan the Rogue",
+    "year": "1991",
+    "deck": "",
+    "volume_number": null
+  },
+  "constantine|2013": {
+    "status": "ambiguous",
+    "match_count": 2
+  },
+  "constantine|2014": {
+    "status": "matched",
+    "name": "Constantine",
+    "year": "2014",
+    "deck": "",
+    "volume_number": null
+  },
+  "constantine: distorted illusions|2022": {
+    "status": "matched",
+    "name": "Constantine: Distorted Illusions",
+    "year": "2022",
+    "deck": "",
+    "volume_number": null
+  },
+  "constantine: the hellblazer|2015": {
+    "status": "matched",
+    "name": "Constantine: The Hellblazer",
+    "year": "2015",
+    "deck": "",
+    "volume_number": null
+  },
+  "constantine: the hellblazer|2016": {
+    "status": "matched",
+    "name": "Constantine: The Hellblazer",
+    "year": "2016",
+    "deck": "",
+    "volume_number": null
+  },
+  "constantine: the official movie adaptation|2005": {
+    "status": "matched",
+    "name": "Constantine: The Official Movie Adaptation",
+    "year": "2005",
+    "deck": "",
+    "volume_number": null
+  },
+  "constantine: the spark and the flame|2014": {
+    "status": "ambiguous",
+    "match_count": 0
+  },
+  "constantine special edition|2014": {
+    "status": "matched",
+    "name": "Constantine Special Edition",
+    "year": "2014",
+    "deck": "",
+    "volume_number": null
+  },
+  "contest of champions ii|1999": {
+    "status": "matched",
+    "name": "Contest of Champions II",
+    "year": "1999",
+    "deck": "",
+    "volume_number": null
+  },
+  "convergence|2015": {
+    "status": "ambiguous",
+    "match_count": 2
+  },
+  "convergence: crisis|2015": {
+    "status": "matched",
+    "name": "Convergence: Crisis",
+    "year": "2015",
+    "deck": "",
+    "volume_number": null
+  },
+  "convergence: flashpoint|2015": {
+    "status": "matched",
+    "name": "Convergence: Flashpoint",
+    "year": "2015",
+    "deck": "",
+    "volume_number": null
+  },
+  "convergence: infinite earths|2015": {
+    "status": "matched",
+    "name": "Convergence: Infinite Earths",
+    "year": "2015",
+    "deck": "",
+    "volume_number": null
+  },
+  "convergence: zero hour|2015": {
+    "status": "matched",
+    "name": "Convergence: Zero Hour",
+    "year": "2015",
+    "deck": "",
+    "volume_number": null
+  },
+  "convergence action comics|2015": {
+    "status": "matched",
+    "name": "Convergence Action Comics",
+    "year": "2015",
+    "deck": "",
+    "volume_number": null
+  },
+  "convergence adventures of superman|2015": {
+    "status": "matched",
+    "name": "Convergence Adventures of Superman",
+    "year": "2015",
+    "deck": "",
+    "volume_number": null
+  },
+  "convergence aquaman|2015": {
+    "status": "matched",
+    "name": "Convergence Aquaman",
+    "year": "2015",
+    "deck": "",
+    "volume_number": null
+  },
+  "convergence atom|2015": {
+    "status": "matched",
+    "name": "Convergence Atom",
+    "year": "2015",
+    "deck": "",
+    "volume_number": null
+  },
+  "convergence batgirl|2015": {
+    "status": "matched",
+    "name": "Convergence Batgirl",
+    "year": "2015",
+    "deck": "",
+    "volume_number": null
+  },
+  "convergence batman: shadow of the bat|2015": {
+    "status": "matched",
+    "name": "Convergence Batman: Shadow of the Bat",
+    "year": "2015",
+    "deck": "",
+    "volume_number": null
+  },
+  "convergence batman and robin|2015": {
+    "status": "matched",
+    "name": "Convergence Batman and Robin",
+    "year": "2015",
+    "deck": "",
+    "volume_number": null
+  },
+  "convergence batman and the outsiders|2015": {
+    "status": "matched",
+    "name": "Convergence Batman and the Outsiders",
+    "year": "2015",
+    "deck": "",
+    "volume_number": null
+  },
+  "convergence blue beetle|2015": {
+    "status": "matched",
+    "name": "Convergence Blue Beetle",
+    "year": "2015",
+    "deck": "",
+    "volume_number": null
+  },
+  "convergence booster gold|2015": {
+    "status": "matched",
+    "name": "Convergence Booster Gold",
+    "year": "2015",
+    "deck": "",
+    "volume_number": null
+  },
+  "convergence catwoman|2015": {
+    "status": "matched",
+    "name": "Convergence Catwoman",
+    "year": "2015",
+    "deck": "",
+    "volume_number": null
+  },
+  "convergence crime syndicate|2015": {
+    "status": "matched",
+    "name": "Convergence Crime Syndicate",
+    "year": "2015",
+    "deck": "",
+    "volume_number": null
+  },
+  "convergence detective comics|2015": {
+    "status": "matched",
+    "name": "Convergence Detective Comics",
+    "year": "2015",
+    "deck": "",
+    "volume_number": null
+  },
+  "convergence green arrow|2015": {
+    "status": "matched",
+    "name": "Convergence Green Arrow",
+    "year": "2015",
+    "deck": "",
+    "volume_number": null
+  },
+  "convergence green lantern/parallax|2015": {
+    "status": "matched",
+    "name": "Convergence Green Lantern/Parallax",
+    "year": "2015",
+    "deck": "",
+    "volume_number": null
+  },
+  "convergence green lantern corps|2015": {
+    "status": "matched",
+    "name": "Convergence Green Lantern Corps",
+    "year": "2015",
+    "deck": "",
+    "volume_number": null
+  },
+  "convergence harley quinn|2015": {
+    "status": "matched",
+    "name": "Convergence Harley Quinn",
+    "year": "2015",
+    "deck": "",
+    "volume_number": null
+  },
+  "convergence hawkman|2015": {
+    "status": "matched",
+    "name": "Convergence Hawkman",
+    "year": "2015",
+    "deck": "",
+    "volume_number": null
+  },
+  "convergence infinity inc.|2015": {
+    "status": "matched",
+    "name": "Convergence Infinity INC.",
+    "year": "2015",
+    "deck": "",
+    "volume_number": null
+  },
+  "convergence justice league|2015": {
+    "status": "matched",
+    "name": "Convergence Justice League",
+    "year": "2015",
+    "deck": "",
+    "volume_number": null
+  },
+  "convergence justice league international|2015": {
+    "status": "matched",
+    "name": "Convergence Justice League International",
+    "year": "2015",
+    "deck": "",
+    "volume_number": null
+  },
+  "convergence justice league of america|2015": {
+    "status": "matched",
+    "name": "Convergence Justice League of America",
+    "year": "2015",
+    "deck": "",
+    "volume_number": null
+  },
+  "convergence justice society of america|2015": {
+    "status": "matched",
+    "name": "Convergence Justice Society of America",
+    "year": "2015",
+    "deck": "",
+    "volume_number": null
+  },
+  "convergence new teen titans|2015": {
+    "status": "matched",
+    "name": "Convergence New Teen Titans",
+    "year": "2015",
+    "deck": "",
+    "volume_number": null
+  },
+  "convergence nightwing/oracle|2015": {
+    "status": "matched",
+    "name": "Convergence Nightwing/Oracle",
+    "year": "2015",
+    "deck": "",
+    "volume_number": null
+  },
+  "convergence plastic man and the freedom fighters|2015": {
+    "status": "matched",
+    "name": "Convergence Plastic Man and the Freedom Fighters",
+    "year": "2015",
+    "deck": "",
+    "volume_number": null
+  },
+  "convergence shazam|2015": {
+    "status": "matched",
+    "name": "Convergence Shazam",
+    "year": "2015",
+    "deck": "",
+    "volume_number": null
+  },
+  "convergence speed force|2015": {
+    "status": "matched",
+    "name": "Convergence Speed Force",
+    "year": "2015",
+    "deck": "",
+    "volume_number": null
+  },
+  "convergence suicide squad|2015": {
+    "status": "matched",
+    "name": "Convergence Suicide Squad",
+    "year": "2015",
+    "deck": "",
+    "volume_number": null
+  },
+  "convergence superboy|2015": {
+    "status": "matched",
+    "name": "Convergence Superboy",
+    "year": "2015",
+    "deck": "",
+    "volume_number": null
+  },
+  "convergence superboy and the legion of super-heroes|2015": {
+    "status": "matched",
+    "name": "Convergence Superboy and the Legion of Super-Heroes",
+    "year": "2015",
+    "deck": "",
+    "volume_number": null
+  },
+  "convergence supergirl: matrix|2015": {
+    "status": "matched",
+    "name": "Convergence Supergirl: Matrix",
+    "year": "2015",
+    "deck": "",
+    "volume_number": null
+  },
+  "convergence superman|2015": {
+    "status": "matched",
+    "name": "Convergence Superman",
+    "year": "2015",
+    "deck": "",
+    "volume_number": null
+  },
+  "convergence superman: the man of steel|2015": {
+    "status": "ambiguous",
+    "match_count": 0
+  },
+  "convergence swamp thing|2015": {
+    "status": "matched",
+    "name": "Convergence Swamp Thing",
+    "year": "2015",
+    "deck": "",
+    "volume_number": null
+  },
+  "convergence the flash|2015": {
+    "status": "matched",
+    "name": "Convergence The Flash",
+    "year": "2015",
+    "deck": "",
+    "volume_number": null
+  },
+  "convergence the question|2015": {
+    "status": "matched",
+    "name": "Convergence The Question",
+    "year": "2015",
+    "deck": "",
+    "volume_number": null
+  },
+  "convergence titans|2015": {
+    "status": "matched",
+    "name": "Convergence Titans",
+    "year": "2015",
+    "deck": "",
+    "volume_number": null
+  },
+  "convergence wonder woman|2015": {
+    "status": "matched",
+    "name": "Convergence Wonder Woman",
+    "year": "2015",
+    "deck": "",
+    "volume_number": null
+  },
+  "convergence world's finest|2015": {
+    "status": "matched",
+    "name": "Convergence World's Finest",
+    "year": "2015",
+    "deck": "",
+    "volume_number": null
+  },
+  "cosmic ghost rider|2018": {
+    "status": "matched",
+    "name": "Cosmic Ghost Rider",
+    "year": "2018",
+    "deck": "Volume 1.",
+    "volume_number": 1
+  },
+  "cosmic ghost rider|2023": {
+    "status": "matched",
+    "name": "Cosmic Ghost Rider",
+    "year": "2023",
+    "deck": "Volume 2.",
+    "volume_number": 2
+  },
+  "cosmic ghost rider: baby thanos must die|2019": {
+    "status": "matched",
+    "name": "Cosmic Ghost Rider: Baby Thanos Must Die",
+    "year": "2019",
+    "deck": " ",
+    "volume_number": null
+  },
+  "cosmic ghost rider: duel identity|2023": {
+    "status": "matched",
+    "name": "Cosmic Ghost Rider: Duel Identity",
+    "year": "2023",
+    "deck": "",
+    "volume_number": null
+  },
+  "cosmic ghost rider by donny cates|2023": {
+    "status": "matched",
+    "name": "Cosmic Ghost Rider by Donny Cates",
+    "year": "2023",
+    "deck": "",
+    "volume_number": null
+  },
+  "cosmic ghost rider destroys marvel history|2019": {
+    "status": "ambiguous",
+    "match_count": 2
+  },
+  "counter x: generation x: four days|2013": {
+    "status": "matched",
+    "name": "Counter X: Generation X: Four Days",
+    "year": "2013",
+    "deck": "",
+    "volume_number": null
+  },
+  "crimson|1999": {
+    "status": "ambiguous",
+    "match_count": 3
+  },
+  "crimson|2015": {
+    "status": "matched",
+    "name": "Crimson",
+    "year": "2015",
+    "deck": "",
+    "volume_number": null
+  },
+  "crimson skies|2000": {
+    "status": "matched",
+    "name": "Crimson Skies",
+    "year": "2000",
+    "deck": "",
+    "volume_number": null
+  },
+  "crush & lobo|2021": {
+    "status": "matched",
+    "name": "Crush & Lobo",
+    "year": "2021",
+    "deck": " ",
+    "volume_number": null
+  },
+  "crush & lobo|2022": {
+    "status": "matched",
+    "name": "Crush & Lobo",
+    "year": "2022",
+    "deck": "",
+    "volume_number": null
+  },
+  "cryptic writings of megadeth|1997": {
+    "status": "matched",
+    "name": "Cryptic Writings Of Megadeth",
+    "year": "1997",
+    "deck": "",
+    "volume_number": null
+  },
+  "cult of carnage: misery|2023": {
+    "status": "matched",
+    "name": "Cult of Carnage: Misery",
+    "year": "2023",
+    "deck": "",
+    "volume_number": null
+  },
+  "cult of carnage: misery|2024": {
+    "status": "matched",
+    "name": "Cult of Carnage: Misery",
+    "year": "2024",
+    "deck": "",
+    "volume_number": null
+  },
+  "custom sony pictures 2018 venom english comic|2018": {
+    "status": "matched",
+    "name": "Custom Sony Pictures 2018 Venom English Comic",
+    "year": "2018",
+    "deck": "",
+    "volume_number": null
+  },
+  "cyber force|1992": {
+    "status": "matched",
+    "name": "Cyber Force",
+    "year": "1992",
+    "deck": "Volume 1.",
+    "volume_number": 1
+  },
+  "cyber force|2006": {
+    "status": "matched",
+    "name": "Cyber Force",
+    "year": "2006",
+    "deck": "Volume 3.",
+    "volume_number": 3
+  },
+  "cyber force preview ashcan edition|1992": {
+    "status": "matched",
+    "name": "Cyber Force Preview Ashcan Edition",
+    "year": "1992",
+    "deck": "",
+    "volume_number": null
+  },
+  "cyberforce|1993": {
+    "status": "matched",
+    "name": "Cyberforce",
+    "year": "1993",
+    "deck": "Volume 2.",
+    "volume_number": 2
+  },
+  "cyberforce: artifacts|2016": {
+    "status": "matched",
+    "name": "CyberForce: Artifacts",
+    "year": "2016",
+    "deck": "",
+    "volume_number": null
+  },
+  "cyberforce/x-men|2007": {
+    "status": "matched",
+    "name": "Cyberforce/X-Men",
+    "year": "2007",
+    "deck": "",
+    "volume_number": null
+  },
+  "cyberforce annual|1995": {
+    "status": "matched",
+    "name": "Cyberforce Annual",
+    "year": "1995",
+    "deck": "",
+    "volume_number": null
+  },
+  "cyberforce origins: cyblade|1995": {
+    "status": "matched",
+    "name": "Cyberforce Origins: Cyblade",
+    "year": "1995",
+    "deck": "",
+    "volume_number": null
+  },
+  "cyberforce origins: impact|1995": {
+    "status": "matched",
+    "name": "Cyberforce Origins: Impact",
+    "year": "1995",
+    "deck": "",
+    "volume_number": null
+  },
+  "cyberforce origins: stryker|1995": {
+    "status": "matched",
+    "name": "Cyberforce Origins: Stryker",
+    "year": "1995",
+    "deck": "",
+    "volume_number": null
+  },
+  "cyberforce universe sourcebook|1994": {
+    "status": "matched",
+    "name": "Cyberforce Universe Sourcebook",
+    "year": "1994",
+    "deck": "",
+    "volume_number": null
+  },
+  "cyberforce, strykeforce; opposing forces|1995": {
+    "status": "matched",
+    "name": "Cyberforce, Strykeforce; Opposing Forces",
+    "year": "1995",
+    "deck": "",
+    "volume_number": null
+  },
+  "cyberfrog|1996": {
+    "status": "matched",
+    "name": "Cyberfrog",
+    "year": "1996",
+    "deck": "",
+    "volume_number": null
+  },
+  "cyberfrog: 3rd anniversary special|1997": {
+    "status": "matched",
+    "name": "Cyberfrog: 3rd Anniversary Special",
+    "year": "1997",
+    "deck": "",
+    "volume_number": null
+  },
+  "cyberfrog: amphibionix|2001": {
+    "status": "matched",
+    "name": "Cyberfrog: Amphibionix",
+    "year": "2001",
+    "deck": "",
+    "volume_number": null
+  },
+  "cyberfrog: reservoir frog|1996": {
+    "status": "matched",
+    "name": "Cyberfrog: Reservoir Frog",
+    "year": "1996",
+    "deck": "",
+    "volume_number": null
+  },
+  "cyberfrog vs. creed|1997": {
+    "status": "matched",
+    "name": "Cyberfrog vs. Creed",
+    "year": "1997",
+    "deck": "",
+    "volume_number": null
+  },
+  "cyblade: pilot season|2007": {
+    "status": "matched",
+    "name": "Cyblade: Pilot Season",
+    "year": "2007",
+    "deck": "",
+    "volume_number": null
+  },
+  "cyblade / ghost rider|1997": {
+    "status": "matched",
+    "name": "Cyblade / Ghost Rider",
+    "year": "1997",
+    "deck": "",
+    "volume_number": null
+  },
+  "cyblade / shi|1995": {
+    "status": "matched",
+    "name": "Cyblade / Shi",
+    "year": "1995",
+    "deck": "",
+    "volume_number": null
+  },
+  "cyborg|2015": {
+    "status": "matched",
+    "name": "Cyborg",
+    "year": "2015",
+    "deck": "Volume 1.",
+    "volume_number": 1
+  },
+  "cyborg|2016": {
+    "status": "ambiguous",
+    "match_count": 2
+  },
+  "cyborg|2023": {
+    "status": "matched",
+    "name": "Cyborg",
+    "year": "2023",
+    "deck": "Volume 3",
+    "volume_number": 3
+  },
+  "cyborg: enemy of the state|2016": {
+    "status": "ambiguous",
+    "match_count": 0
+  },
+  "cyborg: rebirth|2016": {
+    "status": "matched",
+    "name": "Cyborg: Rebirth",
+    "year": "2016",
+    "deck": "",
+    "volume_number": null
+  },
+  "cyborg: singularity|2018": {
+    "status": "ambiguous",
+    "match_count": 0
+  },
+  "cyborg: the imitation of life|2017": {
+    "status": "ambiguous",
+    "match_count": 0
+  },
+  "cyborg: unplugged|2016": {
+    "status": "ambiguous",
+    "match_count": 0
+  },
+  "cyclops|2014": {
+    "status": "matched",
+    "name": "Cyclops",
+    "year": "2014",
+    "deck": "",
+    "volume_number": null
+  },
+  "daily bugle: avenging spider-man|2011": {
+    "status": "matched",
+    "name": "Daily Bugle: Avenging Spider-Man",
+    "year": "2011",
+    "deck": "This is a preview of the upcoming series, Avenging Spider-Man.  Written by Zeb Wells with artist Joe Madureira.",
+    "volume_number": null
+  },
+  "daken: dark wolverine|2010": {
+    "status": "matched",
+    "name": "Daken: Dark Wolverine",
+    "year": "2010",
+    "deck": "",
+    "volume_number": null
+  },
+  "damnation: johnny blaze - ghost rider|2018": {
+    "status": "matched",
+    "name": "Damnation: Johnny Blaze - Ghost Rider",
+    "year": "2018",
+    "deck": "",
+    "volume_number": null
+  },
+  "dan the unharmable|2012": {
+    "status": "matched",
+    "name": "Dan the Unharmable",
+    "year": "2012",
+    "deck": "",
+    "volume_number": null
+  },
+  "danger girl and the army of darkness|2011": {
+    "status": "matched",
+    "name": "Danger Girl and the Army of Darkness",
+    "year": "2011",
+    "deck": "",
+    "volume_number": null
+  },
+  "danny ketch: ghost rider|2023": {
+    "status": "matched",
+    "name": "Danny Ketch: Ghost Rider",
+    "year": "2023",
+    "deck": "",
+    "volume_number": null
+  },
+  "danny ketch: ghost rider - blood & vengeance|2023": {
+    "status": "matched",
+    "name": "Danny Ketch: Ghost Rider - Blood & Vengeance",
+    "year": "2023",
+    "deck": "",
+    "volume_number": null
+  },
+  "daredevil|1964": {
+    "status": "matched",
+    "name": "Daredevil",
+    "year": "1964",
+    "deck": "Volume 1",
+    "volume_number": 1
+  },
+  "daredevil|2011": {
+    "status": "matched",
+    "name": "Daredevil",
+    "year": "2011",
+    "deck": "Volume 3",
+    "volume_number": 3
+  },
+  "daredevil|2014": {
+    "status": "matched",
+    "name": "Daredevil",
+    "year": "2014",
+    "deck": "Volume 4",
+    "volume_number": 4
+  },
+  "daredevil: dark nights|2013": {
+    "status": "matched",
+    "name": "Daredevil: Dark Nights",
+    "year": "2013",
+    "deck": "",
+    "volume_number": null
+  },
+  "daredevil 2099|2004": {
+    "status": "matched",
+    "name": "Daredevil 2099",
+    "year": "2004",
+    "deck": " ",
+    "volume_number": null
+  },
+  "daredevil/black widow: abattoir|1993": {
+    "status": "matched",
+    "name": "Daredevil/Black Widow: Abattoir",
+    "year": "1993",
+    "deck": " ",
+    "volume_number": null
+  },
+  "daredevil / deadpool '97|1997": {
+    "status": "matched",
+    "name": "Daredevil / Deadpool '97",
+    "year": "1997",
+    "deck": "",
+    "volume_number": null
+  },
+  "daredevil annual|1967": {
+    "status": "matched",
+    "name": "Daredevil Annual",
+    "year": "1967",
+    "deck": "",
+    "volume_number": null
+  },
+  "daredevil annual|2012": {
+    "status": "matched",
+    "name": "Daredevil Annual",
+    "year": "2012",
+    "deck": "",
+    "volume_number": null
+  },
+  "daredevil by bendis and maleev ultimate collection|2010": {
+    "status": "matched",
+    "name": "Daredevil by Bendis and Maleev Ultimate Collection",
+    "year": "2010",
+    "deck": "",
+    "volume_number": null
+  },
+  "daredevil modern era epic collection: king of hell's kitchen|2025": {
+    "status": "matched",
+    "name": "Daredevil Modern Era Epic Collection: King of Hell's Kitchen",
+    "year": "2025",
+    "deck": "",
+    "volume_number": null
+  },
+  "daredevil vs. punisher|2005": {
+    "status": "matched",
+    "name": "Daredevil Vs. Punisher",
+    "year": "2005",
+    "deck": "",
+    "volume_number": null
+  },
+  "daredevils|1983": {
+    "status": "matched",
+    "name": "Daredevils",
+    "year": "1983",
+    "deck": "",
+    "volume_number": null
+  },
+  "dark ages|2021": {
+    "status": "matched",
+    "name": "Dark Ages",
+    "year": "2021",
+    "deck": " ",
+    "volume_number": null
+  },
+  "dark angel|1992": {
+    "status": "matched",
+    "name": "Dark Angel",
+    "year": "1992",
+    "deck": "",
+    "volume_number": null
+  },
+  "dark avengers|2009": {
+    "status": "ambiguous",
+    "match_count": 2
+  },
+  "dark avengers|2012": {
+    "status": "matched",
+    "name": "Dark Avengers",
+    "year": "2012",
+    "deck": "Volume 2.",
+    "volume_number": 2
+  },
+  "dark avengers: ares|2009": {
+    "status": "matched",
+    "name": "Dark Avengers: Ares",
+    "year": "2009",
+    "deck": "",
+    "volume_number": null
+  },
+  "dark avengers: ares|2010": {
+    "status": "matched",
+    "name": "Dark Avengers: Ares",
+    "year": "2010",
+    "deck": " ",
+    "volume_number": null
+  },
+  "dark avengers: dark avengers assemble|2009": {
+    "status": "matched",
+    "name": "Dark Avengers: Dark Avengers Assemble",
+    "year": "2009",
+    "deck": "",
+    "volume_number": null
+  },
+  "dark avengers: masters of evil|2013": {
+    "status": "matched",
+    "name": "Dark Avengers: Masters of Evil",
+    "year": "2013",
+    "deck": "",
+    "volume_number": null
+  },
+  "dark avengers: molecule man|2010": {
+    "status": "matched",
+    "name": "Dark Avengers: Molecule Man",
+    "year": "2010",
+    "deck": "",
+    "volume_number": null
+  },
+  "dark avengers: the end is the beginning|2013": {
+    "status": "matched",
+    "name": "Dark Avengers: The End Is The Beginning",
+    "year": "2013",
+    "deck": "",
+    "volume_number": null
+  },
+  "dark avengers/uncanny x-men: exodus|2009": {
+    "status": "matched",
+    "name": "Dark Avengers/Uncanny X-Men: Exodus",
+    "year": "2009",
+    "deck": "",
+    "volume_number": null
+  },
+  "dark avengers/uncanny x-men: utopia|2009": {
+    "status": "matched",
+    "name": "Dark Avengers/Uncanny X-Men: Utopia",
+    "year": "2009",
+    "deck": "",
+    "volume_number": null
+  },
+  "dark avengers annual|2010": {
+    "status": "matched",
+    "name": "Dark Avengers Annual",
+    "year": "2010",
+    "deck": "",
+    "volume_number": null
+  },
+  "dark avengers by brian michael bendis: the complete collection|2017": {
+    "status": "matched",
+    "name": "Dark Avengers by Brian Michael Bendis: The Complete Collection",
+    "year": "2017",
+    "deck": "",
+    "volume_number": null
+  },
+  "dark avengers modern era epic collection: osborn's reign|2024": {
+    "status": "matched",
+    "name": "Dark Avengers Modern Era Epic Collection: Osborn's Reign",
+    "year": "2024",
+    "deck": "",
+    "volume_number": null
+  },
+  "dark crossings: dark clouds overhead|2000": {
+    "status": "ambiguous",
+    "match_count": 2
+  },
+  "dark days|2003": {
+    "status": "matched",
+    "name": "Dark Days",
+    "year": "2003",
+    "deck": "",
+    "volume_number": null
+  },
+  "dark days: the casting|2017": {
+    "status": "matched",
+    "name": "Dark Days: The Casting",
+    "year": "2017",
+    "deck": "",
+    "volume_number": null
+  },
+  "dark days: the forge|2017": {
+    "status": "matched",
+    "name": "Dark Days: The Forge",
+    "year": "2017",
+    "deck": "",
+    "volume_number": null
+  },
+  "dark days: the forge/casting director's cut|2017": {
+    "status": "matched",
+    "name": "Dark Days: The Forge/Casting Director's Cut",
+    "year": "2017",
+    "deck": "",
+    "volume_number": null
+  },
+  "dark days: the road to metal|2018": {
+    "status": "matched",
+    "name": "Dark Days: The Road To Metal",
+    "year": "2018",
+    "deck": " ",
+    "volume_number": null
+  },
+  "dark guard|1993": {
+    "status": "matched",
+    "name": "Dark Guard",
+    "year": "1993",
+    "deck": "",
+    "volume_number": null
+  },
+  "dark horse comics/dc comics: the mask|2017": {
+    "status": "matched",
+    "name": "Dark Horse Comics/DC Comics: The Mask",
+    "year": "2017",
+    "deck": "",
+    "volume_number": null
+  },
+  "dark horse presents aliens|1992": {
+    "status": "matched",
+    "name": "Dark Horse Presents Aliens",
+    "year": "1992",
+    "deck": "",
+    "volume_number": null
+  },
+  "dark knights rising: the wild hunt|2018": {
+    "status": "matched",
+    "name": "Dark Knights Rising: The Wild Hunt",
+    "year": "2018",
+    "deck": "",
+    "volume_number": null
+  },
+  "dark nights: metal|2017": {
+    "status": "matched",
+    "name": "Dark Nights: Metal",
+    "year": "2017",
+    "deck": "",
+    "volume_number": null
+  },
+  "dark nights: metal: dark knights rising|2018": {
+    "status": "matched",
+    "name": "Dark Nights: Metal: Dark Knights Rising",
+    "year": "2018",
+    "deck": " ",
+    "volume_number": null
+  },
+  "dark nights: metal: the deluxe edition|2018": {
+    "status": "matched",
+    "name": "Dark Nights: Metal: The Deluxe Edition",
+    "year": "2018",
+    "deck": " ",
+    "volume_number": null
+  },
+  "dark nights: metal: the resistance|2018": {
+    "status": "matched",
+    "name": "Dark Nights: Metal: The Resistance",
+    "year": "2018",
+    "deck": " ",
+    "volume_number": null
+  },
+  "dark nights: metal director's cut|2017": {
+    "status": "matched",
+    "name": "Dark Nights: Metal Director's Cut",
+    "year": "2017",
+    "deck": "",
+    "volume_number": null
+  },
+  "dark nights: the batman who laughs|2017": {
+    "status": "matched",
+    "name": "Dark Nights: The Batman Who Laughs",
+    "year": "2017",
+    "deck": "",
+    "volume_number": null
+  },
+  "dark nights: the batman who laughs 1 (special edition)|2019": {
+    "status": "matched",
+    "name": "Dark Nights: The Batman Who Laughs 1 (Special Edition)",
+    "year": "2019",
+    "deck": " ",
+    "volume_number": null
+  },
+  "dark reign: accept change|2009": {
+    "status": "matched",
+    "name": "Dark Reign: Accept Change",
+    "year": "2009",
+    "deck": "",
+    "volume_number": null
+  },
+  "dark reign: deadpool/thunderbolts|2009": {
+    "status": "matched",
+    "name": "Dark Reign: Deadpool/Thunderbolts",
+    "year": "2009",
+    "deck": "",
+    "volume_number": null
+  },
+  "dark reign: elektra|2009": {
+    "status": "ambiguous",
+    "match_count": 2
+  },
+  "dark reign: fantastic four|2009": {
+    "status": "ambiguous",
+    "match_count": 2
+  },
+  "dark reign: hawkeye|2009": {
+    "status": "matched",
+    "name": "Dark Reign: Hawkeye",
+    "year": "2009",
+    "deck": "",
+    "volume_number": null
+  },
+  "dark reign: lethal legion|2009": {
+    "status": "matched",
+    "name": "Dark Reign: Lethal Legion",
+    "year": "2009",
+    "deck": "",
+    "volume_number": null
+  },
+  "dark reign: mister negative|2009": {
+    "status": "matched",
+    "name": "Dark Reign: Mister Negative",
+    "year": "2009",
+    "deck": "",
+    "volume_number": null
+  },
+  "dark reign: new nation|2009": {
+    "status": "matched",
+    "name": "Dark Reign: New Nation",
+    "year": "2009",
+    "deck": "",
+    "volume_number": null
+  },
+  "dark reign: sinister spider-man|2009": {
+    "status": "matched",
+    "name": "Dark Reign: Sinister Spider-Man",
+    "year": "2009",
+    "deck": "",
+    "volume_number": null
+  },
+  "dark reign: the cabal|2009": {
+    "status": "matched",
+    "name": "Dark Reign: The Cabal",
+    "year": "2009",
+    "deck": "",
+    "volume_number": null
+  },
+  "dark reign: the goblin legacy|2009": {
+    "status": "matched",
+    "name": "Dark Reign: The Goblin Legacy",
+    "year": "2009",
+    "deck": "",
+    "volume_number": null
+  },
+  "dark reign: the hood|2009": {
+    "status": "ambiguous",
+    "match_count": 2
+  },
+  "dark reign: the list - amazing spider-man|2009": {
+    "status": "ambiguous",
+    "match_count": 0
+  },
+  "dark reign: the list - amazing spider-man|2010": {
+    "status": "matched",
+    "name": "Dark Reign: The List - Amazing Spider-Man",
+    "year": "2010",
+    "deck": "",
+    "volume_number": null
+  },
+  "dark reign: the list - avengers|2009": {
+    "status": "matched",
+    "name": "Dark Reign: The List - Avengers",
+    "year": "2009",
+    "deck": "",
+    "volume_number": null
+  },
+  "dark reign: the list - daredevil|2009": {
+    "status": "matched",
+    "name": "Dark Reign: The List - Daredevil",
+    "year": "2009",
+    "deck": "",
+    "volume_number": null
+  },
+  "dark reign: the list - hulk|2009": {
+    "status": "matched",
+    "name": "Dark Reign: The List - Hulk",
+    "year": "2009",
+    "deck": "",
+    "volume_number": null
+  },
+  "dark reign: the list - punisher|2009": {
+    "status": "matched",
+    "name": "Dark Reign: The List - Punisher",
+    "year": "2009",
+    "deck": "",
+    "volume_number": null
+  },
+  "dark reign: the list - secret warriors|2009": {
+    "status": "matched",
+    "name": "Dark Reign: The List - Secret Warriors",
+    "year": "2009",
+    "deck": "",
+    "volume_number": null
+  },
+  "dark reign: the list - wolverine|2009": {
+    "status": "matched",
+    "name": "Dark Reign: The List - Wolverine",
+    "year": "2009",
+    "deck": "",
+    "volume_number": null
+  },
+  "dark reign: the list - x-men|2009": {
+    "status": "matched",
+    "name": "Dark Reign: The List - X-Men",
+    "year": "2009",
+    "deck": "",
+    "volume_number": null
+  },
+  "dark reign: the sinister spider-man|2009": {
+    "status": "matched",
+    "name": "Dark Reign: The Sinister Spider-Man",
+    "year": "2009",
+    "deck": "",
+    "volume_number": null
+  },
+  "dark reign: young avengers|2009": {
+    "status": "ambiguous",
+    "match_count": 2
+  },
+  "dark reign: zodiac|2009": {
+    "status": "matched",
+    "name": "Dark Reign: Zodiac",
+    "year": "2009",
+    "deck": "",
+    "volume_number": null
+  },
+  "dark reign files|2009": {
+    "status": "matched",
+    "name": "Dark Reign Files",
+    "year": "2009",
+    "deck": "",
+    "volume_number": null
+  },
+  "dark sector|2007": {
+    "status": "matched",
+    "name": "Dark Sector",
+    "year": "2007",
+    "deck": "",
+    "volume_number": null
+  },
+  "dark shadows/vampirella|2012": {
+    "status": "matched",
+    "name": "Dark Shadows/Vampirella",
+    "year": "2012",
+    "deck": "",
+    "volume_number": null
+  },
+  "dark web: ms. marvel|2023": {
+    "status": "matched",
+    "name": "Dark Web: Ms. Marvel",
+    "year": "2023",
+    "deck": "",
+    "volume_number": null
+  },
+  "dark wolverine|2009": {
+    "status": "matched",
+    "name": "Dark Wolverine",
+    "year": "2009",
+    "deck": "",
+    "volume_number": null
+  },
+  "dark x-men|2010": {
+    "status": "ambiguous",
+    "match_count": 2
+  },
+  "dark x-men|2023": {
+    "status": "matched",
+    "name": "Dark X-Men",
+    "year": "2023",
+    "deck": " Volume 2.",
+    "volume_number": 2
+  },
+  "dark x-men: the beginning|2009": {
+    "status": "matched",
+    "name": "Dark X-Men: The Beginning",
+    "year": "2009",
+    "deck": "",
+    "volume_number": null
+  },
+  "dark x-men: the confession|2009": {
+    "status": "matched",
+    "name": "Dark X-Men: The Confession",
+    "year": "2009",
+    "deck": "",
+    "volume_number": null
+  },
+  "darker image|1993": {
+    "status": "matched",
+    "name": "Darker Image",
+    "year": "1993",
+    "deck": "",
+    "volume_number": null
+  },
+  "darkhawk|1991": {
+    "status": "matched",
+    "name": "Darkhawk",
+    "year": "1991",
+    "deck": "Volume 1.",
+    "volume_number": 1
+  },
+  "darkhawk|2021": {
+    "status": "matched",
+    "name": "Darkhawk",
+    "year": "2021",
+    "deck": "Volume 2.",
+    "volume_number": 2
+  },
+  "darkhawk: airborne|2022": {
+    "status": "matched",
+    "name": "Darkhawk: Airborne",
+    "year": "2022",
+    "deck": " ",
+    "volume_number": null
+  },
+  "darkhawk: heart of the hawk|2021": {
+    "status": "matched",
+    "name": "Darkhawk: Heart of the Hawk",
+    "year": "2021",
+    "deck": " ",
+    "volume_number": null
+  },
+  "darkhawk annual|1992": {
+    "status": "matched",
+    "name": "Darkhawk Annual",
+    "year": "1992",
+    "deck": "",
+    "volume_number": null
+  },
+  "darkhawk classic|2012": {
+    "status": "matched",
+    "name": "Darkhawk Classic",
+    "year": "2012",
+    "deck": "",
+    "volume_number": null
+  },
+  "darkhold: pages from the book of sins|1992": {
+    "status": "matched",
+    "name": "Darkhold: Pages from the Book of Sins",
+    "year": "1992",
+    "deck": "",
+    "volume_number": null
+  },
+  "darkhold alpha|2021": {
+    "status": "matched",
+    "name": "Darkhold Alpha",
+    "year": "2021",
+    "deck": " ",
+    "volume_number": null
+  },
+  "darkman vs. the army of darkness|2007": {
+    "status": "matched",
+    "name": "Darkman vs. the Army of Darkness",
+    "year": "2007",
+    "deck": "",
+    "volume_number": null
+  },
+  "darkminds / witchblade|2000": {
+    "status": "matched",
+    "name": "Darkminds / Witchblade",
+    "year": "2000",
+    "deck": "",
+    "volume_number": null
+  },
+  "darkness: infinity|1999": {
+    "status": "matched",
+    "name": "Darkness: Infinity",
+    "year": "1999",
+    "deck": "",
+    "volume_number": null
+  },
+  "darkness/vampirella|2005": {
+    "status": "matched",
+    "name": "Darkness/Vampirella",
+    "year": "2005",
+    "deck": "",
+    "volume_number": null
+  },
+  "darkness / witchblade special|1999": {
+    "status": "matched",
+    "name": "Darkness / Witchblade Special",
+    "year": "1999",
+    "deck": "",
+    "volume_number": null
+  },
+  "dc all in special|2024": {
+    "status": "matched",
+    "name": "DC All In Special",
+    "year": "2024",
+    "deck": "",
+    "volume_number": null
+  },
+  "dc comics: zero year|2014": {
+    "status": "matched",
+    "name": "DC Comics: Zero Year",
+    "year": "2014",
+    "deck": "",
+    "volume_number": null
+  },
+  "dc comics essentials: batman|2013": {
+    "status": "matched",
+    "name": "DC Comics Essentials: Batman",
+    "year": "2013",
+    "deck": "",
+    "volume_number": null
+  },
+  "dc comics essentials: justice league|2013": {
+    "status": "matched",
+    "name": "DC Comics Essentials: Justice League",
+    "year": "2013",
+    "deck": "",
+    "volume_number": null
+  },
+  "dc comics essentials: wonder woman|2013": {
+    "status": "matched",
+    "name": "DC Comics Essentials: Wonder Woman",
+    "year": "2013",
+    "deck": "",
+    "volume_number": null
+  },
+  "dc comics presents|1978": {
+    "status": "matched",
+    "name": "DC Comics Presents",
+    "year": "1978",
+    "deck": "",
+    "volume_number": null
+  },
+  "dc comics presents annual|1982": {
+    "status": "matched",
+    "name": "DC Comics Presents Annual",
+    "year": "1982",
+    "deck": "",
+    "volume_number": null
+  },
+  "dc first: superman/lobo|2002": {
+    "status": "matched",
+    "name": "DC First: Superman/Lobo",
+    "year": "2002",
+    "deck": "",
+    "volume_number": null
+  },
+  "dc nation|2018": {
+    "status": "matched",
+    "name": "DC Nation",
+    "year": "2018",
+    "deck": "",
+    "volume_number": null
+  },
+  "dc nuclear winter special|2018": {
+    "status": "matched",
+    "name": "DC Nuclear Winter Special",
+    "year": "2018",
+    "deck": " ",
+    "volume_number": null
+  },
+  "dc sneak peek: aquaman|2015": {
+    "status": "matched",
+    "name": "DC Sneak Peek: Aquaman",
+    "year": "2015",
+    "deck": "",
+    "volume_number": null
+  },
+  "dc sneak peek: earth 2: society|2015": {
+    "status": "matched",
+    "name": "DC Sneak Peek: Earth 2: Society",
+    "year": "2015",
+    "deck": "",
+    "volume_number": null
+  },
+  "dc sneak peek: gotham by midnight|2015": {
+    "status": "matched",
+    "name": "DC Sneak Peek: Gotham by Midnight",
+    "year": "2015",
+    "deck": "",
+    "volume_number": null
+  },
+  "dc sneak peek: lobo|2015": {
+    "status": "matched",
+    "name": "DC Sneak Peek: Lobo",
+    "year": "2015",
+    "deck": "",
+    "volume_number": null
+  },
+  "dc sneak peek: new suicide squad|2015": {
+    "status": "matched",
+    "name": "DC Sneak Peek: New Suicide Squad",
+    "year": "2015",
+    "deck": "",
+    "volume_number": null
+  },
+  "dc sneak peek: sinestro|2015": {
+    "status": "matched",
+    "name": "DC Sneak Peek: Sinestro",
+    "year": "2015",
+    "deck": "",
+    "volume_number": null
+  },
+  "dc sneak peek: superman|2015": {
+    "status": "matched",
+    "name": "DC Sneak Peek: Superman",
+    "year": "2015",
+    "deck": "",
+    "volume_number": null
+  },
+  "dc special: cyborg|2008": {
+    "status": "matched",
+    "name": "DC Special: Cyborg",
+    "year": "2008",
+    "deck": "",
+    "volume_number": null
+  },
+  "dc universe presents|2011": {
+    "status": "matched",
+    "name": "DC Universe Presents",
+    "year": "2011",
+    "deck": "",
+    "volume_number": null
+  },
+  "dc universe presents: black lightning and blue devil|2014": {
+    "status": "ambiguous",
+    "match_count": 0
+  },
+  "dc universe presents: featuring deadman and challengers of the unknown|2012": {
+    "status": "ambiguous",
+    "match_count": 0
+  },
+  "dc universe presents: vandal savage|2013": {
+    "status": "ambiguous",
+    "match_count": 0
+  },
+  "dc universe vs. masters of the universe|2013": {
+    "status": "matched",
+    "name": "DC Universe vs. Masters of the Universe",
+    "year": "2013",
+    "deck": "",
+    "volume_number": null
+  },
+  "dc w.i.p.: absolute batman 1|2025": {
+    "status": "matched",
+    "name": "DC W.I.P.: Absolute Batman 1",
+    "year": "2025",
+    "deck": " ",
+    "volume_number": null
+  },
+  "dc's how to lose a guy gardner in 10 days|2024": {
+    "status": "matched",
+    "name": "DC's How to Lose a Guy Gardner in 10 Days",
+    "year": "2024",
+    "deck": "",
+    "volume_number": null
+  },
+  "dcu heroes secret files|1999": {
+    "status": "matched",
+    "name": "DCU Heroes Secret Files",
+    "year": "1999",
+    "deck": "",
+    "volume_number": null
+  },
+  "dead boy detectives|2014": {
+    "status": "ambiguous",
+    "match_count": 2
+  },
+  "deadpool|1993": {
+    "status": "matched",
+    "name": "Deadpool",
+    "year": "1993",
+    "deck": "Volume 1.",
+    "volume_number": 1
+  },
+  "deadpool|1994": {
+    "status": "matched",
+    "name": "Deadpool",
+    "year": "1994",
+    "deck": "Volume 2.",
+    "volume_number": 2
+  },
+  "deadpool|1997": {
+    "status": "matched",
+    "name": "Deadpool",
+    "year": "1997",
+    "deck": "Volume 1.",
+    "volume_number": 1
+  },
+  "deadpool|2008": {
+    "status": "matched",
+    "name": "Deadpool",
+    "year": "2008",
+    "deck": "Volume 2.",
+    "volume_number": 2
+  },
+  "deadpool|2012": {
+    "status": "ambiguous",
+    "match_count": 0
+  },
+  "deadpool|2015": {
+    "status": "ambiguous",
+    "match_count": 0
+  },
+  "deadpool: back in black|2016": {
+    "status": "matched",
+    "name": "Deadpool: Back In Black",
+    "year": "2016",
+    "deck": "",
+    "volume_number": null
+  },
+  "deadpool: back in black|2017": {
+    "status": "ambiguous",
+    "match_count": 2
+  },
+  "deadpool: dracula's gauntlet|2014": {
+    "status": "ambiguous",
+    "match_count": 2
+  },
+  "deadpool: games of death|2009": {
+    "status": "matched",
+    "name": "Deadpool: Games of Death",
+    "year": "2009",
+    "deck": "",
+    "volume_number": null
+  },
+  "deadpool: merc with a mouth|2009": {
+    "status": "matched",
+    "name": "Deadpool: Merc With a Mouth",
+    "year": "2009",
+    "deck": "",
+    "volume_number": null
+  },
+  "deadpool: suicide kings|2009": {
+    "status": "matched",
+    "name": "Deadpool: Suicide Kings",
+    "year": "2009",
+    "deck": "",
+    "volume_number": null
+  },
+  "deadpool: the gauntlet|2014": {
+    "status": "ambiguous",
+    "match_count": 2
+  },
+  "deadpool: wade wilson's war|2010": {
+    "status": "ambiguous",
+    "match_count": 2
+  },
+  "deadpool: world's greatest|2017": {
+    "status": "matched",
+    "name": "Deadpool: World's Greatest",
+    "year": "2017",
+    "deck": "",
+    "volume_number": null
+  },
+  "deadpool: world's greatest: 'till death do us...|2017": {
+    "status": "matched",
+    "name": "Deadpool: World's Greatest: 'Till Death Do Us...",
+    "year": "2017",
+    "deck": "",
+    "volume_number": null
+  },
+  "deadpool: world's greatest: civil war ii|2016": {
+    "status": "matched",
+    "name": "Deadpool: World's Greatest: Civil War II",
+    "year": "2016",
+    "deck": "",
+    "volume_number": null
+  },
+  "deadpool: world's greatest: deadpool does shakespeare|2017": {
+    "status": "matched",
+    "name": "Deadpool: World's Greatest: Deadpool Does Shakespeare",
+    "year": "2017",
+    "deck": "",
+    "volume_number": null
+  },
+  "deadpool: world's greatest: deadpool in space|2017": {
+    "status": "matched",
+    "name": "Deadpool: World's Greatest: Deadpool In Space",
+    "year": "2017",
+    "deck": "",
+    "volume_number": null
+  },
+  "deadpool: world's greatest: deadpool vs. sabretooth|2016": {
+    "status": "matched",
+    "name": "Deadpool: World's Greatest: Deadpool Vs. Sabretooth",
+    "year": "2016",
+    "deck": "",
+    "volume_number": null
+  },
+  "deadpool: world's greatest: end of an error|2016": {
+    "status": "matched",
+    "name": "Deadpool: World's Greatest: End of An Error",
+    "year": "2016",
+    "deck": "",
+    "volume_number": null
+  },
+  "deadpool: world's greatest: millionaire with a mouth|2016": {
+    "status": "matched",
+    "name": "Deadpool: World's Greatest: Millionaire With A Mouth",
+    "year": "2016",
+    "deck": "",
+    "volume_number": null
+  },
+  "deadpool: world's greatest: patience: zero|2017": {
+    "status": "matched",
+    "name": "Deadpool: World's Greatest: Patience: Zero",
+    "year": "2017",
+    "deck": "",
+    "volume_number": null
+  },
+  "deadpool: world's greatest: secret empire|2017": {
+    "status": "matched",
+    "name": "Deadpool: World's Greatest: Secret Empire",
+    "year": "2017",
+    "deck": "",
+    "volume_number": null
+  },
+  "deadpool: world's greatest: temporary insanitation|2016": {
+    "status": "matched",
+    "name": "Deadpool: World's Greatest: Temporary Insanitation",
+    "year": "2016",
+    "deck": "",
+    "volume_number": null
+  },
+  "deadpool & cable: split second|2016": {
+    "status": "ambiguous",
+    "match_count": 2
+  },
+  "deadpool & cable: split second infinite comic|2015": {
+    "status": "matched",
+    "name": "Deadpool & Cable: Split Second Infinite Comic",
+    "year": "2015",
+    "deck": "",
+    "volume_number": null
+  },
+  "deadpool / death '98|1998": {
+    "status": "matched",
+    "name": "Deadpool / Death '98",
+    "year": "1998",
+    "deck": "",
+    "volume_number": null
+  },
+  "deadpool/gli summer fun spectacular|2007": {
+    "status": "matched",
+    "name": "Deadpool/GLI Summer Fun Spectacular",
+    "year": "2007",
+    "deck": "",
+    "volume_number": null
+  },
+  "deadpool & widdle wade team-up|1998": {
+    "status": "ambiguous",
+    "match_count": 0
+  },
+  "deadpool annual|2011": {
+    "status": "matched",
+    "name": "Deadpool Annual",
+    "year": "2011",
+    "deck": "",
+    "volume_number": null
+  },
+  "deadpool annual|2013": {
+    "status": "ambiguous",
+    "match_count": 0
+  },
+  "deadpool annual|2016": {
+    "status": "matched",
+    "name": "Deadpool Annual",
+    "year": "2016",
+    "deck": "",
+    "volume_number": null
+  },
+  "deadpool bi-annual|2014": {
+    "status": "matched",
+    "name": "Deadpool Bi-Annual",
+    "year": "2014",
+    "deck": "",
+    "volume_number": null
+  },
+  "deadpool corps|2010": {
+    "status": "matched",
+    "name": "Deadpool Corps",
+    "year": "2010",
+    "deck": "Deadpools from different Earths team up to cause Deadpoolesque carnage around the galaxy.",
+    "volume_number": null
+  },
+  "deadpool corps: rank and foul|2010": {
+    "status": "matched",
+    "name": "Deadpool Corps: Rank and Foul",
+    "year": "2010",
+    "deck": "",
+    "volume_number": null
+  },
+  "deadpool family|2011": {
+    "status": "matched",
+    "name": "Deadpool Family",
+    "year": "2011",
+    "deck": "",
+    "volume_number": null
+  },
+  "deadpool kills deadpool|2013": {
+    "status": "ambiguous",
+    "match_count": 2
+  },
+  "deadpool kills the marvel universe|2012": {
+    "status": "ambiguous",
+    "match_count": 2
+  },
+  "deadpool killustrated|2013": {
+    "status": "ambiguous",
+    "match_count": 2
+  },
+  "deadpool max|2010": {
+    "status": "matched",
+    "name": "Deadpool Max",
+    "year": "2010",
+    "deck": "",
+    "volume_number": null
+  },
+  "deadpool max 2|2011": {
+    "status": "matched",
+    "name": "Deadpool Max 2",
+    "year": "2011",
+    "deck": "",
+    "volume_number": null
+  },
+  "deadpool max x-mas special|2012": {
+    "status": "matched",
+    "name": "Deadpool MAX X-Mas Special",
+    "year": "2012",
+    "deck": "",
+    "volume_number": null
+  },
+  "deadpool pulp|2010": {
+    "status": "matched",
+    "name": "Deadpool Pulp",
+    "year": "2010",
+    "deck": "Wade Wilson's recast in the 50s. Written by Adam Glass and Mike Benson. Art by Lawrence Campbell.",
+    "volume_number": null
+  },
+  "deadpool team-up|2009": {
+    "status": "ambiguous",
+    "match_count": 0
+  },
+  "deadpool the duck|2017": {
+    "status": "ambiguous",
+    "match_count": 2
+  },
+  "deadpool vs. carnage|2014": {
+    "status": "ambiguous",
+    "match_count": 4
+  },
+  "deadpool vs. thanos|2015": {
+    "status": "ambiguous",
+    "match_count": 2
+  },
+  "deadpool vs. x-force|2014": {
+    "status": "ambiguous",
+    "match_count": 2
+  },
+  "deadpool's art of war|2014": {
+    "status": "matched",
+    "name": "Deadpool's Art of War",
+    "year": "2014",
+    "deck": "",
+    "volume_number": null
+  },
+  "deadpool's secret secret wars|2015": {
+    "status": "matched",
+    "name": "Deadpool's Secret Secret Wars",
+    "year": "2015",
+    "deck": "",
+    "volume_number": null
+  },
+  "death dealer|1995": {
+    "status": "matched",
+    "name": "Death Dealer",
+    "year": "1995",
+    "deck": "",
+    "volume_number": null
+  },
+  "death head|2015": {
+    "status": "matched",
+    "name": "Death Head",
+    "year": "2015",
+    "deck": "",
+    "volume_number": null
+  },
+  "death head|2016": {
+    "status": "matched",
+    "name": "Death Head",
+    "year": "2016",
+    "deck": "",
+    "volume_number": null
+  },
+  "death metal|1994": {
+    "status": "matched",
+    "name": "Death Metal",
+    "year": "1994",
+    "deck": "",
+    "volume_number": null
+  },
+  "death metal vs. genetix|1993": {
+    "status": "matched",
+    "name": "Death Metal Vs. Genetix",
+    "year": "1993",
+    "deck": "",
+    "volume_number": null
+  },
+  "death of doctor strange|2021": {
+    "status": "matched",
+    "name": "Death of Doctor Strange",
+    "year": "2021",
+    "deck": " ",
+    "volume_number": null
+  },
+  "death of doctor strange: blade|2021": {
+    "status": "ambiguous",
+    "match_count": 0
+  },
+  "death of doctor strange: spider-man|2021": {
+    "status": "ambiguous",
+    "match_count": 0
+  },
+  "death of doctor strange: the avengers|2021": {
+    "status": "matched",
+    "name": "Death of Doctor Strange: The Avengers",
+    "year": "2021",
+    "deck": " ",
+    "volume_number": null
+  },
+  "death of doctor strange: white fox|2021": {
+    "status": "ambiguous",
+    "match_count": 0
+  },
+  "death of hawkman|2016": {
+    "status": "matched",
+    "name": "Death of Hawkman",
+    "year": "2016",
+    "deck": "",
+    "volume_number": null
+  },
+  "death of the venomverse|2023": {
+    "status": "ambiguous",
+    "match_count": 2
+  },
+  "death of wolverine: deadpool & captain america|2014": {
+    "status": "matched",
+    "name": "Death of Wolverine: Deadpool & Captain America",
+    "year": "2014",
+    "deck": "",
+    "volume_number": null
+  },
+  "death of wolverine: life after logan|2014": {
+    "status": "ambiguous",
+    "match_count": 0
+  },
+  "death of wolverine: the logan legacy|2014": {
+    "status": "matched",
+    "name": "Death of Wolverine: The Logan Legacy",
+    "year": "2014",
+    "deck": "How do Logan's friends and enemies react to his death?",
+    "volume_number": null
+  },
+  "death of wolverine: the weapon x program|2014": {
+    "status": "ambiguous",
+    "match_count": 0
+  },
+  "death wreck|1994": {
+    "status": "matched",
+    "name": "Death Wreck",
+    "year": "1994",
+    "deck": "",
+    "volume_number": null
+  },
+  "death's head|1988": {
+    "status": "matched",
+    "name": "Death's Head",
+    "year": "1988",
+    "deck": "",
+    "volume_number": null
+  },
+  "death's head|2019": {
+    "status": "matched",
+    "name": "Death's Head",
+    "year": "2019",
+    "deck": " ",
+    "volume_number": null
+  },
+  "death's head: clone drive|2019": {
+    "status": "matched",
+    "name": "Death's Head: Clone Drive",
+    "year": "2019",
+    "deck": " ",
+    "volume_number": null
+  },
+  "death's head: freelance peacekeeping agent|2020": {
+    "status": "matched",
+    "name": "Death's Head: Freelance Peacekeeping Agent",
+    "year": "2020",
+    "deck": " ",
+    "volume_number": null
+  },
+  "death's head: the body in question|1991": {
+    "status": "ambiguous",
+    "match_count": 0
+  },
+  "death's head ii & the origin of die-cut|1993": {
+    "status": "matched",
+    "name": "Death's Head II & The Origin of Die-Cut",
+    "year": "1993",
+    "deck": "",
+    "volume_number": null
+  },
+  "death's head ii gold|1994": {
+    "status": "matched",
+    "name": "Death's Head II Gold",
+    "year": "1994",
+    "deck": "",
+    "volume_number": null
+  },
+  "death's head ii|1992": {
+    "status": "ambiguous",
+    "match_count": 2
+  },
+  "death3|1993": {
+    "status": "matched",
+    "name": "Death3",
+    "year": "1993",
+    "deck": "",
+    "volume_number": null
+  },
+  "deathlok|2014": {
+    "status": "matched",
+    "name": "Deathlok",
+    "year": "2014",
+    "deck": "Volume 5",
+    "volume_number": 5
+  },
+  "deathstroke|2011": {
+    "status": "matched",
+    "name": "Deathstroke",
+    "year": "2011",
+    "deck": "Volume 2.",
+    "volume_number": 2
+  },
+  "deathstroke|2014": {
+    "status": "matched",
+    "name": "Deathstroke",
+    "year": "2014",
+    "deck": "Volume 3",
+    "volume_number": 3
+  },
+  "deathstroke annual|2015": {
+    "status": "matched",
+    "name": "Deathstroke Annual",
+    "year": "2015",
+    "deck": "Volume 3",
+    "volume_number": 3
+  },
+  "defenders|2012": {
+    "status": "ambiguous",
+    "match_count": 2
+  },
+  "defenders annual|1976": {
+    "status": "matched",
+    "name": "Defenders Annual",
+    "year": "1976",
+    "deck": "",
+    "volume_number": null
+  },
+  "dejah thoris|2019": {
+    "status": "matched",
+    "name": "Dejah Thoris",
+    "year": "2019",
+    "deck": "Volume 3.",
+    "volume_number": 3
+  },
+  "delicate creatures|2001": {
+    "status": "matched",
+    "name": "Delicate Creatures",
+    "year": "2001",
+    "deck": "",
+    "volume_number": null
+  },
+  "demon knight: a grimjack graphic novel|1989": {
+    "status": "matched",
+    "name": "Demon Knight: A Grimjack Graphic Novel",
+    "year": "1989",
+    "deck": " ",
+    "volume_number": null
+  },
+  "detective comics|2011": {
+    "status": "matched",
+    "name": "Detective Comics",
+    "year": "2011",
+    "deck": "Volume 2.",
+    "volume_number": 2
+  },
+  "detective comics: endgame|2015": {
+    "status": "matched",
+    "name": "Detective Comics: Endgame",
+    "year": "2015",
+    "deck": "",
+    "volume_number": null
+  },
+  "detective comics annual|2012": {
+    "status": "matched",
+    "name": "Detective Comics Annual",
+    "year": "2012",
+    "deck": "Volume 2",
+    "volume_number": 2
+  },
+  "devi/witchblade|2016": {
+    "status": "matched",
+    "name": "Devi/Witchblade",
+    "year": "2016",
+    "deck": "",
+    "volume_number": null
+  },
+  "devil's reign: moon knight|2022": {
+    "status": "matched",
+    "name": "Devil's Reign: Moon Knight",
+    "year": "2022",
+    "deck": "",
+    "volume_number": null
+  },
+  "devil's reign ½: silver surfer/witchblade|1997": {
+    "status": "matched",
+    "name": "Devil's Reign ½: Silver Surfer/Witchblade",
+    "year": "1997",
+    "deck": "",
+    "volume_number": null
+  },
+  "devil's reign: villains for hire|2022": {
+    "status": "ambiguous",
+    "match_count": 2
+  },
+  "dexter down under|2014": {
+    "status": "ambiguous",
+    "match_count": 2
+  },
+  "diablo house|2017": {
+    "status": "matched",
+    "name": "Diablo House",
+    "year": "2017",
+    "deck": "",
+    "volume_number": null
+  },
+  "die!namite lives!|2021": {
+    "status": "matched",
+    "name": "DIE!namite Lives!",
+    "year": "2021",
+    "deck": "Volume 2.",
+    "volume_number": 2
+  },
+  "die!namite, valentine's special, our bloody valentine|2021": {
+    "status": "matched",
+    "name": "DIE!namite, Valentine's Special, Our Bloody Valentine",
+    "year": "2021",
+    "deck": " ",
+    "volume_number": null
+  },
+  "disney hercules|2024": {
+    "status": "matched",
+    "name": "Disney Hercules",
+    "year": "2024",
+    "deck": " ",
+    "volume_number": null
+  },
+  "doctor star and the kingdom of lost tomorrows|2018": {
+    "status": "ambiguous",
+    "match_count": 2
+  },
+  "doctor strange|1968": {
+    "status": "matched",
+    "name": "Doctor Strange",
+    "year": "1968",
+    "deck": "Volume 1",
+    "volume_number": 1
+  },
+  "doctor strange|1974": {
+    "status": "matched",
+    "name": "Doctor Strange",
+    "year": "1974",
+    "deck": "Volume 2",
+    "volume_number": 2
+  },
+  "doctor strange: from the marvel vault|2011": {
+    "status": "matched",
+    "name": "Doctor Strange: From the Marvel Vault",
+    "year": "2011",
+    "deck": "",
+    "volume_number": null
+  },
+  "doctor strange: the oath|2006": {
+    "status": "matched",
+    "name": "Doctor Strange: The Oath",
+    "year": "2006",
+    "deck": "",
+    "volume_number": null
+  },
+  "doctor strange: what is it that disturbs you stephen?|1997": {
+    "status": "matched",
+    "name": "Doctor Strange: What is it That Disturbs You Stephen?",
+    "year": "1997",
+    "deck": "",
+    "volume_number": null
+  },
+  "doctor strange & doctor doom: triumph and torment|1989": {
+    "status": "matched",
+    "name": "Doctor Strange & Doctor Doom: Triumph and Torment",
+    "year": "1989",
+    "deck": "",
+    "volume_number": null
+  },
+  "doctor strange, sorcerer supreme annual|1975": {
+    "status": "matched",
+    "name": "Doctor Strange, Sorcerer Supreme Annual",
+    "year": "1975",
+    "deck": "",
+    "volume_number": null
+  },
+  "doctor voodoo: the origin of jericho drumm|2010": {
+    "status": "matched",
+    "name": "Doctor Voodoo: The Origin of Jericho Drumm",
+    "year": "2010",
+    "deck": "",
+    "volume_number": null
+  },
+  "doctor who graphic novel voyager|1985": {
+    "status": "ambiguous",
+    "match_count": 0
+  },
+  "domination factor: avengers|1999": {
+    "status": "matched",
+    "name": "Domination Factor: Avengers",
+    "year": "1999",
+    "deck": "",
+    "volume_number": null
+  },
+  "doomsday.1|2013": {
+    "status": "ambiguous",
+    "match_count": 2
+  },
+  "down|2005": {
+    "status": "matched",
+    "name": "Down",
+    "year": "2005",
+    "deck": "",
+    "volume_number": null
+  },
+  "down and top cow's best of warren ellis|2008": {
+    "status": "matched",
+    "name": "Down and Top Cow's Best of Warren Ellis",
+    "year": "2008",
+    "deck": "",
+    "volume_number": null
+  },
+  "dragon: blood and guts|1995": {
+    "status": "matched",
+    "name": "Dragon: Blood and Guts",
+    "year": "1995",
+    "deck": "",
+    "volume_number": null
+  },
+  "dragon's claws|1988": {
+    "status": "matched",
+    "name": "Dragon's Claws",
+    "year": "1988",
+    "deck": " ",
+    "volume_number": null
+  },
+  "drax|2015": {
+    "status": "ambiguous",
+    "match_count": 0
+  },
+  "dynamo 5|2007": {
+    "status": "matched",
+    "name": "Dynamo 5",
+    "year": "2007",
+    "deck": "",
+    "volume_number": null
+  },
+  "dynamo 5: sins of the father|2010": {
+    "status": "matched",
+    "name": "Dynamo 5: Sins of the Father",
+    "year": "2010",
+    "deck": "",
+    "volume_number": null
+  },
+  "dynamo 5 annual|2008": {
+    "status": "matched",
+    "name": "Dynamo 5 Annual",
+    "year": "2008",
+    "deck": "",
+    "volume_number": null
+  },
+  "dynamo 5 holiday special 2010|2010": {
+    "status": "matched",
+    "name": "Dynamo 5 Holiday Special 2010",
+    "year": "2010",
+    "deck": "",
+    "volume_number": null
+  },
+  "dynamo joe|1986": {
+    "status": "matched",
+    "name": "Dynamo Joe",
+    "year": "1986",
+    "deck": "",
+    "volume_number": null
+  },
+  "dynamo joe special|1987": {
+    "status": "matched",
+    "name": "Dynamo Joe Special",
+    "year": "1987",
+    "deck": "",
+    "volume_number": null
+  },
+  "e is for extinction|2015": {
+    "status": "matched",
+    "name": "E Is For Extinction",
+    "year": "2015",
+    "deck": "",
+    "volume_number": null
+  },
+  "e is for extinction: warzones!|2016": {
+    "status": "matched",
+    "name": "E Is For Extinction: Warzones!",
+    "year": "2016",
+    "deck": "",
+    "volume_number": null
+  },
+  "e.v.e. protomecha|2000": {
+    "status": "matched",
+    "name": "E.V.E. Protomecha",
+    "year": "2000",
+    "deck": "",
+    "volume_number": null
+  },
+  "eagle|1982": {
+    "status": "matched",
+    "name": "Eagle",
+    "year": "1982",
+    "deck": "",
+    "volume_number": null
+  },
+  "earth 2|2012": {
+    "status": "matched",
+    "name": "Earth 2",
+    "year": "2012",
+    "deck": "",
+    "volume_number": null
+  },
+  "earth 2: society|2015": {
+    "status": "matched",
+    "name": "Earth 2: Society",
+    "year": "2015",
+    "deck": "",
+    "volume_number": null
+  },
+  "earth 2: society annual|2016": {
+    "status": "matched",
+    "name": "Earth 2: Society Annual",
+    "year": "2016",
+    "deck": "",
+    "volume_number": null
+  },
+  "earth 2: world's end|2014": {
+    "status": "matched",
+    "name": "Earth 2: World's End",
+    "year": "2014",
+    "deck": "",
+    "volume_number": null
+  },
+  "earth 2 annual|2013": {
+    "status": "matched",
+    "name": "Earth 2 Annual",
+    "year": "2013",
+    "deck": "",
+    "volume_number": null
+  },
+  "eddie brock: carnage|2025": {
+    "status": "ambiguous",
+    "match_count": 2
+  },
+  "edge of venomverse|2017": {
+    "status": "ambiguous",
+    "match_count": 2
+  },
+  "edge of venomverse unlimited infinity comic|2023": {
+    "status": "matched",
+    "name": "Edge of Venomverse Unlimited Infinity Comic",
+    "year": "2023",
+    "deck": "",
+    "volume_number": null
+  },
+  "effigy|2015": {
+    "status": "matched",
+    "name": "Effigy",
+    "year": "2015",
+    "deck": "",
+    "volume_number": null
+  },
+  "elektra / cyblade|1997": {
+    "status": "matched",
+    "name": "Elektra / Cyblade",
+    "year": "1997",
+    "deck": "",
+    "volume_number": null
+  },
+  "encyclopædia deadpoolica|1998": {
+    "status": "matched",
+    "name": "Encyclopædia Deadpoolica",
+    "year": "1998",
+    "deck": "",
+    "volume_number": null
+  },
+  "epic graphic novel: punisher - return to big nothing|1989": {
+    "status": "matched",
+    "name": "Epic Graphic Novel: Punisher - Return to Big Nothing",
+    "year": "1989",
+    "deck": "",
+    "volume_number": null
+  },
+  "eric basaldua 2006 sketchbook|2006": {
+    "status": "matched",
+    "name": "Eric Basaldua 2006 Sketchbook",
+    "year": "2006",
+    "deck": "",
+    "volume_number": null
+  },
+  "eros/psyche|2021": {
+    "status": "ambiguous",
+    "match_count": 2
+  },
+  "evil dead|2008": {
+    "status": "ambiguous",
+    "match_count": 2
+  },
+  "evil dead 2: a merry deadite x-mas|2016": {
+    "status": "matched",
+    "name": "Evil Dead 2: A Merry Deadite X-Mas",
+    "year": "2016",
+    "deck": "",
+    "volume_number": null
+  },
+  "evil dead 2: beyond dead by dawn|2015": {
+    "status": "ambiguous",
+    "match_count": 2
+  },
+  "evil dead 2: beyond dead by dawn the special edition|2015": {
+    "status": "matched",
+    "name": "Evil Dead 2: Beyond Dead By Dawn The Special Edition",
+    "year": "2015",
+    "deck": "",
+    "volume_number": null
+  },
+  "evil dead 2: cradle of the damned|2017": {
+    "status": "matched",
+    "name": "Evil Dead 2: Cradle of the Damned",
+    "year": "2017",
+    "deck": "",
+    "volume_number": null
+  },
+  "evil dead 2: dark ones rising|2017": {
+    "status": "ambiguous",
+    "match_count": 2
+  },
+  "evil dead 2: revenge of dracula|2017": {
+    "status": "matched",
+    "name": "Evil Dead 2: Revenge of Dracula",
+    "year": "2017",
+    "deck": "",
+    "volume_number": null
+  },
+  "evil dead 2: revenge of evil ed|2017": {
+    "status": "ambiguous",
+    "match_count": 2
+  },
+  "evil dead 2: revenge of hitler|2017": {
+    "status": "matched",
+    "name": "Evil Dead 2: Revenge of Hitler",
+    "year": "2017",
+    "deck": "",
+    "volume_number": null
+  },
+  "evil dead 2: revenge of jack the ripper|2017": {
+    "status": "matched",
+    "name": "Evil Dead 2: Revenge of Jack the Ripper",
+    "year": "2017",
+    "deck": "",
+    "volume_number": null
+  },
+  "evil dead 2: revenge of krampus|2016": {
+    "status": "ambiguous",
+    "match_count": 2
+  },
+  "evil dead 2: revenge of the martians|2017": {
+    "status": "matched",
+    "name": "Evil Dead 2: Revenge of The Martians",
+    "year": "2017",
+    "deck": "",
+    "volume_number": null
+  },
+  "evil dead 2: tales of the ex-mortis|2015": {
+    "status": "ambiguous",
+    "match_count": 2
+  },
+  "evil dead 2: tales of the ex-mortis: kiko, deadite hunter collection|2016": {
+    "status": "matched",
+    "name": "Evil Dead 2: Tales of the Ex-Mortis: Kiko, Deadite Hunter Collection",
+    "year": "2016",
+    "deck": "",
+    "volume_number": null
+  },
+  "evil dead 2: tales of the ex-mortis: soul power collection|2016": {
+    "status": "matched",
+    "name": "Evil Dead 2: Tales of the Ex-Mortis: Soul Power Collection",
+    "year": "2016",
+    "deck": "",
+    "volume_number": null
+  },
+  "evil dead 2: tales of the ex-mortis: the lottery collection|2016": {
+    "status": "matched",
+    "name": "Evil Dead 2: Tales of the Ex-Mortis: The Lottery Collection",
+    "year": "2016",
+    "deck": "",
+    "volume_number": null
+  },
+  "evil ernie|1993": {
+    "status": "matched",
+    "name": "Evil Ernie",
+    "year": "1993",
+    "deck": "",
+    "volume_number": null
+  },
+  "evil ernie|1998": {
+    "status": "ambiguous",
+    "match_count": 2
+  },
+  "evil ernie: baddest battles|1997": {
+    "status": "matched",
+    "name": "Evil Ernie: Baddest Battles",
+    "year": "1997",
+    "deck": "",
+    "volume_number": null
+  },
+  "evil ernie: depraved|1999": {
+    "status": "matched",
+    "name": "Evil Ernie: Depraved",
+    "year": "1999",
+    "deck": "",
+    "volume_number": null
+  },
+  "evil ernie: depraved preview|1999": {
+    "status": "matched",
+    "name": "Evil Ernie: Depraved Preview",
+    "year": "1999",
+    "deck": " ",
+    "volume_number": null
+  },
+  "evil ernie: destroyer|1997": {
+    "status": "matched",
+    "name": "Evil Ernie: Destroyer",
+    "year": "1997",
+    "deck": "",
+    "volume_number": null
+  },
+  "evil ernie: godeater|2016": {
+    "status": "matched",
+    "name": "Evil Ernie: Godeater",
+    "year": "2016",
+    "deck": "",
+    "volume_number": null
+  },
+  "evil ernie: godeater|2017": {
+    "status": "matched",
+    "name": "Evil Ernie: Godeater",
+    "year": "2017",
+    "deck": "",
+    "volume_number": null
+  },
+  "evil ernie: origin of evil|2013": {
+    "status": "matched",
+    "name": "Evil Ernie: Origin of Evil",
+    "year": "2013",
+    "deck": "",
+    "volume_number": null
+  },
+  "evil ernie: pieces of me|2000": {
+    "status": "matched",
+    "name": "Evil Ernie: Pieces of Me",
+    "year": "2000",
+    "deck": "",
+    "volume_number": null
+  },
+  "evil ernie: returns|2001": {
+    "status": "matched",
+    "name": "Evil Ernie: Returns",
+    "year": "2001",
+    "deck": "",
+    "volume_number": null
+  },
+  "evil ernie: revenge|1994": {
+    "status": "matched",
+    "name": "Evil Ernie: Revenge",
+    "year": "1994",
+    "deck": "",
+    "volume_number": null
+  },
+  "evil ernie: special limited edition|1992": {
+    "status": "matched",
+    "name": "Evil Ernie: Special Limited Edition",
+    "year": "1992",
+    "deck": "",
+    "volume_number": null
+  },
+  "evil ernie: straight to hell|1995": {
+    "status": "matched",
+    "name": "Evil Ernie: Straight to Hell",
+    "year": "1995",
+    "deck": "",
+    "volume_number": null
+  },
+  "evil ernie: the resurrection|1993": {
+    "status": "matched",
+    "name": "Evil Ernie: The Resurrection",
+    "year": "1993",
+    "deck": "",
+    "volume_number": null
+  },
+  "evil ernie: war of the dead|1999": {
+    "status": "matched",
+    "name": "Evil Ernie: War of The Dead",
+    "year": "1999",
+    "deck": "",
+    "volume_number": null
+  },
+  "evil ernie: youth gone wild!|1994": {
+    "status": "matched",
+    "name": "Evil Ernie: Youth Gone Wild!",
+    "year": "1994",
+    "deck": "",
+    "volume_number": null
+  },
+  "evil ernie: youth gone wild, encore presentation|1996": {
+    "status": "matched",
+    "name": "Evil Ernie: Youth Gone Wild, Encore Presentation",
+    "year": "1996",
+    "deck": "",
+    "volume_number": null
+  },
+  "evil ernie ashcan|1993": {
+    "status": "matched",
+    "name": "Evil Ernie Ashcan",
+    "year": "1993",
+    "deck": "",
+    "volume_number": null
+  },
+  "evil ernie in santa fe|2005": {
+    "status": "matched",
+    "name": "Evil Ernie in Santa Fe",
+    "year": "2005",
+    "deck": "",
+    "volume_number": null
+  },
+  "evil ernie vs the superheroes 2|1998": {
+    "status": "ambiguous",
+    "match_count": 0
+  },
+  "evil ernie vs. the movie monsters|1997": {
+    "status": "matched",
+    "name": "Evil Ernie vs. The Movie Monsters",
+    "year": "1997",
+    "deck": "",
+    "volume_number": null
+  },
+  "evil ernie vs. the superheroes|1995": {
+    "status": "ambiguous",
+    "match_count": 0
+  },
+  "evil ernie youth gone wild director's cut #1|1995": {
+    "status": "matched",
+    "name": "Evil Ernie Youth Gone Wild Director's Cut #1",
+    "year": "1995",
+    "deck": "",
+    "volume_number": null
+  },
+  "evo|2003": {
+    "status": "matched",
+    "name": "EVO",
+    "year": "2003",
+    "deck": "",
+    "volume_number": null
+  },
+  "ex machina|2004": {
+    "status": "matched",
+    "name": "Ex Machina",
+    "year": "2004",
+    "deck": "",
+    "volume_number": null
+  },
+  "ex machina special|2006": {
+    "status": "matched",
+    "name": "Ex Machina Special",
+    "year": "2006",
+    "deck": "",
+    "volume_number": null
+  },
+  "excalibur|1988": {
+    "status": "ambiguous",
+    "match_count": 2
+  },
+  "excalibur: weird war iii|1990": {
+    "status": "matched",
+    "name": "Excalibur: Weird War III",
+    "year": "1990",
+    "deck": "",
+    "volume_number": null
+  },
+  "absolute power: task force vii|2024": {
+    "status": "matched",
+    "name": "Absolute Power: Task Force VII",
+    "year": "2024",
+    "deck": "",
+    "volume_number": null
+  },
+  "absolute power 2024 fcbd special edition|2024": {
+    "status": "matched",
+    "name": "Absolute Power 2024 FCBD Special Edition",
+    "year": "2024",
+    "deck": "",
+    "volume_number": null
+  },
+  "batman: no man's land secret files|1999": {
+    "status": "matched",
+    "name": "Batman: No Man's Land Secret Files",
+    "year": "1999",
+    "deck": "This volume collects three stories from No Man's Land: The Message, Assignment: Bruce Wayne and No Man's Land the Animated Series. ",
+    "volume_number": null
+  },
+  "captain america: no escape|2010": {
+    "status": "matched",
+    "name": "Captain America: No Escape",
+    "year": "2010",
+    "deck": "",
+    "volume_number": null
+  },
+  "captain america: prisoner of war|2011": {
+    "status": "matched",
+    "name": "Captain America: Prisoner of War",
+    "year": "2011",
+    "deck": "",
+    "volume_number": null
+  },
+  "captain america: red menace ultimate collection|2011": {
+    "status": "matched",
+    "name": "Captain America: Red Menace Ultimate Collection",
+    "year": "2011",
+    "deck": "",
+    "volume_number": null
+  },
+  "captain america: road to reborn|2010": {
+    "status": "matched",
+    "name": "Captain America: Road to Reborn",
+    "year": "2010",
+    "deck": "A trade paperback which reprints the issues of Captain America set prior to Steve Rogers returning.",
+    "volume_number": null
+  },
+  "captain america: the man with no face|2009": {
+    "status": "matched",
+    "name": "Captain America: The Man With No Face",
+    "year": "2009",
+    "deck": "",
+    "volume_number": null
+  },
+  "captain america: the trial of captain america|2011": {
+    "status": "matched",
+    "name": "Captain America: The Trial of Captain America",
+    "year": "2011",
+    "deck": "Trade that reprints the \"Trial of Captain America\" storyline from Captain America.",
+    "volume_number": null
+  },
+  "captain america: two americas|2010": {
+    "status": "matched",
+    "name": "Captain America: Two Americas",
+    "year": "2010",
+    "deck": "",
+    "volume_number": null
+  },
+  "captain america: winter soldier|2006": {
+    "status": "matched",
+    "name": "Captain America: Winter Soldier",
+    "year": "2006",
+    "deck": "",
+    "volume_number": null
+  },
+  "captain america by ed brubaker|2012": {
+    "status": "matched",
+    "name": "Captain America by Ed Brubaker",
+    "year": "2012",
+    "deck": "",
+    "volume_number": null
+  },
+  "death of captain america: the burden of dreams|2008": {
+    "status": "matched",
+    "name": "Death of Captain America: The Burden of Dreams",
+    "year": "2008",
+    "deck": "",
+    "volume_number": null
+  },
+  "death of captain america: the death of the dream|2008": {
+    "status": "matched",
+    "name": "Death of Captain America: The Death of the Dream",
+    "year": "2008",
+    "deck": "",
+    "volume_number": null
+  },
+  "death of captain america: the man who bought america|2009": {
+    "status": "matched",
+    "name": "Death of Captain America: The Man Who Bought America",
+    "year": "2009",
+    "deck": "",
+    "volume_number": null
+  },
+  "excalibur annual|1993": {
+    "status": "matched",
+    "name": "Excalibur Annual",
+    "year": "1993",
+    "deck": "",
+    "volume_number": null
+  },
+  "excalibur epic collection: the cross-time caper|2018": {
+    "status": "matched",
+    "name": "Excalibur Epic Collection: The Cross-Time Caper",
+    "year": "2018",
+    "deck": "",
+    "volume_number": null
+  },
+  "excalibur epic collection: the sword is drawn|2017": {
+    "status": "matched",
+    "name": "Excalibur Epic Collection: The Sword Is Drawn",
+    "year": "2017",
+    "deck": "",
+    "volume_number": null
+  },
+  "exiles|2001": {
+    "status": "matched",
+    "name": "Exiles",
+    "year": "2001",
+    "deck": "Volume 1.",
+    "volume_number": 1
+  },
+  "exiles: days of then and now|2008": {
+    "status": "matched",
+    "name": "Exiles: Days Of Then And Now",
+    "year": "2008",
+    "deck": "",
+    "volume_number": null
+  },
+  "exiles annual|2007": {
+    "status": "matched",
+    "name": "Exiles Annual",
+    "year": "2007",
+    "deck": "",
+    "volume_number": null
+  },
+  "extinction parade: war|2014": {
+    "status": "matched",
+    "name": "Extinction Parade: War",
+    "year": "2014",
+    "deck": "Volume 2",
+    "volume_number": 2
+  },
+  "extreme carnage|2022": {
+    "status": "matched",
+    "name": "Extreme Carnage",
+    "year": "2022",
+    "deck": "",
+    "volume_number": null
+  },
+  "extreme carnage: agony|2021": {
+    "status": "matched",
+    "name": "Extreme Carnage: Agony",
+    "year": "2021",
+    "deck": " ",
+    "volume_number": null
+  },
+  "extreme carnage: lasher|2021": {
+    "status": "matched",
+    "name": "Extreme Carnage: Lasher",
+    "year": "2021",
+    "deck": " ",
+    "volume_number": null
+  },
+  "extreme carnage: phage|2021": {
+    "status": "matched",
+    "name": "Extreme Carnage: Phage",
+    "year": "2021",
+    "deck": " ",
+    "volume_number": null
+  },
+  "extreme carnage: riot|2021": {
+    "status": "matched",
+    "name": "Extreme Carnage: Riot",
+    "year": "2021",
+    "deck": " ",
+    "volume_number": null
+  },
+  "extreme carnage: scream|2021": {
+    "status": "matched",
+    "name": "Extreme Carnage: Scream",
+    "year": "2021",
+    "deck": " ",
+    "volume_number": null
+  },
+  "extreme carnage: toxin|2021": {
+    "status": "matched",
+    "name": "Extreme Carnage: Toxin",
+    "year": "2021",
+    "deck": " ",
+    "volume_number": null
+  },
+  "extreme carnage alpha|2021": {
+    "status": "matched",
+    "name": "Extreme Carnage Alpha",
+    "year": "2021",
+    "deck": " ",
+    "volume_number": null
+  },
+  "extreme carnage omega|2021": {
+    "status": "matched",
+    "name": "Extreme Carnage Omega",
+    "year": "2021",
+    "deck": " ",
+    "volume_number": null
+  },
+  "extreme venomverse|2023": {
+    "status": "ambiguous",
+    "match_count": 2
+  },
+  "fables|2002": {
+    "status": "matched",
+    "name": "Fables",
+    "year": "2002",
+    "deck": "",
+    "volume_number": null
+  },
+  "fairest|2012": {
+    "status": "matched",
+    "name": "Fairest",
+    "year": "2012",
+    "deck": "",
+    "volume_number": null
+  },
+  "fall of the hulks: alpha|2010": {
+    "status": "matched",
+    "name": "Fall of the Hulks: Alpha",
+    "year": "2010",
+    "deck": "",
+    "volume_number": null
+  },
+  "fall of the hulks: gamma|2010": {
+    "status": "matched",
+    "name": "Fall of the Hulks: Gamma",
+    "year": "2010",
+    "deck": "",
+    "volume_number": null
+  },
+  "fall of the hulks: red hulk|2010": {
+    "status": "ambiguous",
+    "match_count": 2
+  },
+  "fall of the hulks: the savage she-hulks|2010": {
+    "status": "ambiguous",
+    "match_count": 2
+  },
+  "fallen friend: the death of ms. marvel|2023": {
+    "status": "matched",
+    "name": "Fallen Friend: The Death of Ms. Marvel",
+    "year": "2023",
+    "deck": "",
+    "volume_number": null
+  },
+  "fantastic four|1961": {
+    "status": "matched",
+    "name": "Fantastic Four",
+    "year": "1961",
+    "deck": "Volume 1.",
+    "volume_number": 1
+  },
+  "fantastic four|1996": {
+    "status": "matched",
+    "name": "Fantastic Four",
+    "year": "1996",
+    "deck": "Volume 2.",
+    "volume_number": 2
+  },
+  "fantastic four|1998": {
+    "status": "ambiguous",
+    "match_count": 2
+  },
+  "fantastic four|2013": {
+    "status": "ambiguous",
+    "match_count": 2
+  },
+  "fantastic four|2014": {
+    "status": "matched",
+    "name": "Fantastic Four",
+    "year": "2014",
+    "deck": "",
+    "volume_number": null
+  },
+  "fantastic four: doomed|2014": {
+    "status": "matched",
+    "name": "Fantastic Four: Doomed",
+    "year": "2014",
+    "deck": "",
+    "volume_number": null
+  },
+  "fantastic four: new departure, new arrivals|2013": {
+    "status": "matched",
+    "name": "Fantastic Four: New Departure, New Arrivals",
+    "year": "2013",
+    "deck": "",
+    "volume_number": null
+  },
+  "fantastic four: resurrection of galactus|2011": {
+    "status": "matched",
+    "name": "Fantastic Four: Resurrection of Galactus",
+    "year": "2011",
+    "deck": "",
+    "volume_number": null
+  },
+  "fantastic four: rising storm|2005": {
+    "status": "matched",
+    "name": "Fantastic Four: Rising Storm",
+    "year": "2005",
+    "deck": "",
+    "volume_number": null
+  },
+  "fantastic four: road trip|2013": {
+    "status": "matched",
+    "name": "Fantastic Four: Road Trip",
+    "year": "2013",
+    "deck": "",
+    "volume_number": null
+  },
+  "fantastic four: the life fantastic|2006": {
+    "status": "matched",
+    "name": "Fantastic Four: The Life Fantastic",
+    "year": "2006",
+    "deck": "",
+    "volume_number": null
+  },
+  "fantastic four: the new fantastic four|2008": {
+    "status": "matched",
+    "name": "Fantastic Four: The New Fantastic Four",
+    "year": "2008",
+    "deck": "",
+    "volume_number": null
+  },
+  "fantastic four 2001|2001": {
+    "status": "matched",
+    "name": "Fantastic Four 2001",
+    "year": "2001",
+    "deck": "",
+    "volume_number": null
+  },
+  "fantastic four 2099|1996": {
+    "status": "matched",
+    "name": "Fantastic Four 2099",
+    "year": "1996",
+    "deck": "",
+    "volume_number": null
+  },
+  "fantastic four / fantastic 4 '98|1998": {
+    "status": "matched",
+    "name": "Fantastic Four / Fantastic 4 '98",
+    "year": "1998",
+    "deck": "",
+    "volume_number": null
+  },
+  "fantastic four/inhumans|2007": {
+    "status": "matched",
+    "name": "Fantastic Four/Inhumans",
+    "year": "2007",
+    "deck": "Trade paperback. Collects issues 51-54 of Volume three of Fantastic Four as well as the entire 4 issue mini-series of the Inhumans from 2000",
+    "volume_number": null
+  },
+  "fantastic four annual|1963": {
+    "status": "matched",
+    "name": "Fantastic Four Annual",
+    "year": "1963",
+    "deck": "",
+    "volume_number": null
+  }
+}

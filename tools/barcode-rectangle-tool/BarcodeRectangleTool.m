@@ -40,8 +40,33 @@
 - (void)mouseUp:(NSEvent *)event { self.selecting = NO; }
 @end
 
+@protocol ZoomOwner <NSObject>
+- (void)updateZoomControls;
+@end
+@interface ZoomScrollView : NSScrollView
+@property(nonatomic, weak) id<ZoomOwner> zoomOwner;
+@end
+
+@implementation ZoomScrollView
+- (void)scrollWheel:(NSEvent *)event {
+    if (!(event.modifierFlags & NSEventModifierFlagCommand)) {
+        [super scrollWheel:event];
+        return;
+    }
+    // A conventional wheel notch is a larger delta than a trackpad tick, so
+    // scale both into a comfortable exponential zoom step.
+    CGFloat delta = event.hasPreciseScrollingDeltas ? event.scrollingDeltaY : event.deltaY * 12.0;
+    if (fabs(delta) < 0.01) return;
+    CGFloat next = self.magnification * pow(1.01, delta);
+    next = MAX(self.minMagnification, MIN(self.maxMagnification, next));
+    NSPoint center = NSMakePoint(NSMidX(self.documentVisibleRect), NSMidY(self.documentVisibleRect));
+    [self setMagnification:next centeredAtPoint:center];
+    [self.zoomOwner updateZoomControls];
+}
+@end
+
 @class AppDelegate;
-@interface ImageController : NSObject <NSWindowDelegate>
+@interface ImageController : NSObject <NSWindowDelegate, ZoomOwner>
 @property(nonatomic) NSWindow *window;
 @property(nonatomic) NSURL *url;
 @property(nonatomic) ImageCanvas *canvas;
@@ -50,10 +75,12 @@
 @property(nonatomic) NSTextField *zoomLabel;
 @property(nonatomic, weak) AppDelegate *owner;
 - (instancetype)initWithURL:(NSURL *)url owner:(AppDelegate *)owner;
+- (void)updateZoomControls;
 @end
 
 @interface AppDelegate : NSObject <NSApplicationDelegate>
 @property(nonatomic) NSMutableArray<ImageController *> *controllers;
+@property(nonatomic) BOOL openedPrimaryWindow;
 - (void)openURL:(NSURL *)url;
 - (void)discard:(ImageController *)controller;
 @end
@@ -73,7 +100,8 @@
         _window.title = url.lastPathComponent;
         NSView *root = NSView.new;
         _canvas = [[ImageCanvas alloc] initWithFrame:NSMakeRect(0, 0, image.size.width, image.size.height)]; _canvas.image = image;
-        _scrollView = NSScrollView.new; _scrollView.translatesAutoresizingMaskIntoConstraints = NO;
+        _scrollView = ZoomScrollView.new; _scrollView.translatesAutoresizingMaskIntoConstraints = NO;
+        ((ZoomScrollView *)_scrollView).zoomOwner = self;
         _scrollView.documentView = _canvas; _scrollView.hasVerticalScroller = YES; _scrollView.hasHorizontalScroller = YES;
         _scrollView.allowsMagnification = YES; _scrollView.minMagnification = 0.25; _scrollView.maxMagnification = 8.0; _scrollView.magnification = 1.0;
         NSTextField *help = [NSTextField labelWithString:@"Drag over the barcode. Zoom with the controls or trackpad pinch. The outer rectangle becomes the image's darkest color; a 0.25%-of-width inset becomes its lightest color."];
@@ -104,8 +132,11 @@
     zoom = MAX(self.scrollView.minMagnification, MIN(self.scrollView.maxMagnification, zoom));
     NSPoint center = NSMakePoint(NSMidX(self.scrollView.documentVisibleRect), NSMidY(self.scrollView.documentVisibleRect));
     [self.scrollView setMagnification:zoom centeredAtPoint:center];
-    self.zoomSlider.doubleValue = zoom;
-    self.zoomLabel.stringValue = [NSString stringWithFormat:@"%.0f%%", zoom * 100];
+    [self updateZoomControls];
+}
+- (void)updateZoomControls {
+    self.zoomSlider.doubleValue = self.scrollView.magnification;
+    self.zoomLabel.stringValue = [NSString stringWithFormat:@"%.0f%%", self.scrollView.magnification * 100];
 }
 - (void)zoomChanged:(NSSlider *)sender { [self setZoom:sender.doubleValue]; }
 - (void)zoomIn:(id)sender { [self setZoom:self.scrollView.magnification * 1.25]; }
@@ -130,7 +161,19 @@
 - (instancetype)init { if ((self = [super init])) _controllers = NSMutableArray.array; return self; }
 - (void)application:(NSApplication *)app openFiles:(NSArray<NSString *> *)files { for (NSString *file in files) [self openURL:[NSURL fileURLWithPath:file]]; }
 - (BOOL)applicationShouldTerminateAfterLastWindowClosed:(NSApplication *)sender { return YES; }
-- (void)openURL:(NSURL *)url { ImageController *controller = [[ImageController alloc] initWithURL:url owner:self]; if (controller) [self.controllers addObject:controller]; }
+- (void)openURL:(NSURL *)url {
+    ImageController *controller = [[ImageController alloc] initWithURL:url owner:self];
+    if (!controller) return;
+    [self.controllers addObject:controller];
+    if (!self.openedPrimaryWindow) {
+        self.openedPrimaryWindow = YES;
+        // Keep a standard window (menu bar and Dock available), expanded to the usable display area.
+        dispatch_async(dispatch_get_main_queue(), ^{
+            NSScreen *screen = controller.window.screen ?: NSScreen.mainScreen;
+            [controller.window setFrame:screen.visibleFrame display:YES animate:NO];
+        });
+    }
+}
 - (void)discard:(ImageController *)controller { [self.controllers removeObject:controller]; }
 @end
 

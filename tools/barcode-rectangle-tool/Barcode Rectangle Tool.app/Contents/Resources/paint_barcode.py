@@ -3,6 +3,7 @@
 
 from __future__ import annotations
 
+import shutil
 import sys
 from pathlib import Path
 
@@ -13,7 +14,12 @@ def brightness(rgb: tuple[int, int, int]) -> int:
     return 2126 * rgb[0] + 7152 * rgb[1] + 722 * rgb[2]
 
 
-def paint(path: Path, x: int, y: int, width: int, height: int) -> int:
+def paint(path: Path, x: int, y: int, width: int, height: int, backup: bool = False) -> int:
+    if backup:
+        backup_path = path.parent / "backup" / path.name
+        backup_path.parent.mkdir(exist_ok=True)
+        if not backup_path.exists():
+            shutil.copy2(path, backup_path)
     with Image.open(path) as original:
         image = original.convert("RGB")
         pixels = list(image.getdata())
@@ -36,8 +42,12 @@ def paint(path: Path, x: int, y: int, width: int, height: int) -> int:
 
 if __name__ == "__main__":
     try:
-        border_pixels = paint(Path(sys.argv[1]), *map(int, sys.argv[2:6]))
-        print(f"Saved. Inset border: {border_pixels}px.")
+        arguments = sys.argv[1:]
+        make_backup = "--backup" in arguments
+        arguments = [argument for argument in arguments if argument != "--backup"]
+        border_pixels = paint(Path(arguments[0]), *map(int, arguments[1:5]), backup=make_backup)
+        backup_message = " Original saved in backup/." if make_backup else ""
+        print(f"Saved. Inset border: {border_pixels}px.{backup_message}")
     except (IndexError, OSError, ValueError) as error:
         print(f"Error: {error}", file=sys.stderr)
         raise SystemExit(1)

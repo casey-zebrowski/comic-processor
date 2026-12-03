@@ -1,6 +1,7 @@
 *.db
 *.sfv
 *.xml
+wildbluezero*
 x-future scan*
 xbluntmanx*
 xsou5b*
@@ -10,6 +11,7 @@ xxx_shadow_final*
 z-just*
 z-pink*
 z-soldier*
+z-thegrump2*
 zbirds*
 zbubble*
 zburnz*
@@ -26,6 +28,8 @@ zfire*
 zkiss*
 zlima*
 zmost*
+zpropellermonkey*
+zrezone2*
 zshadow*
 zsou-nerd*
 zthe-hand*

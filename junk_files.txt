@@ -27,6 +27,8 @@ zfbtag1*
 zfire*
 zkiss*
 zlima*
+zminutemen*
+zmm-oracle*
 zmost*
 zpropellermonkey*
 zrezone2*

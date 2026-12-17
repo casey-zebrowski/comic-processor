@@ -502,6 +502,9 @@ def lookup_volume_and_issue(folder_name):
 
 def archive_completed_issue(folder_path, done_dir, trash_dir):
     folder_name = os.path.basename(folder_path)
+    image_backup_path = os.path.join(folder_path, ".image-backup")
+    if os.path.isdir(image_backup_path):
+        shutil.rmtree(image_backup_path)
     debug_calls = []
     debug_output_dir = os.path.join(done_dir, "_comicvine_debug")
     try:
@@ -551,7 +554,11 @@ def archive_completed_issue(folder_path, done_dir, trash_dir):
             issue = fetch_comic_by_id(int(exact_issues[0]["id"])) or exact_issues[0]
 
             issue_title = str(issue.get("name") or "").strip()
-            if re.search(r"\bTPB\b", issue_title, re.IGNORECASE) and not re.search(
+            should_append_tpb = re.search(r"\bTPB\b", issue_title, re.IGNORECASE)
+            should_append_tpb = should_append_tpb or re.search(
+                r"vol.*", safe_volume_name, re.IGNORECASE
+            )
+            if should_append_tpb and not re.search(
                 r"\bTPB\b", safe_volume_name, re.IGNORECASE
             ):
                 safe_volume_name = f"{safe_volume_name} TPB"

@@ -1,6 +1,7 @@
 *.db
 *.sfv
 *.xml
+nasty*
 wildbluezero*
 x-future scan*
 xbluntmanx*
@@ -12,6 +13,7 @@ z-just*
 z-pink*
 z-soldier*
 z-thegrump2*
+z_pitt*
 zbirds*
 zbubble*
 zburnz*
@@ -27,6 +29,7 @@ zfbtag1*
 zfire*
 zkiss*
 zlima*
+zlogo*
 zminutemen*
 zmm-oracle*
 zmost*
@@ -43,16 +46,22 @@ zwind*
 zworld*
 zxcd*
 zzbroadcast*
+zzdelirium_dargh*
 zzmegan*
 zzoroboros*
+zzoronewtag10*
 zzshamil*
 zztag*
 zzz *
 zzz-empire*
+zzz-nahga-empire*
 zzz-zone-empire*
+zzz_scanned_by_pmack*
+zzzdqzzz*
 zzzglorithsolo*
 zzzholiday-final*
 zzzone*
+zzzzscangstas*
 zzzzshadowcat001*
 zzzzz*
 zzzzzzzz*

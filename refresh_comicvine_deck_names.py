@@ -171,6 +171,8 @@ def plan_folder(folder, archive_paths, cache, cache_path):
         re.search(r"\bTPB\b", values.get("title", ""), re.IGNORECASE)
         for _, values, _, _ in values_by_archive
     )
+    if re.search(r"vol.*", clean_name, re.IGNORECASE):
+        issue_has_tpb_title = True
     if issue_has_tpb_title and not re.search(r"\bTPB\b", clean_name, re.IGNORECASE):
         clean_name = f"{clean_name} TPB"
     destination_year = volume.get("year") or year

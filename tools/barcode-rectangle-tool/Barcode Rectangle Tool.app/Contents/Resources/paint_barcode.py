@@ -16,7 +16,7 @@ def brightness(rgb: tuple[int, int, int]) -> int:
 
 def paint(path: Path, x: int, y: int, width: int, height: int, backup: bool = False) -> int:
     if backup:
-        backup_path = path.parent / "backup" / path.name
+        backup_path = path.parent / ".image-backup" / path.name
         backup_path.parent.mkdir(exist_ok=True)
         if not backup_path.exists():
             shutil.copy2(path, backup_path)
@@ -46,7 +46,7 @@ if __name__ == "__main__":
         make_backup = "--backup" in arguments
         arguments = [argument for argument in arguments if argument != "--backup"]
         border_pixels = paint(Path(arguments[0]), *map(int, arguments[1:5]), backup=make_backup)
-        backup_message = " Original saved in backup/." if make_backup else ""
+        backup_message = " Original saved in .image-backup/." if make_backup else ""
         print(f"Saved. Inset border: {border_pixels}px.{backup_message}")
     except (IndexError, OSError, ValueError) as error:
         print(f"Error: {error}", file=sys.stderr)
